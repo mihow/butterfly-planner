@@ -18,6 +18,7 @@ Back to top
   + [Use skills in Cowork and cloud sessions](#skills-in-cowork-and-cloud-sessions)
   + [Skills synced from claude.ai](#how-synced-skills-behave)
   + [Where synced skills load](#where-synced-skills-load)
+  + [Turn off skill sync](#turn-off-skill-sync)
   + [When a synced skill name matches another command](#when-a-synced-skill-name-matches-another-command)
   + [Names reserved for synced skills](#names-reserved-for-synced-skills)
   + [How Claude Code handles the frontmatter of a synced skill](#how-claude-code-handles-the-frontmatter-of-a-synced-skill)
@@ -106,7 +107,7 @@ Run `/doctor` at the Claude Code prompt for a setup checkup that diagnoses issue
 * **Installation health**: duplicate or leftover installs, `PATH` problems, unparseable settings files, and whether a newer version is available on your [release channel](/docs/en/setup#configure-release-channel)
 * **Extensions**: unused skills, MCP servers, and plugins compared with their context cost, and slow [hooks](/docs/en/hooks)
 * **`CLAUDE.md` files**: local `CLAUDE.md` files that duplicate checked-in ones, checked-in [`CLAUDE.md` content Claude could derive from the codebase](/docs/en/memory#my-claude-md-is-too-large), and the always-loaded guidance that remains, which Claude offers to migrate into skills and nested `CLAUDE.md` files that load on demand
-* **Permissions**: an offer to make [auto mode](/docs/en/permissions#permission-modes) your default permission mode and to [pre-approve](/docs/en/permissions) read-only commands that you frequently deny
+* **Permissions**: an offer to make [auto mode](/docs/en/permissions#permission-modes) your default permission mode and to [pre-approve](/docs/en/permissions) read-only commands that keep getting denied
 * **Usage**: on a Pro, Max, Ultra, Team, or Enterprise plan, the [changes `/usage` recommends](/docs/en/costs#plan-usage-breakdown) to lower your plan usage, measured over the last 7 days. Claude proposes the changes it can make itself and reports the rest as advice, such as a command for you to run. The usage check requires Claude Code v2.1.305 or later, and `/doctor` leaves it out while [Remote Control](/docs/en/remote-control) is connected.
 
 For read-only installation diagnostics without starting a session, run `claude doctor` in your terminal instead.
@@ -310,8 +311,13 @@ The checks run less often while the session is idle:
 * **While you or Claude work in the session**: a check runs about every 10 minutes.
 * **While the session is idle**: a check runs about every 40 minutes. When you type in the session again, Claude Code checks within a few minutes if the last check was more than 10 minutes ago.
 
-The sync never delays startup, because Claude waits for a skill’s download only when it invokes that skill. A short [non-interactive](/docs/en/headless) run can therefore finish before a newly added skill downloads, in which case a later session downloads it. To make a non-interactive run download your skills and wait for the list before it answers the prompt, set [`CLAUDE_CODE_SYNC_SKILLS`](/docs/en/env-vars#variables) to `1`. Before v2.1.273, terminal sessions downloaded them only in a `-p` run with this variable set.
-To sync without [`CLAUDE_CODE_SYNC_SKILLS`](/docs/en/env-vars#variables), a terminal session must [fetch feature flags](/docs/en/env-vars#features-that-need-feature-flag-fetching) and have a claude.ai `/login`. That automatic sync is off when a [profile or federation credential](/docs/en/authentication#anthropic-profiles-and-federation-credentials) ranks above your login or you set `ANTHROPIC_AUTH_TOKEN`, `CLAUDE_CODE_OAUTH_TOKEN`, or `apiKeyHelper`. With or without `CLAUDE_CODE_SYNC_SKILLS`, terminal sessions that don’t sync include:
+A short [non-interactive](/docs/en/headless) run can finish before a newly added skill downloads, in which case a later session downloads it. To make a non-interactive run download your skills and wait for the list before it answers the prompt, set [`CLAUDE_CODE_SYNC_SKILLS`](/docs/en/env-vars#variables) to `1`.
+To sync skills without [`CLAUDE_CODE_SYNC_SKILLS`](/docs/en/env-vars#variables), a terminal session needs both of these:
+
+* A `/login` sign-in with your claude.ai account
+* [Feature-flag fetching](/docs/en/env-vars#features-that-need-feature-flag-fetching). If you set only `DISABLE_TELEMETRY` or `DO_NOT_TRACK`, which turn fetching off, you can still sync on v2.1.341 or later. You can’t sync if you also point `ANTHROPIC_BASE_URL` at a host other than Anthropic’s
+
+Without `CLAUDE_CODE_SYNC_SKILLS`, a terminal session doesn’t sync skills when a [profile or federation credential](/docs/en/authentication#anthropic-profiles-and-federation-credentials) ranks above your login or you set `ANTHROPIC_AUTH_TOKEN`, `CLAUDE_CODE_OAUTH_TOKEN`, or `apiKeyHelper`. With or without `CLAUDE_CODE_SYNC_SKILLS`, terminal sessions that don’t sync include:
 
 * A session with only `CLAUDE_CODE_OAUTH_TOKEN` and no account in `~/.claude.json`, or with no claude.ai credential, such as one with only an API key
 * A [Claude apps gateway](/docs/en/claude-apps-gateway) session, one on a [third-party provider](/docs/en/third-party-integrations) such as Amazon Bedrock, or one where you set `CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC`
@@ -319,13 +325,14 @@ To sync without [`CLAUDE_CODE_SYNC_SKILLS`](/docs/en/env-vars#variables), a term
 * A session where managed settings [lock skills to plugin sources](/docs/en/settings-reference#strictpluginonlycustomization-skills), or one you start with a [`--setting-sources`](/docs/en/cli-reference#cli-flags) list that omits `user`
 
 If you sign in with `/login` during a session, restart Claude Code to start syncing.
-Skills that an earlier session synced stay on disk. Claude Code loads them in later sessions signed in to the same account, even when it can’t reach claude.ai.
 Claude Code downloads synced skills and never uploads them. If you or Claude edit a file under `~/.claude/skills/synced/`, the change isn’t saved to your claude.ai account, and a later sync can overwrite or remove it. To change a synced skill, update it on claude.ai; the next sync downloads the new version.
 To see which skills synced, run `/skills`. The menu lists them under `claude.ai sync`.
 Some of Anthropic’s skills, such as `pdf` and `xlsx`, always sync. For the rest, turn a skill on or off in your skills settings on claude.ai to change whether it syncs.
-To stop syncing on a machine, set [`syncClaudeAiSkills`](/docs/en/settings-reference#syncclaudeaiskills) to `false` in your user settings. Claude Code stops downloading, and the next time it starts it moves the skills it already synced to `~/.claude/skills/.trash/` and no longer loads them. Your organization can turn syncing off for everyone by turning off Skills on claude.ai. To stop syncing while leaving Skills on, it can set the same key in [managed settings](/docs/en/managed-settings).
 
-If your organization turns Skills off on claude.ai, Claude Code removes the downloaded skills and they stop loading. The removed skills move to `~/.claude/skills/.trash/`, where you can recover the files until Claude Code [deletes them](/docs/en/claude-directory#cleaned-up-automatically). Once your organization turns Skills back on, Claude Code downloads the skills you enabled at the next sync.
+#### Turn off skill sync
+
+To stop downloading your claude.ai skills in a machine’s terminal sessions, set [`syncClaudeAiSkills`](/docs/en/settings-reference#syncclaudeaiskills) to `false` in your user settings. An organization can set the same key in [managed settings](/docs/en/managed-settings).
+To stop syncing for everyone, an organization can turn off the **Plugins and skills** setting on claude.ai. The downloaded skills then stop loading and move to `~/.claude/skills/.trash/`, where you can recover the files until Claude Code [deletes them](/docs/en/claude-directory#cleaned-up-automatically).
 
 #### When a synced skill name matches another command
 
@@ -345,11 +352,7 @@ A name that differs only by a look-alike letter from another alphabet counts as 
 
 #### Names reserved for synced skills
 
-Claude Code reserves the name `anthropic-skills`, and every name inside that namespace such as `anthropic-skills:pdf`, for skills synced from claude.ai. The name is reserved in every session.
-
-* **A skill folder, a frontmatter `name`, a file or subfolder in `.claude/commands/`, or a [saved workflow](/docs/en/workflows#save-the-workflow-for-reuse)**: it doesn’t load. A [startup notice](/docs/en/errors#a-skill-command-or-workflow-wasnt-loaded-because-its-name-is-reserved) names the first item to rename or edit.
-* **A plugin named `anthropic-skills`**: it loads. When one of its skills and a synced skill are both named `<name>`, `/anthropic-skills:<name>` runs the synced skill.
-* **An MCP server named `anthropic-skills`**: it connects and its tools work, but [its prompts don’t appear as commands](/docs/en/mcp#use-mcp-prompts-as-commands). Rename the server in your MCP configuration to list them.
+Claude Code reserves the name `anthropic-skills`, and names that start with `anthropic-skills:`, for skills synced from your claude.ai account. A skill, custom command, or [saved workflow](/docs/en/workflows#save-the-workflow-for-reuse) that uses one of these names outside a plugin doesn’t load. A [startup notice](/docs/en/errors#a-skill-command-or-workflow-wasnt-loaded-because-its-name-is-reserved) names the first item to rename or edit.
 
 #### How Claude Code handles the frontmatter of a synced skill
 
@@ -469,7 +472,7 @@ Claude Code reads the frontmatter only when the opening `---` is the file’s fi
 | `disable-model-invocation` | No | Set to `true` to prevent Claude from automatically loading this skill. Use for workflows you want to trigger manually with `/name`. Also prevents the skill from being [preloaded into subagents](/docs/en/sub-agents#preload-skills-into-subagents) and from running when a [session-scoped scheduled task](/docs/en/scheduled-tasks) fires with the skill as its prompt. Default: `false`. |
 | `user-invocable` | No | Set to `false` when only Claude should invoke the skill: Claude Code hides it from the `/` menu and doesn’t run it when you type `/name`. Use for background knowledge users shouldn’t invoke directly. Default: `true`. |
 | `allowed-tools` | No | Tools Claude can temporarily use without asking permission once this skill is invoked. Accepts a space- or comma-separated string, or a YAML list. See [Pre-approve tools for a skill](#pre-approve-tools-for-a-skill). |
-| `disallowed-tools` | No | Tools removed from Claude’s available pool while this skill is active, such as the `AskUserQuestion` tool for a background loop. Accepts a space- or comma-separated string, or a YAML list. In the main conversation, the restriction clears when you send a message after the turn that invokes the skill ends. Like deny rules, the field can’t remove the [`EndConversation`](/docs/en/tools-reference#endconversation-tool-behavior) tool while any other tool remains. |
+| `disallowed-tools` | No | Tools removed from Claude’s available pool while this skill is active, such as the `AskUserQuestion` tool for a background loop. Accepts a space- or comma-separated string, or a YAML list. In the main conversation, the restriction applies during the [turn](/docs/en/glossary#turn) in which you or Claude invoke the skill. Like deny rules, the field can’t remove the [`EndConversation`](/docs/en/tools-reference#endconversation-tool-behavior) tool while any other tool remains. |
 | `model` | No | Model for the turn when you [run this skill with `/name`](#where-you-write-the-skills-name). Accepts [`/model`](/docs/en/model-config) values, or `inherit` for the active model. When Claude runs the skill, the session keeps its model. The same can happen in plan mode, in [auto mode](/docs/en/permission-modes#eliminate-prompts-with-auto-mode), or under [model restrictions](/docs/en/model-config#restrict-model-selection). With `context: fork`, the value is the forked subagent’s [per-invocation model](/docs/en/sub-agents#choose-a-model). |
 | `effort` | No | [Effort level](/docs/en/model-config#adjust-effort-level) for the rest of the current turn. Overrides the session effort level, but not the [`CLAUDE_CODE_EFFORT_LEVEL`](/docs/en/env-vars#variables) environment variable. With `context: fork`, the value sets the forked subagent’s effort level instead. For a fork on another model, see [Effort level of subagents and teammates](/docs/en/model-config#effort-level-of-subagents-and-teammates). Options: `low`, `medium`, `high`, `xhigh`, `max`; available levels depend on the model. |
 | `context` | No | Set to `fork` to run in a forked subagent context. See [Run skills in a subagent](#run-skills-in-a-subagent). |
@@ -686,7 +689,8 @@ allowed-tools: Bash(git add *) Bash(git commit *) Bash(git status *)
 ---
 ```
 
-To remove tools from Claude’s available pool while a skill is active, list them in the skill’s `disallowed-tools` field. In the main conversation, the restriction clears when you send a message after the turn that invokes the skill ends. Like deny rules, the field can’t remove the [`EndConversation`](/docs/en/tools-reference#endconversation-tool-behavior) tool while any other tool remains. To block tools across all skills and prompts, add deny rules in your [permission settings](/docs/en/permissions).
+To remove tools from Claude’s available pool while a skill is active, list them in the skill’s `disallowed-tools` field. In the main conversation, the restriction applies during the turn in which you or Claude invoke the skill.
+To block tools across all skills and prompts, add deny rules in your [permission settings](/docs/en/permissions).
 
 #### When managed settings lock hooks to plugins
 
@@ -852,7 +856,7 @@ Despite the name, a skill with `context: fork` doesn’t run in a [fork of the c
 The forked subagent runs in the [background](/docs/en/sub-agents#run-subagents-in-foreground-or-background): you keep working while it runs, and its result arrives in your conversation when it completes. Set `background: false` in the frontmatter to instead wait for the result in the turn that invoked the skill.
 Claude Code also waits for the result, even when the skill doesn’t set `background: false`, in cases like these:
 
-* In non-interactive mode, with the `-p` flag or the Agent SDK
+* In the VS Code extension’s chat panel, with the `-p` flag, or with the Agent SDK
 * When you set [`CLAUDE_CODE_DISABLE_BACKGROUND_TASKS`](/docs/en/env-vars) to `1`, which also turns off other background task features
 * When you invoke a forked skill while an earlier invocation of the same skill is still running
 * When a [session-scoped scheduled task](/docs/en/scheduled-tasks) fires with the skill as its prompt
