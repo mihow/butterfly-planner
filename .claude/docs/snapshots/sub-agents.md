@@ -91,7 +91,7 @@ Subagents help you:
 * **Control costs** by routing tasks to faster, lower-cost models like Haiku
 
 Claude uses each subagent’s description to decide when to delegate tasks. When you create a subagent, write a clear description so Claude knows when to use it.
-Those descriptions take up context, so keep them short. When the combined descriptions of your subagents, except the built-in ones, exceed 15,000 tokens, Claude Code shows a [warning at startup with the total token count](/docs/en/errors#agent-descriptions-are-over-the-15000-token-limit). Trim the `description` fields of your subagents, and move detail into each subagent’s system prompt, which only loads when that subagent runs.
+Those descriptions take up context, so keep them short. When the combined descriptions of your subagents other than the built-in ones exceed 15,000 tokens, Claude Code shows a [warning](/docs/en/errors#agent-descriptions-are-over-the-15000-token-limit). Trim the `description` fields of your subagents, and move detail into each subagent’s system prompt, which only loads when that subagent runs.
 
 Built-in subagents
 ------------------
@@ -112,7 +112,7 @@ A fast agent optimized for searching and analyzing codebases.
 * **Tools**: includes Bash and MCP tools; excludes Edit, Write, and NotebookEdit
 * **Purpose**: file discovery, code search, codebase exploration
 
-A [user or project subagent](#choose-the-subagent-scope) named `Explore` overrides the built-in and keeps its own `model` field, so define one with `model: haiku` to run exploration on a lower-cost model. To force one model onto every subagent, Explore included, see [Run every subagent on one model](#run-every-subagent-on-one-model).Claude delegates to Explore when it needs to search or understand a codebase without making changes. This keeps exploration results out of your main conversation context.When invoking Explore, Claude specifies a thoroughness level: **quick** for targeted lookups, **medium** for balanced exploration, or **very thorough** for comprehensive analysis.
+A [user or project subagent](#choose-the-subagent-scope) named `Explore` overrides the built-in and keeps its own `model` field, so define one with `model: haiku` to run exploration on a lower-cost model. On a self-hosted runner with [`--trust-workspace false`](/docs/en/self-hosted-environments-reference#runner-cli-flags), Claude Code v2.1.349 and later ignore a project subagent that has a built-in name. To force one model onto every subagent, Explore included, see [Run every subagent on one model](#run-every-subagent-on-one-model).Claude delegates to Explore when it needs to search or understand a codebase without making changes. This keeps exploration results out of your main conversation context.When invoking Explore, Claude specifies a thoroughness level: **quick** for targeted lookups, **medium** for balanced exploration, or **very thorough** for comprehensive analysis.
 
 A planning agent Claude can use during [plan mode](/docs/en/permission-modes#analyze-before-you-edit-with-plan-mode) to design an implementation.
 
@@ -370,7 +370,7 @@ Claude Code skips a file in a project, user, or managed `agents` directory, or i
 * **YAML that doesn’t parse**: Claude Code reads no fields from the file, skips it, and writes the parse error to the debug log.
 
 To see the debug log, run Claude Code with `--debug`.
-A [plugin subagent](/docs/en/plugins/components#agents) whose frontmatter has no `name` or doesn’t parse still loads, under its filename.
+A [plugin subagent](/docs/en/plugins/components#agents) whose frontmatter has no `name` or doesn’t parse can still load, under its filename.
 
 ##### Check an `agents` directory before a session
 
@@ -476,6 +476,7 @@ On macOS, Linux, and WSL, a subagent can also receive the Glob and Grep tools wh
 
 * `Agent`, when the subagent is at the [depth limit](#let-subagents-spawn-their-own-subagents); in a [fork](#fork-the-current-conversation) the tool stays listed but returns an error instead of spawning
 * `AskUserQuestion`
+* `CodeHost`
 * `EndConversation`, which can end only the main conversation; see [EndConversation tool behavior](/docs/en/tools-reference#endconversation-tool-behavior)
 * `EnterPlanMode`
 * `ExitPlanMode`, unless the subagent’s [`permissionMode`](#permission-modes) is `plan`
@@ -579,7 +580,7 @@ The `mcpServers` field applies in both contexts where an agent file can run:
 * As a subagent, spawned through the Agent tool or an @-mention
 * As the main session, launched with [`--agent`](#invoke-subagents-explicitly) or the `agent` setting
 
-When the agent is the main session, inline server definitions connect at startup alongside servers from [`.mcp.json`](/docs/en/mcp) and settings files, under the same [trust rule for the agent file’s folder](#inline-server-trust). In `/mcp`, a remote (HTTP or SSE) server you’ve used before can show the [`cached` status](/docs/en/mcp#managing-your-servers) instead; Claude Code connects it when Claude first calls one of its tools.
+When the agent is the main session, inline server definitions connect at startup alongside servers from [`.mcp.json`](/docs/en/mcp) and settings files, under the same [trust rule for the agent file’s folder](#inline-server-trust). In `/mcp`, a remote (HTTP or SSE) server you’ve used before can show the [`cached` status](/docs/en/mcp#managing-your-servers) instead.
 
 Each entry in the list is either an inline server definition or a string referencing an MCP server already configured in your session:
 
@@ -1109,7 +1110,7 @@ There’s no limit on the total number of subagents Claude can spawn over a sess
 Each subagent starts with a fresh, isolated context window. It doesn’t see your conversation history, the skills you’ve already invoked, or the files Claude has already read. Claude composes a delegation message that summarizes the task, and the subagent works from there. The exception is a [fork](#fork-the-current-conversation), which inherits the parent conversation instead of starting fresh.
 A non-fork subagent’s initial context contains:
 
-* **System prompt**: the agent’s own prompt plus environment details that Claude Code appends, not the Claude Code system prompt. Custom subagents define theirs in the [markdown body](#write-subagent-files) or `prompt` field.
+* **System prompt**: the agent’s own prompt plus environment details that Claude Code appends. Custom subagents define theirs in the [markdown body](#write-subagent-files) or `prompt` field.
 * **Task message**: the delegation prompt Claude writes when it hands off the work.
 * **CLAUDE.md files**: every level of the [CLAUDE.md hierarchy](/docs/en/memory#how-claude-md-files-load) the main conversation loads, including `~/.claude/CLAUDE.md`, project rules, `CLAUDE.local.md`, managed policy files, and any [`AGENTS.md` files](/docs/en/memory#agents-md) loaded as project instructions. The built-in Explore, Plan, and [`web-fetch`](/docs/en/tools-reference#web-fetch-subagent) agents skip this. A subagent whose definition sets [`omitClaudeMd`](#supported-frontmatter-fields) loads only the managed policy files, or none at all when the definition comes from [managed settings](#choose-the-subagent-scope).
 * **Git status**: a snapshot Claude Code reads from your repository when the subagent starts. For a subagent in [its own worktree](/docs/en/worktrees#isolate-subagents-with-worktrees) of that repository, the snapshot shows the worktree’s branch, status, and recent commits. Absent outside a Git repository or whenever the snapshot is turned off; see [`includeGitInstructions`](/docs/en/settings-reference#includegitinstructions). Explore and Plan skip it regardless.
@@ -1133,13 +1134,13 @@ Resumed subagents retain their full conversation history, including all previous
 * When a subagent stops at its [`maxTurns`](#supported-frontmatter-fields) limit, Claude Code marks the returned output as partial, and Claude can resume the subagent to continue its work.
 
 Claude uses the `SendMessage` tool with the agent’s ID or name as the `to` field to resume it. `SendMessage` doesn’t require [agent teams](/docs/en/agent-teams) to be enabled. Only structured team-protocol messages such as `shutdown_request` and `plan_approval_response` require them.
-To resume a subagent, ask Claude to continue the previous work:
+To continue a subagent’s work after it completes, ask Claude to resume it:
 
 ```
 Use the code-reviewer subagent to review the authentication module
 [Agent completes]
 
-Continue that code review and now analyze the authorization logic
+Resume that subagent and have it analyze the authorization logic
 [Claude resumes the subagent with full context from previous conversation]
 ```
 
@@ -1228,7 +1229,7 @@ The fork appears in a panel below your prompt and runs in the background while y
 ### Observe and steer running forks
 
 Running forks appear in a panel below the prompt input, with one row for the main session and one for each fork.
-When a fork finishes successfully, Claude Code removes its row. Claude Code keeps the row of a fork that failed or that you stopped for 30 seconds, [the same as for any other background subagent](#run-subagents-in-foreground-or-background). Before v2.1.232, Claude Code kept a finished fork’s row for 30 seconds as well.
+When a fork finishes successfully, Claude Code removes its row. Claude Code keeps the row of a fork that failed or that you stopped for 30 seconds, [the same as for any other background subagent](#run-subagents-in-foreground-or-background).
 Use these keys to interact with the panel:
 
 
