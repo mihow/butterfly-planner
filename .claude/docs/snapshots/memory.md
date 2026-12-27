@@ -188,7 +188,7 @@ For example, if your repository is `shop/` and you start Claude Code in `shop/ap
 * **Later**: Claude Code loads `shop/api/tests/CLAUDE.md` once Claude reads, writes, or edits another file in `tests/`.
 
 This diagram shows where each of those files is and when it loads:
-![Diagram of nested directories shop, api, and tests. Starting in api loads three files at launch, top directory first. The file in tests loads once Claude reads, writes, or edits a file there.](https://mintcdn.com/claude-code/ZNZmIlCWqdNcjk7m/images/claude-md-load-order.svg?fit=max&auto=format&n=ZNZmIlCWqdNcjk7m&q=85&s=1536891041de9e323ea3387fe592a716)
+![Diagram of nested directories shop, api, and tests. Starting in api loads three files at launch, top directory first. The file in tests loads once Claude reads, writes, or edits a file there.](https://mintcdn.com/claude-code/gL7ZNMqlDOLl_1GR/images/claude-md-load-order.svg?fit=max&auto=format&n=gL7ZNMqlDOLl_1GR&q=85&s=698853fa3c591719fc431f6c2481a59f)
 ![Diagram of nested directories shop, api, and tests. Starting in api loads three files at launch, top directory first. The file in tests loads once Claude reads, writes, or edits a file there.](https://mintcdn.com/claude-code/ZNZmIlCWqdNcjk7m/images/claude-md-load-order-dark.svg?fit=max&auto=format&n=ZNZmIlCWqdNcjk7m&q=85&s=58d2dca71aabb9c45edde82703c67e8e)
 If you work in a large monorepo where other teams’ CLAUDE.md files get picked up, use [`claudeMdExcludes`](#exclude-specific-claude-md-files) to skip them. For the full layout of root and per-directory CLAUDE.md files and rules, see [Monorepos and large repos](/docs/en/large-codebases).
 Block-level HTML comments (`<!-- maintainer notes -->`) in CLAUDE.md files are stripped before the content is injected into Claude’s context. Use them to leave notes for human maintainers without spending context tokens on them. Comments inside code blocks are preserved. When you open a CLAUDE.md file directly with the Read tool, comments remain visible.
@@ -226,6 +226,7 @@ your-project/
 ```
 
 Rules without [`paths` frontmatter](#path-specific-rules) are loaded at launch with the same priority as `.claude/CLAUDE.md`.
+A subdirectory’s `.claude/rules/` files load [on demand](#how-claude-md-files-load), like that subdirectory’s CLAUDE.md.
 Project rules are skipped if you exclude `project` from [`--setting-sources`](/docs/en/cli-reference). Before v2.1.211, rules that load on demand, including path-scoped rules and rules in nested `.claude/rules/` directories, loaded even when `project` was excluded.
 
 #### Path-specific rules
@@ -246,7 +247,8 @@ paths:
 ```
 
 A path-scoped rule loads when Claude uses the Read, Write, or Edit tool on a matching file. It also loads when Claude views a matching file with a Bash command that [counts as a read](/docs/en/tools-reference#edit-tool-behavior), such as `cat` or `head` on a single file.
-Each pattern is relative to the rule’s base directory:
+If Claude changes a matching file with a shell command such as `sed -i`, the path-scoped rule doesn’t load. To give Claude the rule’s instructions for those changes too, put the instructions in a rule that [loads when a session starts](#set-up-rules).
+Each pattern in `paths` is relative to the rule’s base directory:
 
 * **Project rules**: the directory that contains the rule’s `.claude` folder
 * **[User-level rules](#user-level-rules)**: the session’s [primary working directory](/docs/en/permissions#working-directories)
@@ -660,8 +662,8 @@ Before v2.1.309, Claude Code didn’t apply this limit to files that load on dem
 
 ### Instructions seem lost after `/compact`
 
-Project-root CLAUDE.md survives compaction: after `/compact`, Claude re-reads it from disk and re-injects it into the session. Nested CLAUDE.md files in subdirectories and rules with [`paths:` frontmatter](#path-specific-rules) load again on demand.
-If an instruction disappeared after compaction, it was given only in conversation, lives in a nested CLAUDE.md that hasn’t reloaded yet, or is a path-scoped rule that hasn’t matched a file since. Add conversation-only instructions to CLAUDE.md to make them persist. See [What survives compaction](/docs/en/context-window#what-survives-compaction) for the full breakdown.
+Project-root CLAUDE.md survives compaction: after `/compact`, Claude re-reads it from disk and re-injects it into the session. Rules with [`paths:` frontmatter](#path-specific-rules) load again on demand, and so do a subdirectory’s CLAUDE.md and `.claude/rules/` files.
+If an instruction disappeared after compaction, it was given only in conversation or is in a file that loads on demand and hasn’t loaded again yet. Add conversation-only instructions to CLAUDE.md to make them persist. See [What survives compaction](/docs/en/context-window#what-survives-compaction).
 See [Write effective instructions](#write-effective-instructions) for guidance on size, structure, and specificity.
 
 Related resources

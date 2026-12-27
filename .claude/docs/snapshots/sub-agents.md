@@ -134,7 +134,7 @@ Claude Code includes additional helper agents for specific tasks.
 | --- | --- | --- |
 | claude | None of its own; follows the [model order](#choose-a-model) when Claude spawns it as a subagent | When a task doesn’t fit a more specialized agent. A catch-all with every tool [available to subagents](#available-tools). Also the default agent for a dispatched [background session](/docs/en/agent-view); [which permission mode it starts in](/docs/en/agent-view#permission-mode-model-and-effort) depends on how the session was started |
 | statusline-setup | Sonnet | When you run `/statusline` to configure your status line |
-| claude-code-guide | Haiku | When you ask questions about Claude Code features |
+| claude-code-guide | Haiku. The agent can switch if the [default Haiku](/docs/en/model-config#model-aliases) isn’t available in your cloud provider account or [LLM gateway](/docs/en/llm-gateway) and you haven’t [pinned one](/docs/en/model-config#pin-models-for-third-party-deployments). It can then use the [`CLAUDE_CODE_SUBAGENT_MODEL`](#choose-a-model) variable’s value, or else your conversation’s model | When you ask questions about Claude Code features |
 | web-fetch | Haiku, or the model of the conversation that starts it [when it can’t use Haiku](/docs/en/tools-reference#which-model-the-web-fetch-subagent-runs-on) | When Claude reads a web page in a [session that uses this subagent](/docs/en/tools-reference#web-fetch-subagent) |
 
 Built-in subagents are registered by default in interactive sessions. You can restrict them with a deny rule or an environment variable:
@@ -706,8 +706,8 @@ When memory is enabled:
 ##### Persistent memory tips
 
 * `project` is the recommended default scope. It makes subagent knowledge shareable via version control.
-* Ask the subagent to consult its memory before starting work: “Review this PR, and check your memory for patterns you’ve seen before.”
-* Ask the subagent to update its memory after completing a task: “Now that you’re done, save what you learned to your memory.”
+* [@-mention the subagent](#invoke-subagents-explicitly) and ask it to consult its memory before starting work: `@agent-code-reviewer Review this PR, and check your memory for patterns you've seen before.`
+* In the prompt that starts the task, ask the subagent to update its memory: `@agent-code-reviewer Review this PR, then save what you learned to your memory.`
 * Include memory instructions directly in the subagent’s markdown file so it proactively maintains its own knowledge base:
 
   ```
@@ -1093,15 +1093,17 @@ In the terminal, Claude Code shows nested subagents as a tree in the subagent pa
 
 ### Concurrent subagent limit
 
-By default, at least 20 subagents can run at once in a session. At the limit, spawning another with the Agent tool fails with `Concurrent subagent limit reached`, and the error tells Claude not to retry. Spawning succeeds again when the running count drops below the limit.
-To change the limit, set [`CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS`](/docs/en/env-vars) to any positive whole number. Requires Claude Code v2.1.217 or later. Sessions with [ultracode](/docs/en/model-config#adjust-effort-level) active are exempt from the limit.
-The limit blocks only subagents Claude spawns with the Agent tool, but other runs occupy the same slots:
+Claude Code limits how many subagents Claude can run at once in a session. From v2.1.349, the default on your machine depends on its memory:
 
-* An in-session fork you start with [`/subtask`](#fork-the-current-conversation) takes a slot while it runs and is never blocked by the limit.
-* [Resuming a subagent](#resume-subagents) that already finished takes a fresh slot without checking the limit, so resumes can push the running count past it.
+* **More than 4 GB**: 64 subagents
+* **4 GB or less**: 32 subagents
 
-Agents that other features run, such as [workflow](/docs/en/workflows) agents and [agent team](/docs/en/agent-teams) teammates, follow their own limits instead.
-There’s no limit on the total number of subagents Claude can spawn over a session.
+If you see `Concurrent subagent limit reached`, Claude can start more subagents after running ones finish. To change the limit, set [`CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS`](/docs/en/env-vars) to a positive whole number.
+Some runs work differently:
+
+* **[`/subtask`](#fork-the-current-conversation) forks and [resumed subagents](#resume-subagents)**: count toward the limit but aren’t blocked by it
+* **[Ultracode](/docs/en/model-config#adjust-effort-level) sessions**: exempt from the limit
+* **[Workflow](/docs/en/workflows) agents and [agent team](/docs/en/agent-teams) teammates**: don’t count toward the limit
 
 ### Manage subagent context
 
