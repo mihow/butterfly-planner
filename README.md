@@ -22,8 +22,14 @@ make install-dev
 ```bash
 butterfly-planner info              # Show app info
 butterfly-planner run --name test   # Run example process
+butterfly-planner refdb build       # Build the reference database
 butterfly-planner --help            # Show all commands
 ```
+
+## References and Data
+
+- [References and sources](docs/sources.md): publications, datasets, newsletters and calendars
+- [Reference database](docs/reference-database.md): sources, places, events and butterfly counts in SQLite
 
 ## Development
 

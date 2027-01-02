@@ -14,8 +14,10 @@ from pathlib import Path
 from butterfly_planner import __version__
 from butterfly_planner.config import get_settings
 from butterfly_planner.core import process_example
+from butterfly_planner.datasources import osac
 from butterfly_planner.flows.build import build_all
 from butterfly_planner.flows.fetch import fetch_all
+from butterfly_planner.refdb import build_database, load_tables, render_sources
 
 
 def create_parser() -> argparse.ArgumentParser:
@@ -61,6 +63,24 @@ def create_parser() -> argparse.ArgumentParser:
         default=None,
         help="Port to serve on (default: api_port from settings)",
     )
+
+    # 'refdb' command - reference database of sources, places, events and counts
+    refdb_parser = subparsers.add_parser("refdb", help="Build the reference database or its docs")
+    refdb_actions = refdb_parser.add_subparsers(dest="refdb_action", required=True)
+    refdb_build = refdb_actions.add_parser("build", help="Build the SQLite file")
+    refdb_build.add_argument(
+        "--with-specimens",
+        action="store_true",
+        help="Also download the OSU specimen records (about 1 MB, CC BY-NC-SA)",
+    )
+    refdb_build.add_argument(
+        "--output",
+        type=Path,
+        default=None,
+        help="Database path (default: <data_dir>/derived/reference.sqlite)",
+    )
+    refdb_docs = refdb_actions.add_parser("docs", help="Write docs/sources.md")
+    refdb_docs.add_argument("--output", type=Path, default=Path("docs/sources.md"))
 
     return parser
 
@@ -126,6 +146,27 @@ def cmd_serve(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_refdb(args: argparse.Namespace) -> int:
+    """Handle the 'refdb' command: build the reference database or its docs page."""
+    tables = load_tables()
+    if args.refdb_action == "docs":
+        args.output.write_text(render_sources(tables.sources), encoding="utf-8")
+        print(f"Wrote {args.output} ({len(tables.sources)} sources)")
+        return 0
+
+    data_dir = get_settings().data_dir
+    specimens = []
+    if args.with_specimens:
+        archive = osac.fetch_archive(data_dir / "reference" / "osac-lepidoptera-2018.zip")
+        specimens = osac.parse_archive(archive)
+    output = args.output or data_dir / "derived" / "reference.sqlite"
+    totals = build_database(output, tables, specimens)
+    print(f"Built {output}")
+    for table, rows in totals.items():
+        print(f"  {table}: {rows}")
+    return 0
+
+
 def main() -> int:
     """Main entry point for the CLI."""
     parser = create_parser()
@@ -140,6 +181,7 @@ def main() -> int:
         "info": cmd_info,
         "refresh": cmd_refresh,
         "serve": cmd_serve,
+        "refdb": cmd_refdb,
     }
 
     handler = commands.get(args.command)

@@ -1,0 +1,594 @@
+# Sources. Field meanings: refdb/models.py. After editing: butterfly-planner refdb docs
+
+[[source]]
+id = "inaturalist"
+name = "iNaturalist API"
+kind = "api"
+publisher = "iNaturalist"
+url = "https://api.inaturalist.org/v1/docs/"
+summary = "Community sightings with dates, places and photos."
+topics = ["sightings", "phenology"]
+regions = ["Global"]
+status = "in_use"
+script_access = "open"
+used_in = "src/butterfly_planner/datasources/inaturalist/"
+notes = "Taxon 47224 is butterflies (Papilionoidea); 47157 is all Lepidoptera, moths included."
+checked_on = 2027-01-02
+
+[[source]]
+id = "gbif"
+name = "GBIF occurrence API"
+kind = "api"
+publisher = "Global Biodiversity Information Facility"
+url = "https://www.gbif.org/developer/occurrence"
+summary = "Occurrence records pooled from museums, surveys and iNaturalist."
+topics = ["sightings", "specimens"]
+regions = ["Global"]
+status = "stub"
+script_access = "unknown"
+used_in = "src/butterfly_planner/services/gbif.py"
+notes = "The API at api.gbif.org answered scripts; this documentation page did not."
+
+[[source]]
+id = "open_meteo"
+name = "Open-Meteo weather APIs"
+kind = "api"
+publisher = "Open-Meteo"
+url = "https://open-meteo.com/en/docs"
+summary = "Forecast, historical archive since 1940 and ensemble forecasts. No key needed."
+topics = ["weather", "degree days", "sunshine"]
+regions = ["Global"]
+status = "in_use"
+script_access = "open"
+used_in = "src/butterfly_planner/datasources/weather/"
+checked_on = 2027-01-02
+
+[[source]]
+id = "usa_npn_agdd"
+name = "USA-NPN accumulated degree-day maps"
+kind = "api"
+publisher = "USA National Phenology Network"
+url = "https://www.usanpn.org/data/maps/AGDD"
+summary = "Gridded accumulated degree days at base 32F or 50F, since 1981."
+topics = ["degree days", "phenology"]
+regions = ["United States"]
+status = "candidate"
+script_access = "unknown"
+notes = "Details in .claude/research/gdd-data-sources.md."
+
+[[source]]
+id = "usa_npn_spring"
+name = "USA-NPN spring index maps"
+kind = "api"
+publisher = "USA National Phenology Network"
+url = "https://www.usanpn.org/data/maps/spring"
+summary = "Maps of spring leaf-out and bloom onset."
+topics = ["phenology"]
+regions = ["United States"]
+status = "candidate"
+script_access = "unknown"
+notes = "Requested in issue #39. The page returned a 503 error on 2027-01-02."
+
+[[source]]
+id = "prism"
+name = "PRISM climate data"
+kind = "api"
+publisher = "Oregon State University"
+url = "https://prism.oregonstate.edu/"
+summary = "Daily temperature grids at 800 m, finer than Open-Meteo in mountains."
+topics = ["weather", "degree days"]
+regions = ["United States"]
+status = "candidate"
+script_access = "open"
+checked_on = 2027-01-02
+
+[[source]]
+id = "noaa_ncei"
+name = "NOAA NCEI access data service"
+kind = "api"
+publisher = "NOAA"
+url = "https://www.ncei.noaa.gov/access/services/data/v1"
+summary = "Historical weather station records."
+topics = ["weather"]
+regions = ["United States"]
+status = "candidate"
+script_access = "unknown"
+notes = "Details in .claude/research/gdd-data-sources.md."
+
+[[source]]
+id = "wsu_agweathernet"
+name = "AgWeatherNet"
+kind = "api"
+publisher = "Washington State University"
+url = "https://weather.wsu.edu/"
+summary = "Weather stations with degree-day reports."
+topics = ["weather", "degree days"]
+regions = ["Washington"]
+status = "candidate"
+script_access = "unknown"
+notes = "Needs an account; API access needs permission."
+checked_on = 2027-01-02
+
+[[source]]
+id = "ridb"
+name = "Recreation.gov RIDB API"
+kind = "api"
+publisher = "Recreation.gov"
+url = "https://ridb.recreation.gov/docs"
+summary = "Federal campground and facility details. Needs a key."
+topics = ["camping"]
+regions = ["United States"]
+status = "stub"
+script_access = "open"
+used_in = "src/butterfly_planner/services/recreation.py"
+checked_on = 2027-01-02
+
+[[source]]
+id = "openrouteservice"
+name = "OpenRouteService"
+kind = "api"
+publisher = "HeiGIT"
+url = "https://openrouteservice.org/"
+summary = "Drive times and drive-time areas. Needs a key."
+topics = ["routing"]
+regions = ["Global"]
+status = "stub"
+script_access = "open"
+used_in = "src/butterfly_planner/services/routing.py"
+checked_on = 2027-01-02
+
+[[source]]
+id = "osac_lepidoptera"
+name = "North American Lepidoptera in the Oregon State Arthropod Collection"
+kind = "dataset"
+publisher = "Oregon State University"
+url = "https://journals3.library.oregonstate.edu/CatalogOSAC/article/view/5511"
+summary = "About 40,000 museum specimens of skippers, whites and swallowtails with place and date, 16,767 of them from Oregon and Washington."
+topics = ["specimens", "phenology"]
+regions = ["North America"]
+status = "seeded"
+script_access = "open"
+license = "CC BY-NC-SA 3.0 in the data file; the article page says CC BY 4.0"
+citation = "Shepard, J. H., Marshall, C. J., & Hammond, P. (2018). North American Lepidoptera in the Oregon State Arthropod Collection: Hesperiidae, Pieridae and Papilionidae. Catalog: Oregon State Arthropod Collection, 2(2). https://doi.org/10.5399/osu/cat_osac.2.2.4480"
+used_in = "src/butterfly_planner/datasources/osac/"
+notes = "Collecting effort is uneven, so record counts show when a species was collected, not how common it was. Downloaded on request and not committed."
+checked_on = 2027-01-02
+
+[[source]]
+id = "wba_county_records"
+name = "Washington butterfly county record summary"
+kind = "dataset"
+publisher = "Washington Butterfly Association"
+url = "https://wabutterflyassoc.org/wp-content/uploads/2026/01/CRS-28-Jan-2026.xlsx"
+summary = "Spreadsheet of which species are recorded in which county, January 2026."
+topics = ["species lists", "distribution"]
+regions = ["Washington"]
+status = "candidate"
+script_access = "open"
+checked_on = 2027-01-02
+
+[[source]]
+id = "lcbc_count_data"
+name = "Lane County Butterfly Club count data"
+kind = "dataset"
+publisher = "Lane County Butterfly Club"
+url = "https://www.lanebutterflies.org/count-data/"
+summary = "Yearly reports and species tables for the Metolius, Ochoco, Eugene and Browder Ridge counts."
+topics = ["counts", "phenology"]
+regions = ["Oregon"]
+status = "seeded"
+script_access = "open"
+notes = "Only headline totals are copied here. Ask the club before importing the species tables. The site asks for 10 seconds between requests."
+checked_on = 2027-01-02
+
+[[source]]
+id = "warren_2005"
+name = "Butterflies of Oregon: Their Taxonomy, Distribution, and Biology"
+kind = "publication"
+publisher = "C. P. Gillette Museum of Arthropod Diversity"
+url = "https://mountainscholar.org/bitstream/10217/81121/1/BSPMGILL_LofNA6.pdf"
+summary = "Species accounts for the whole state, with distribution, habitat and flight periods."
+topics = ["species accounts", "phenology", "distribution"]
+regions = ["Oregon"]
+status = "candidate"
+script_access = "open"
+license = "Copyright 2005"
+citation = "Warren, A. D. (2005). Butterflies of Oregon: Their Taxonomy, Distribution, and Biology. Lepidoptera of North America 6."
+notes = "Free PDF by an Oregon State University author. Record facts with a citation; do not copy text."
+checked_on = 2027-01-02
+
+[[source]]
+id = "ross_2003"
+name = "Butterflies of the H. J. Andrews Experimental Forest"
+kind = "publication"
+publisher = "Oregon State University"
+url = "https://andrewsforest.oregonstate.edu/pubs/pdf/pub3935.pdf"
+summary = "Master's thesis with a 1994 to 1995 butterfly inventory and species accounts for the western Cascades."
+topics = ["species accounts", "distribution"]
+regions = ["Oregon"]
+status = "candidate"
+script_access = "open"
+checked_on = 2027-01-02
+
+[[source]]
+id = "hinchliff_1994"
+name = "An Atlas of Oregon Butterflies"
+kind = "book"
+publisher = "Oregon State University Bookstores"
+url = "https://andrewsforest.oregonstate.edu/node/13942"
+summary = "Print atlas of Oregon butterfly distribution, 1994."
+topics = ["distribution"]
+regions = ["Oregon"]
+status = "candidate"
+script_access = "offline"
+notes = "The link is a library listing found by search; it returned a 404 error on 2027-01-02."
+
+[[source]]
+id = "wba_species_summary"
+name = "Summary of Washington Butterflies"
+kind = "publication"
+publisher = "Washington Butterfly Association"
+url = "https://wabutterflyassoc.org/wp-content/uploads/2026/01/Summary-of-Washington-butterflies-28-Jan-2026.pdf"
+summary = "Checklist with county records, food plants and overwintering stage, January 2026."
+topics = ["species lists", "host plants"]
+regions = ["Washington"]
+status = "candidate"
+script_access = "open"
+checked_on = 2027-01-02
+
+[[source]]
+id = "wba_blues_key"
+name = "Key to the Blues of Washington"
+kind = "publication"
+publisher = "Washington Butterfly Association"
+url = "https://wabutterflyassoc.org/wp-content/uploads/2024/11/Key-to-the-Blues-3-1-2023-1.pdf"
+summary = "Identification key that also covers most Oregon blues."
+topics = ["identification"]
+regions = ["Oregon", "Washington"]
+status = "candidate"
+script_access = "open"
+checked_on = 2027-01-02
+
+[[source]]
+id = "blm_cascade_siskiyou"
+name = "Cascade-Siskiyou butterfly guide"
+kind = "publication"
+publisher = "Bureau of Land Management"
+url = "https://www.blm.gov/sites/default/files/docs/2026-03/orwa-csnm-butterfly-guide.pdf"
+summary = "Guide to the roughly 120 species of the national monument."
+topics = ["identification", "species lists"]
+regions = ["Oregon"]
+status = "candidate"
+script_access = "open"
+checked_on = 2027-01-02
+
+[[source]]
+id = "xerces_publications"
+name = "Xerces Society publications library"
+kind = "publication"
+publisher = "Xerces Society"
+url = "https://www.xerces.org/publications-library"
+summary = "Pollinator conservation guides and plant lists."
+topics = ["conservation", "host plants"]
+regions = ["North America"]
+status = "candidate"
+script_access = "unknown"
+checked_on = 2027-01-02
+
+[[source]]
+id = "pyle_labar_2018"
+name = "Butterflies of the Pacific Northwest"
+kind = "book"
+publisher = "Timber Press"
+url = "https://www.lanebutterflies.org/books/"
+summary = "Regional field guide, 2018."
+topics = ["identification", "species accounts"]
+regions = ["Oregon", "Washington"]
+status = "candidate"
+script_access = "offline"
+citation = "Pyle, R. M., & LaBar, C. C. (2018). Butterflies of the Pacific Northwest. Timber Press."
+notes = "The link is the Lane County Butterfly Club's book page."
+checked_on = 2027-01-02
+
+[[source]]
+id = "bjorklund_lane"
+name = "Finding Lane County Butterflies"
+kind = "book"
+publisher = "Neil Bjorklund"
+url = "https://www.lanebutterflies.org/books/"
+summary = "Site guide to 35 places, with when to go, directions and likely species. Fifth edition."
+topics = ["places", "phenology"]
+regions = ["Oregon"]
+status = "candidate"
+script_access = "offline"
+checked_on = 2027-01-02
+
+[[source]]
+id = "wba_gnum"
+name = "G'num, the Washington Butterfly Association newsletter"
+kind = "newsletter"
+publisher = "Washington Butterfly Association"
+url = "https://wabutterflyassoc.org/newsletter-archive/"
+summary = "Quarterly PDF archive with trip reports that name places and species."
+topics = ["trip reports", "events"]
+regions = ["Washington"]
+status = "candidate"
+script_access = "open"
+checked_on = 2027-01-02
+
+[[source]]
+id = "pollinator_times"
+name = "The Pollinator Times"
+kind = "newsletter"
+publisher = "Pollinator Project Rogue Valley"
+url = "https://www.pollinatorprojectroguevalley.org/the-pollinator-times"
+summary = "Mostly monthly newsletter archive on southern Oregon pollinators."
+topics = ["events", "pollinators"]
+regions = ["Oregon"]
+status = "candidate"
+script_access = "open"
+checked_on = 2027-01-02
+
+[[source]]
+id = "npso_bulletin"
+name = "Native Plant Society of Oregon Bulletin"
+kind = "newsletter"
+publisher = "Native Plant Society of Oregon"
+url = "https://www.npsoregon.org/wp/bulletin/"
+summary = "Bulletins from 1979 on, with chapter hikes and plant articles."
+topics = ["wildflowers", "events"]
+regions = ["Oregon"]
+status = "candidate"
+script_access = "open"
+notes = "The site asks for 10 seconds between requests. The folder runs to 2024; newer issues are posted elsewhere on the site."
+checked_on = 2027-01-02
+
+[[source]]
+id = "dlt_newsletter"
+name = "Deschutes Land Trust newsletters"
+kind = "newsletter"
+publisher = "Deschutes Land Trust"
+url = "https://www.deschuteslandtrust.org/news/newsletters"
+summary = "Newsletters from 2010 on, covering preserves that include the Metolius Preserve."
+topics = ["places", "events"]
+regions = ["Oregon"]
+status = "candidate"
+script_access = "no_ai"
+checked_on = 2027-01-02
+
+[[source]]
+id = "butterflies_of_oregon"
+name = "Butterflies of Oregon website"
+kind = "website"
+publisher = "Butterflies of Oregon"
+url = "https://www.butterfliesoforegon.com/"
+summary = "Photos and identification help for each of the state's regular species."
+topics = ["identification", "species accounts"]
+regions = ["Oregon"]
+status = "candidate"
+script_access = "open"
+checked_on = 2027-01-02
+
+[[source]]
+id = "northwest_butterflies"
+name = "Northwest Butterflies blog"
+kind = "website"
+publisher = "Northwest Butterflies"
+url = "https://northwestbutterflies.blogspot.com/"
+summary = "Regional field notes and identification posts."
+topics = ["identification", "trip reports"]
+regions = ["Oregon", "Washington"]
+status = "candidate"
+script_access = "unknown"
+checked_on = 2027-01-02
+
+[[source]]
+id = "bamona"
+name = "Butterflies and Moths of North America"
+kind = "website"
+publisher = "Butterflies and Moths of North America"
+url = "https://www.butterfliesandmoths.org/"
+summary = "Species pages and verified sightings, moths included."
+topics = ["sightings", "species accounts"]
+regions = ["North America"]
+status = "candidate"
+script_access = "blocked"
+notes = "Returned a 403 error to a script on 2027-01-02."
+
+[[source]]
+id = "naba_checklist"
+name = "NABA checklist of North American butterflies"
+kind = "website"
+publisher = "North American Butterfly Association"
+url = "https://naba.org/butterfly-names-checklist/"
+summary = "Standard English names, used by the butterfly counts."
+topics = ["species lists"]
+regions = ["North America"]
+status = "candidate"
+script_access = "unknown"
+checked_on = 2027-01-02
+
+[[source]]
+id = "uspest"
+name = "USPEST.org"
+kind = "website"
+publisher = "Oregon IPM Center, Oregon State University"
+url = "https://uspest.org/"
+summary = "Degree-day calculator and insect phenology models."
+topics = ["degree days", "phenology"]
+regions = ["United States"]
+status = "candidate"
+script_access = "no_ai"
+notes = "robots.txt refuses some AI crawlers and some calculator folders to everyone."
+checked_on = 2027-01-02
+
+[[source]]
+id = "isu_degree_days"
+name = "Growing degree days for insect pests"
+kind = "website"
+publisher = "Iowa State University Extension"
+url = "https://crops.extension.iastate.edu/encyclopedia/growing-degree-days-insect-pests"
+summary = "Worked examples of degree-day models for insects."
+topics = ["degree days"]
+regions = ["United States"]
+status = "candidate"
+script_access = "unknown"
+checked_on = 2027-01-02
+
+[[source]]
+id = "oregon_wildflowers"
+name = "Oregon Wildflowers"
+kind = "website"
+publisher = "OregonWildflowers.org"
+url = "https://www.oregonwildflowers.org/"
+summary = "Trip reports by place and date, showing what was in bloom."
+topics = ["wildflowers", "trip reports", "phenology"]
+regions = ["Oregon", "Washington"]
+status = "candidate"
+script_access = "open"
+checked_on = 2027-01-02
+
+[[source]]
+id = "oregonflora"
+name = "OregonFlora"
+kind = "website"
+publisher = "OregonFlora"
+url = "https://oregonflora.org/"
+summary = "Plant records, maps and photos for the state's flora."
+topics = ["wildflowers", "host plants"]
+regions = ["Oregon"]
+status = "candidate"
+script_access = "blocked"
+notes = "robots.txt refuses all crawlers. Ask for a data export instead."
+checked_on = 2027-01-02
+
+[[source]]
+id = "northwest_wildflowers"
+name = "Northwest Wildflowers"
+kind = "website"
+publisher = "Northwest Wildflowers"
+url = "https://nwwildflowers.com/"
+summary = "Estimated peak bloom by place."
+topics = ["wildflowers", "phenology", "places"]
+regions = ["Oregon", "Washington"]
+status = "candidate"
+script_access = "blocked"
+notes = "Returned a 403 error to a script, and robots.txt refuses AI crawlers."
+
+[[source]]
+id = "lcbc_field_trips"
+name = "Lane County Butterfly Club field trips and counts"
+kind = "calendar"
+publisher = "Lane County Butterfly Club"
+url = "https://www.lanebutterflies.org/field-trips/"
+summary = "Field trips and the four annual counts. The club was the Eugene-Springfield NABA chapter until December 2023."
+topics = ["events", "counts"]
+regions = ["Oregon"]
+status = "seeded"
+script_access = "open"
+checked_on = 2027-01-02
+
+[[source]]
+id = "lcbc_meetings"
+name = "Lane County Butterfly Club meetings"
+kind = "calendar"
+publisher = "Lane County Butterfly Club"
+url = "https://www.lanebutterflies.org/meetings/"
+summary = "Free talks, four a year."
+topics = ["events"]
+regions = ["Oregon"]
+status = "seeded"
+script_access = "open"
+checked_on = 2027-01-02
+
+[[source]]
+id = "wba_field_trips"
+name = "Washington Butterfly Association field trips"
+kind = "calendar"
+publisher = "Washington Butterfly Association"
+url = "https://wabutterflyassoc.org/field-trips/"
+summary = "Trips from April through August."
+topics = ["events"]
+regions = ["Washington"]
+status = "candidate"
+script_access = "open"
+checked_on = 2027-01-02
+
+[[source]]
+id = "dlt_walks"
+name = "Deschutes Land Trust walks and hikes"
+kind = "calendar"
+publisher = "Deschutes Land Trust"
+url = "https://www.deschuteslandtrust.org/hikes-events/all-walks-hikes"
+summary = "Guided walks on Central Oregon preserves."
+topics = ["events", "places"]
+regions = ["Oregon"]
+status = "candidate"
+script_access = "no_ai"
+checked_on = 2027-01-02
+
+[[source]]
+id = "npso_calendar"
+name = "Native Plant Society of Oregon events"
+kind = "calendar"
+publisher = "Native Plant Society of Oregon"
+url = "https://www.npsoregon.org/wp/events/list/"
+summary = "Chapter hikes and talks across the state."
+topics = ["events", "wildflowers"]
+regions = ["Oregon"]
+status = "candidate"
+script_access = "blocked"
+notes = "A browser check stops scripts."
+checked_on = 2027-01-02
+
+[[source]]
+id = "mount_pisgah_arboretum"
+name = "Mount Pisgah Arboretum wildflower festival"
+kind = "calendar"
+publisher = "Mount Pisgah Arboretum"
+url = "https://mountpisgaharboretum.org/festivals-events/wildflower-music-festival/"
+summary = "Annual May festival with a display of over 300 local species and guided walks."
+topics = ["events", "wildflowers"]
+regions = ["Oregon"]
+status = "seeded"
+script_access = "open"
+checked_on = 2027-01-02
+
+[[source]]
+id = "siskiyou_field_institute"
+name = "Siskiyou Field Institute events"
+kind = "calendar"
+publisher = "Siskiyou Field Institute"
+url = "https://thesfi.org/events/"
+summary = "Talks and field days in the Klamath-Siskiyou region."
+topics = ["events"]
+regions = ["Oregon"]
+status = "candidate"
+script_access = "unknown"
+checked_on = 2027-01-02
+
+[[source]]
+id = "vesper_meadow"
+name = "Vesper Meadow events"
+kind = "calendar"
+publisher = "Vesper Meadow Education Program"
+url = "https://www.vespermeadow.org/new-events"
+summary = "Volunteer and science days near Ashland, including butterfly surveys."
+topics = ["events", "pollinators"]
+regions = ["Oregon"]
+status = "candidate"
+script_access = "unknown"
+checked_on = 2027-01-02
+
+[[source]]
+id = "gorge_friends"
+name = "Friends of the Columbia Gorge events"
+kind = "calendar"
+publisher = "Friends of the Columbia Gorge"
+url = "https://gorgefriends.org/events/"
+summary = "Guided outings in the Gorge."
+topics = ["events", "places"]
+regions = ["Oregon", "Washington"]
+status = "candidate"
+script_access = "unknown"
+checked_on = 2027-01-02

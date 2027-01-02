@@ -1,0 +1,76 @@
+# Headline totals from organised butterfly counts, one row per count day.
+
+[[count]]
+place_id = "metolius"
+count_date = 2024-07-13
+species = 42
+individuals = 656
+observers = 14
+url = "https://www.lanebutterflies.org/metolius-count-2024/"
+notes = "Unusually hot, 100F."
+source_id = "lcbc_count_data"
+
+[[count]]
+place_id = "metolius"
+count_date = 2025-07-12
+species = 37
+individuals = 752
+observers = 18
+url = "https://www.lanebutterflies.org/metolius-count-2025/"
+notes = "Five children also took part."
+source_id = "lcbc_count_data"
+
+[[count]]
+place_id = "metolius"
+count_date = 2026-07-11
+species = 45
+individuals = 724
+observers = 21
+url = "https://www.lanebutterflies.org/metolius-count-2026/"
+source_id = "lcbc_count_data"
+
+[[count]]
+place_id = "ochoco"
+count_date = 2024-06-29
+species = 36
+individuals = 477
+url = "https://www.lanebutterflies.org/ochoco-count-2024/"
+notes = "Cloudy. About 20 people."
+source_id = "lcbc_count_data"
+
+[[count]]
+place_id = "ochoco"
+count_date = 2025-06-28
+species = 40
+individuals = 600
+observers = 13
+url = "https://www.lanebutterflies.org/ochoco-count-2025-2/"
+source_id = "lcbc_count_data"
+
+[[count]]
+place_id = "eugene"
+count_date = 2026-07-04
+species = 21
+individuals = 512
+url = "https://www.lanebutterflies.org/eugene-count-2026/"
+notes = "Includes extra sites. The four traditional sites alone had 18 species and 471 individuals."
+source_id = "lcbc_count_data"
+
+[[count]]
+place_id = "browder_ridge"
+count_date = 2025-07-30
+species = 31
+individuals = 7066
+observers = 8
+url = "https://www.lanebutterflies.org/browder-ridge-count-2025/"
+notes = "6,500 of these were California Tortoiseshells."
+source_id = "lcbc_count_data"
+
+[[count]]
+place_id = "browder_ridge"
+count_date = 2026-07-18
+species = 42
+individuals = 1117
+observers = 14
+url = "https://www.lanebutterflies.org/browder-ridge-count-2026/"
+source_id = "lcbc_count_data"

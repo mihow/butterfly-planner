@@ -1,0 +1,76 @@
+# Places. Give coordinates only when the source publishes them.
+
+[[place]]
+id = "metolius"
+name = "Metolius count circle, Camp Sherman"
+state = "OR"
+lat = 44.473
+lon = -121.64
+access = "Drive and stop, with an optional hike up Black Butte"
+notes = "Centered on Allingham Guard Station. Mostly riparian, with dry ground east of Green Ridge."
+source_id = "lcbc_count_data"
+
+[[place]]
+id = "ochoco"
+name = "Ochoco count circle, Big Summit Prairie"
+state = "OR"
+lat = 44.3687
+lon = -120.2667
+access = "Drive and stop"
+notes = "The prairie itself is private; the national forest surrounds it."
+source_id = "lcbc_count_data"
+
+[[place]]
+id = "eugene"
+name = "Eugene count circle"
+state = "OR"
+lat = 44.0335
+lon = -123.0886
+access = "Walks of about 2 to 5 miles"
+source_id = "lcbc_count_data"
+
+[[place]]
+id = "browder_ridge"
+name = "Browder Ridge count circle, Iron Mountain and Frissell Ridge"
+state = "OR"
+lat = 44.3158
+lon = -122.0855
+access = "Iron Mountain is a 3.3 mile hike with almost 2,000 feet of climb; Frissell Ridge is drive and stop"
+source_id = "lcbc_count_data"
+
+[[place]]
+id = "west_eugene_wetlands"
+name = "West Eugene Wetlands"
+state = "OR"
+access = "The flattest of the Eugene count routes"
+source_id = "lcbc_field_trips"
+
+[[place]]
+id = "mount_pisgah"
+name = "Mount Pisgah Arboretum, Howard Buford Recreation Area"
+state = "OR"
+access = "1.5 to 3 miles of easy trail on the count route; county parks pass or day pass"
+source_id = "lcbc_count_data"
+
+[[place]]
+id = "fir_butte_road"
+name = "Fir Butte Road area, Eugene"
+state = "OR"
+notes = "Fender's blue site. Sensitive species; go with the club."
+source_id = "lcbc_field_trips"
+
+[[place]]
+id = "lost_creek_road"
+name = "Lost Creek Road, Dexter"
+state = "OR"
+access = "Drive and stop, little walking"
+notes = "The club generally sees 10 to 15 species in August."
+source_id = "lcbc_field_trips"
+
+[[place]]
+id = "wolf_mountain_road"
+name = "Wolf Mountain Road, Oakridge"
+state = "OR"
+access = "Drive and stop on forest roads"
+notes = "The club generally sees about 33 species in late July."
+source_id = "lcbc_field_trips"
