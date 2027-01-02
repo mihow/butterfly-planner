@@ -1,0 +1,85 @@
+# Dated events. Add a date only once the organiser has published it; never infer one.
+
+[[event]]
+id = "lost_creek_2026_04"
+name = "Lost Creek Road field trip"
+kind = "walk"
+start_date = 2026-04-18
+place_id = "lost_creek_road"
+status = "held"
+url = "https://www.lanebutterflies.org/field-trips/"
+source_id = "lcbc_field_trips"
+
+[[event]]
+id = "fenders_blue_2026"
+name = "Fender's blue field trip"
+kind = "walk"
+start_date = 2026-05-08
+place_id = "fir_butte_road"
+notes = "Scheduled on short notice within a May 2 to 16 window."
+status = "held"
+url = "https://www.lanebutterflies.org/field-trips/"
+source_id = "lcbc_field_trips"
+
+[[event]]
+id = "ochoco_count_2026"
+name = "Ochoco butterfly count"
+kind = "count"
+start_date = 2026-06-27
+place_id = "ochoco"
+notes = "Cancelled for weather."
+status = "cancelled"
+url = "https://www.lanebutterflies.org/field-trips/"
+source_id = "lcbc_field_trips"
+
+[[event]]
+id = "eugene_count_2026"
+name = "Eugene butterfly count"
+kind = "count"
+start_date = 2026-07-04
+place_id = "eugene"
+status = "held"
+url = "https://www.lanebutterflies.org/field-trips/"
+source_id = "lcbc_field_trips"
+
+[[event]]
+id = "metolius_count_2026"
+name = "Metolius butterfly count"
+kind = "count"
+start_date = 2026-07-11
+place_id = "metolius"
+notes = "Usually close to the second Saturday in July."
+status = "held"
+url = "https://www.lanebutterflies.org/field-trips/"
+source_id = "lcbc_field_trips"
+
+[[event]]
+id = "browder_ridge_count_2026"
+name = "Browder Ridge butterfly count"
+kind = "count"
+start_date = 2026-07-18
+place_id = "browder_ridge"
+status = "held"
+url = "https://www.lanebutterflies.org/field-trips/"
+source_id = "lcbc_field_trips"
+
+[[event]]
+id = "lcbc_talk_2027_02"
+name = "Right Plant, Right Bee talk"
+kind = "talk"
+start_date = 2027-02-10
+notes = "Hilyard Community Center, Eugene, 7:15 pm."
+status = "announced"
+url = "https://www.lanebutterflies.org/meetings/"
+source_id = "lcbc_meetings"
+
+[[event]]
+id = "mount_pisgah_festival_2027"
+name = "Mount Pisgah Wildflower Festival"
+kind = "festival"
+start_date = 2027-05-16
+place_id = "mount_pisgah"
+notes = "10 am to 5 pm."
+status = "announced"
+url = "https://mountpisgaharboretum.org/festivals-events/wildflower-music-festival/"
+source_id = "mount_pisgah_arboretum"
