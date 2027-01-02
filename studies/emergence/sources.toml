@@ -1,0 +1,56 @@
+# Provenance registry: every layer, figure and page names its sources by id.
+
+[[source]]
+id = "inaturalist"
+name = "iNaturalist research-grade observations of Lepidoptera"
+publisher = "iNaturalist"
+url = "https://api.inaturalist.org/v2/observations"
+license = "Dates, places and identifications used as facts; photos and observer names are not used"
+license_url = "https://www.inaturalist.org/pages/terms"
+attribution = "iNaturalist community. Observations from Oregon, Washington and northern California, inaturalist.org"
+used_for = "Where and when adult butterflies and moths were seen"
+
+[[source]]
+id = "terrain_tiles"
+name = "Terrain Tiles (Terrarium elevation), zoom 8"
+publisher = "Mapzen, hosted by the AWS Open Data programme"
+url = "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png"
+license = "Open data; composite of public sources with attribution"
+license_url = "https://github.com/tilezen/joerd/blob/master/docs/attribution.md"
+attribution = "Terrain Tiles by Mapzen; 3DEP, SRTM and GMTED2010 courtesy of the U.S. Geological Survey; ETOPO1 by NOAA; Canadian elevation contains information licensed under the Open Government Licence – Canada"
+used_for = "Shaded relief background and the elevation of each record"
+
+[[source]]
+id = "natural_earth"
+name = "Natural Earth 1:10m vectors"
+publisher = "Natural Earth"
+url = "https://naciscdn.org/naturalearth/10m/"
+license = "Public domain"
+license_url = "https://www.naturalearthdata.com/about/terms-of-use/"
+attribution = "Made with Natural Earth"
+used_for = "State lines, rivers, lakes, highways, peaks and city names"
+
+[[source]]
+id = "geonames"
+name = "GeoNames places with 500 or more people"
+publisher = "GeoNames"
+url = "https://download.geonames.org/export/dump/cities500.zip"
+license = "CC BY 4.0"
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+attribution = "GeoNames, geonames.org, CC BY 4.0"
+used_for = "Small-town labels"
+
+[[method]]
+id = "adult_filter"
+summary = "Records marked egg, caterpillar or pupa are dropped. Where 10 or more records of a species carry a life stage and at least 10 % of those are immature, only records marked adult are kept; otherwise unmarked records count as adults. Records with a stated accuracy worse than 5 km are dropped."
+code = "src/spatial_project/analysis/records.py"
+
+[[method]]
+id = "record_elevation"
+summary = "Elevation at the record's coordinates from the nearest pixel of the zoom 8 elevation tiles (about 430 m), rounded to 20 m. In steep country it can be off by a few hundred metres."
+code = "src/spatial_project/analysis/records.py"
+
+[[method]]
+id = "elevation_lag"
+summary = "First-flight date (day by which 10 % of adult records had occurred) of each species below 300 m and above 1,200 m, for species with 30 or more records in both bands; the figure is the median difference in days across species."
+code = "src/spatial_project/analysis/emergence.py"

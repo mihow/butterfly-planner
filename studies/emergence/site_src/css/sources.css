@@ -1,0 +1,9 @@
+/* Sources page. */
+#sources-table tr:target { outline: 2px solid var(--focus); outline-offset: -2px; }
+.src-id { display: block; color: var(--muted); font-family: var(--mono); font-size: 0.8rem; }
+.fig-values { margin: 0; padding-left: 1rem; }
+td { font-size: 0.9rem; }
+#sources-table td:first-child { min-width: 12rem; overflow-wrap: anywhere; }
+#figures-table td:first-child { min-width: 9rem; }
+.fig-values li { white-space: nowrap; }
+.src-note { color: var(--muted); font-size: 0.8rem; }

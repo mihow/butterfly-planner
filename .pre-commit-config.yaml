@@ -2,6 +2,9 @@
 # Install: pre-commit install
 # Run manually: pre-commit run --all-files
 
+# Third-party files, committed byte for byte (their checksums are tested)
+exclude: ^studies/emergence/site_src/vendor/
+
 repos:
   # Ruff - Fast Python linter and formatter
   - repo: https://github.com/astral-sh/ruff-pre-commit
@@ -20,6 +23,7 @@ repos:
     rev: v1.14.1
     hooks:
       - id: mypy
+        exclude: ^studies/  # has its own environment and runs pyright
         additional_dependencies:
           - pydantic>=2.0.0
           - pydantic-settings>=2.0.0
@@ -38,5 +42,6 @@ repos:
       - id: check-json
       - id: check-added-large-files
         args: [--maxkb=1000]
+        exclude: ^studies/emergence/data/processed/site/relief\.jpg$
       - id: check-merge-conflict
       - id: detect-private-key

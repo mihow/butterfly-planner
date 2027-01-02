@@ -1,0 +1,104 @@
+{
+ "figures": [
+  {
+   "id": "n_records",
+   "label": "Adult records on the map",
+   "value": 224364,
+   "unit": "count",
+   "kind": "modelled",
+   "source_ids": [
+    "inaturalist"
+   ],
+   "method_id": "adult_filter",
+   "from": []
+  },
+  {
+   "id": "n_hexes",
+   "label": "Hexagons with records",
+   "value": 944,
+   "unit": "count",
+   "kind": "modelled",
+   "source_ids": [
+    "inaturalist"
+   ],
+   "method_id": "adult_filter",
+   "from": []
+  },
+  {
+   "id": "n_butterflies",
+   "label": "Butterfly species",
+   "value": 186,
+   "unit": "count",
+   "kind": "modelled",
+   "source_ids": [
+    "inaturalist"
+   ],
+   "method_id": "adult_filter",
+   "from": []
+  },
+  {
+   "id": "n_moths",
+   "label": "Moth species",
+   "value": 1650,
+   "unit": "count",
+   "kind": "modelled",
+   "source_ids": [
+    "inaturalist"
+   ],
+   "method_id": "adult_filter",
+   "from": []
+  },
+  {
+   "id": "butterflies_lag",
+   "label": "Median delay of first flight, high against low ground (butterflies)",
+   "value": 35.0,
+   "unit": "days",
+   "kind": "modelled",
+   "source_ids": [
+    "inaturalist",
+    "terrain_tiles"
+   ],
+   "method_id": "elevation_lag",
+   "from": []
+  },
+  {
+   "id": "butterflies_lag_n",
+   "label": "Species compared (butterflies)",
+   "value": 61,
+   "unit": "count",
+   "kind": "modelled",
+   "source_ids": [
+    "inaturalist",
+    "terrain_tiles"
+   ],
+   "method_id": "elevation_lag",
+   "from": []
+  },
+  {
+   "id": "moths_lag",
+   "label": "Median delay of first flight, high against low ground (moths)",
+   "value": 26.0,
+   "unit": "days",
+   "kind": "modelled",
+   "source_ids": [
+    "inaturalist",
+    "terrain_tiles"
+   ],
+   "method_id": "elevation_lag",
+   "from": []
+  },
+  {
+   "id": "moths_lag_n",
+   "label": "Species compared (moths)",
+   "value": 21,
+   "unit": "count",
+   "kind": "modelled",
+   "source_ids": [
+    "inaturalist",
+    "terrain_tiles"
+   ],
+   "method_id": "elevation_lag",
+   "from": []
+  }
+ ]
+}

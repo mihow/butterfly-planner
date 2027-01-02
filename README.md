@@ -41,6 +41,12 @@ make verify
 make help
 ```
 
+## Studies
+
+- [Butterfly and moth emergence map](studies/emergence/README.md): an animated map of
+  when adults fly across Oregon, Washington and northern California. It has its own
+  environment and Makefile.
+
 ## Project Structure
 
 ```

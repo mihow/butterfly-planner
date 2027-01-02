@@ -1,0 +1,29 @@
+# Lint, types, tests and a strict build of studies/emergence. Uses the committed data:
+# no downloads from iNaturalist and nothing is deployed.
+name: Emergence map
+
+on:
+  push:
+    branches: [main]
+    paths: ['studies/emergence/**', '.github/workflows/emergence.yml']
+  pull_request:
+    paths: ['studies/emergence/**', '.github/workflows/emergence.yml']
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: studies/emergence
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+      - run: make install-dev
+      - run: make ci
+      - run: uv run playwright install --with-deps chromium
+      - run: make e2e

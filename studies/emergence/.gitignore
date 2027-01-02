@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+/build/
+/dist/
+
+# Tooling
+.pytest_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# Data tiers: raw and interim are rebuildable; processed/ is committed.
+# The repository root ignores every data/ folder; this study commits processed/.
+!/data/
+data/raw/
+data/interim/
+data/big
+# Private inputs (scans, records with names): kept in the asset store, see docs/assets.md
+data/input/private/
+
+# Built site and screenshots
+/site/
+/screenshots/
+
+# Local settings and secrets
+.env
+.env.*
+.claude/settings.local.json
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# QGIS sidecars
+*.qgs~
+*.qgz~
