@@ -1,0 +1,13254 @@
+{
+ "count": 224364,
+ "bbox": [
+  -124.9,
+  40.4,
+  -116.4,
+  49.05
+ ],
+ "map_bbox": [
+  -145.0,
+  36.0,
+  -97.0,
+  53.5
+ ],
+ "years": [
+  1948,
+  2027
+ ],
+ "elev_step_m": 20,
+ "hexes": 944,
+ "min_group_records": 20,
+ "min_species_records": 8,
+ "first_flight_quantile": 0.1,
+ "columns": [
+  "lon",
+  "lat",
+  "species",
+  "hex",
+  "elev"
+ ],
+ "day_offsets": [
+  0,
+  18,
+  36,
+  45,
+  67,
+  78,
+  83,
+  113,
+  129,
+  139,
+  156,
+  182,
+  197,
+  214,
+  234,
+  254,
+  267,
+  276,
+  289,
+  299,
+  315,
+  325,
+  340,
+  355,
+  376,
+  393,
+  411,
+  424,
+  456,
+  499,
+  518,
+  550,
+  579,
+  594,
+  611,
+  672,
+  727,
+  769,
+  801,
+  837,
+  887,
+  939,
+  980,
+  1009,
+  1037,
+  1095,
+  1123,
+  1143,
+  1175,
+  1206,
+  1244,
+  1275,
+  1326,
+  1366,
+  1396,
+  1426,
+  1469,
+  1524,
+  1584,
+  1643,
+  1651,
+  1744,
+  1822,
+  1880,
+  1936,
+  1988,
+  2076,
+  2201,
+  2328,
+  2420,
+  2499,
+  2563,
+  2694,
+  2774,
+  2872,
+  3024,
+  3252,
+  3512,
+  3818,
+  4103,
+  4308,
+  4502,
+  4741,
+  4960,
+  5141,
+  5402,
+  5712,
+  6032,
+  6332,
+  6637,
+  6923,
+  7276,
+  7576,
+  7931,
+  8314,
+  8826,
+  9408,
+  9851,
+  10261,
+  10628,
+  11104,
+  11523,
+  11817,
+  12174,
+  12704,
+  13178,
+  13573,
+  14021,
+  14581,
+  15341,
+  16066,
+  16636,
+  17159,
+  17665,
+  18310,
+  19067,
+  19782,
+  20481,
+  20916,
+  21492,
+  22206,
+  22787,
+  23532,
+  24268,
+  25096,
+  25918,
+  26540,
+  27185,
+  27965,
+  28658,
+  29825,
+  30776,
+  31713,
+  32548,
+  33216,
+  33920,
+  34688,
+  35422,
+  36194,
+  37006,
+  37703,
+  38603,
+  39481,
+  40444,
+  41650,
+  42992,
+  44099,
+  45183,
+  46441,
+  47628,
+  48619,
+  49803,
+  51161,
+  52448,
+  53752,
+  54734,
+  55784,
+  56914,
+  57990,
+  59279,
+  60260,
+  61331,
+  62467,
+  63825,
+  65218,
+  66622,
+  67901,
+  69278,
+  70723,
+  72111,
+  73413,
+  74894,
+  76257,
+  77896,
+  80029,
+  82178,
+  84357,
+  86381,
+  88064,
+  89386,
+  91128,
+  93060,
+  94783,
+  96552,
+  98382,
+  100729,
+  103064,
+  105667,
+  108001,
+  110259,
+  112147,
+  114121,
+  116040,
+  118013,
+  120204,
+  122419,
+  124416,
+  126358,
+  128092,
+  129983,
+  132571,
+  134838,
+  137400,
+  139577,
+  142144,
+  144396,
+  146462,
+  148591,
+  150966,
+  153049,
+  154680,
+  156264,
+  158002,
+  159533,
+  160954,
+  162434,
+  163922,
+  165276,
+  166775,
+  168141,
+  169455,
+  170935,
+  172483,
+  174015,
+  175454,
+  176718,
+  177995,
+  179423,
+  180619,
+  181805,
+  183020,
+  184226,
+  185608,
+  186807,
+  187856,
+  188829,
+  189847,
+  190881,
+  191980,
+  193002,
+  193922,
+  194873,
+  195838,
+  196807,
+  197783,
+  198640,
+  199403,
+  200163,
+  200889,
+  201861,
+  202787,
+  203670,
+  204472,
+  205232,
+  206001,
+  206621,
+  207209,
+  207824,
+  208343,
+  208895,
+  209524,
+  210080,
+  210605,
+  211129,
+  211621,
+  212131,
+  212576,
+  213104,
+  213543,
+  213867,
+  214254,
+  214674,
+  215027,
+  215289,
+  215594,
+  215900,
+  216225,
+  216553,
+  216851,
+  217148,
+  217477,
+  217854,
+  218180,
+  218440,
+  218624,
+  218799,
+  218980,
+  219185,
+  219435,
+  219664,
+  219880,
+  220074,
+  220272,
+  220420,
+  220622,
+  220769,
+  220895,
+  221007,
+  221117,
+  221209,
+  221310,
+  221404,
+  221504,
+  221623,
+  221689,
+  221762,
+  221843,
+  221966,
+  222049,
+  222232,
+  222282,
+  222352,
+  222421,
+  222503,
+  222583,
+  222655,
+  222734,
+  222800,
+  222845,
+  222899,
+  222956,
+  222997,
+  223034,
+  223068,
+  223107,
+  223136,
+  223168,
+  223207,
+  223238,
+  223270,
+  223305,
+  223346,
+  223388,
+  223417,
+  223434,
+  223459,
+  223498,
+  223530,
+  223550,
+  223575,
+  223616,
+  223668,
+  223704,
+  223775,
+  223807,
+  223826,
+  223852,
+  223896,
+  223928,
+  223951,
+  223988,
+  224012,
+  224042,
+  224067,
+  224103,
+  224130,
+  224143,
+  224157,
+  224171,
+  224185,
+  224225,
+  224260,
+  224275,
+  224286,
+  224325,
+  224347,
+  224364
+ ],
+ "species": [
+  [
+   47153,
+   "Cydia pomonella",
+   "Codling Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   47226,
+   "Papilio rutulus",
+   "Western Tiger Swallowtail",
+   "Swallowtails and Parnassians",
+   1
+  ],
+  [
+   47916,
+   "Actias luna",
+   "North American Luna Moth",
+   "Emperor and Giant Silk Moths",
+   0
+  ],
+  [
+   47919,
+   "Antheraea polyphemus",
+   "Polyphemus Moth",
+   "Emperor and Giant Silk Moths",
+   0
+  ],
+  [
+   48162,
+   "Xestia xanthographa",
+   "Square-spot Rustic",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   48464,
+   "Retinia metallica",
+   "Ponderosa Pine Caterpillar Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   48468,
+   "Rhyacionia zozana",
+   "Ponderosa Pine Tip Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   48548,
+   "Vanessa cardui",
+   "Painted Lady",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   48549,
+   "Vanessa virginiensis",
+   "American Lady",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   48662,
+   "Danaus plexippus",
+   "Monarch",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   48907,
+   "Orgyia pseudotsugata",
+   "Douglas-fir tussock moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   49133,
+   "Vanessa atalanta",
+   "Red Admiral",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   49150,
+   "Dione vanillae",
+   "Gulf Fritillary",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   49348,
+   "Hyles lineata",
+   "White-lined Sphinx",
+   "Sphinx Moths",
+   0
+  ],
+  [
+   49716,
+   "Paonias excaecata",
+   "Blinded Sphinx",
+   "Sphinx Moths",
+   0
+  ],
+  [
+   49920,
+   "Nymphalis californica",
+   "California Tortoiseshell",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   49972,
+   "Battus philenor",
+   "Pipevine Swallowtail",
+   "Swallowtails and Parnassians",
+   1
+  ],
+  [
+   50269,
+   "Retinia burkeana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   50273,
+   "Retinia edemoidana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   50340,
+   "Hylephila phyleus",
+   "Fiery Skipper",
+   "Skippers",
+   1
+  ],
+  [
+   50391,
+   "Polygonia gracilis",
+   "Hoary Comma",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   50786,
+   "Vanessa annabella",
+   "West Coast Lady",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   50880,
+   "Limenitis lorquini",
+   "Lorquin's Admiral",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   50892,
+   "Euphydryas chalcedona",
+   "Variable Checkerspot",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   50913,
+   "Hyalophora euryalus",
+   "Ceanothus Silk Moth",
+   "Emperor and Giant Silk Moths",
+   0
+  ],
+  [
+   50931,
+   "Strymon melinus",
+   "Gray Hairstreak",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   50955,
+   "Acronicta hasta",
+   "Cherry Dagger",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   51097,
+   "Papilio zelicaon",
+   "Anise Swallowtail",
+   "Swallowtails and Parnassians",
+   1
+  ],
+  [
+   51683,
+   "Synanthedon culiciformis",
+   "Large Red-belted Clearwing Moth",
+   "Clearwing Moths",
+   0
+  ],
+  [
+   51781,
+   "Tyria jacobaeae",
+   "Cinnabar moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   52075,
+   "Atalopedes campestris",
+   "Field Skipper",
+   "Skippers",
+   1
+  ],
+  [
+   52484,
+   "Celastrina echo",
+   "Echo Azure",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   52900,
+   "Caenurgina crassiuscula",
+   "Clover Looper Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   52943,
+   "Trichodezia albovittata",
+   "White-striped Black",
+   "Geometer Moths",
+   0
+  ],
+  [
+   53843,
+   "Brephidium exilis",
+   "Western Pygmy-Blue",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   53893,
+   "Chlosyne palla",
+   "Northern Checkerspot",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   54024,
+   "Satyrium californica",
+   "California Hairstreak",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   55467,
+   "Sabulodes aegrotata",
+   "Omnivorous Looper",
+   "Geometer Moths",
+   0
+  ],
+  [
+   55521,
+   "Papilio eurymedon",
+   "Pale Swallowtail",
+   "Swallowtails and Parnassians",
+   1
+  ],
+  [
+   55626,
+   "Pieris rapae",
+   "Small White",
+   "Whites, Yellows, and Sulphurs",
+   1
+  ],
+  [
+   55638,
+   "Anania hortulata",
+   "Small Magpie",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   55785,
+   "Ochlodes agricola",
+   "Rural Skipper",
+   "Skippers",
+   1
+  ],
+  [
+   55996,
+   "Deilephila elpenor",
+   "Elephant Hawkmoth",
+   "Sphinx Moths",
+   0
+  ],
+  [
+   56293,
+   "Macroglossum stellatarum",
+   "Eurasian Hummingbird Hawkmoth",
+   "Sphinx Moths",
+   0
+  ],
+  [
+   56644,
+   "Polygonia satyrus",
+   "Satyr Comma",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   56776,
+   "Glaucopsyche lygdamus",
+   "Silvery Blue",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   56832,
+   "Nymphalis antiopa",
+   "Mourning Cloak",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   57722,
+   "Adela trigrapha",
+   "Three-striped Longhorn",
+   "Fairy Moths",
+   0
+  ],
+  [
+   58473,
+   "Erynnis icelus",
+   "Dreamy Duskywing",
+   "Skippers",
+   1
+  ],
+  [
+   58479,
+   "Pholisora catullus",
+   "Common Sootywing",
+   "Skippers",
+   1
+  ],
+  [
+   58484,
+   "Thymelicus lineola",
+   "Essex Skipper",
+   "Skippers",
+   1
+  ],
+  [
+   58506,
+   "Polites themistocles",
+   "Tawny-edged Skipper",
+   "Skippers",
+   1
+  ],
+  [
+   58514,
+   "Euphyes vestris",
+   "Dun Skipper",
+   "Skippers",
+   1
+  ],
+  [
+   58518,
+   "Amblyscirtes vialis",
+   "Common Roadside-Skipper",
+   "Skippers",
+   1
+  ],
+  [
+   58531,
+   "Colias philodice",
+   "Clouded Sulphur",
+   "Whites, Yellows, and Sulphurs",
+   1
+  ],
+  [
+   58532,
+   "Colias eurytheme",
+   "Orange Sulphur",
+   "Whites, Yellows, and Sulphurs",
+   1
+  ],
+  [
+   58543,
+   "Callophrys augustinus",
+   "Brown Elfin",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   58555,
+   "Everes comyntas",
+   "Eastern Tailed-Blue",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   58564,
+   "Boloria bellona",
+   "Meadow Fritillary",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   58576,
+   "Phyciodes cocyta",
+   "Northern Crescent",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   58586,
+   "Limenitis archippus",
+   "Viceroy",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   58606,
+   "Cercyonis pegala",
+   "Common Wood-Nymph",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   58750,
+   "Nomophila nearctica",
+   "Lucerne Moth",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   59118,
+   "Pontia sisymbrii",
+   "Spring White",
+   "Whites, Yellows, and Sulphurs",
+   1
+  ],
+  [
+   59119,
+   "Pontia protodice",
+   "Checkered White",
+   "Whites, Yellows, and Sulphurs",
+   1
+  ],
+  [
+   59120,
+   "Euchloe ausonides",
+   "Large Marble",
+   "Whites, Yellows, and Sulphurs",
+   1
+  ],
+  [
+   59124,
+   "Anthocharis sara",
+   "Sara Orangetip",
+   "Whites, Yellows, and Sulphurs",
+   1
+  ],
+  [
+   59128,
+   "Atlides halesus",
+   "Great Purple Hairstreak",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   59135,
+   "Satyrium auretorum",
+   "Gold-hunter's Hairstreak",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   59136,
+   "Satyrium tetra",
+   "Mountain Mahogany Hairstreak",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   59138,
+   "Satyrium saepium",
+   "Hedgerow Hairstreak",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   59144,
+   "Callophrys spinetorum",
+   "Thicket Hairstreak",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   59150,
+   "Everes amyntula",
+   "Western Tailed-blue",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   59152,
+   "Leptotes marina",
+   "Marine Blue",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   59165,
+   "Apodemia mormo",
+   "Mormon Metalmark",
+   "Metalmark Butterflies",
+   1
+  ],
+  [
+   59176,
+   "Phyciodes mylitta",
+   "Mylitta Crescent",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   59182,
+   "Euphydryas editha",
+   "Edith's Checkerspot",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   59186,
+   "Cercyonis sthenele",
+   "Great Basin Wood-Nymph",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   59187,
+   "Erynnis propertius",
+   "Propertius Duskywing",
+   "Skippers",
+   1
+  ],
+  [
+   59188,
+   "Erynnis funeralis",
+   "Funereal Duskywing",
+   "Skippers",
+   1
+  ],
+  [
+   59189,
+   "Erynnis tristis",
+   "Mournful Duskywing",
+   "Skippers",
+   1
+  ],
+  [
+   59190,
+   "Heliopetes ericetorum",
+   "Northern White-Skipper",
+   "Skippers",
+   1
+  ],
+  [
+   59192,
+   "Polites sabuleti",
+   "Sandhill Skipper",
+   "Skippers",
+   1
+  ],
+  [
+   59193,
+   "Hesperia columbia",
+   "Columbian Skipper",
+   "Skippers",
+   1
+  ],
+  [
+   59194,
+   "Ochlodes sylvanoides",
+   "Woodland Skipper",
+   "Skippers",
+   1
+  ],
+  [
+   59195,
+   "Lerodea eufala",
+   "Eufala Skipper",
+   "Skippers",
+   1
+  ],
+  [
+   59199,
+   "Clostera apicalis",
+   "Apical Prominent",
+   "Prominent Moths",
+   0
+  ],
+  [
+   59300,
+   "Anagrapha falcifera",
+   "Celery Looper Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   59675,
+   "Pyrrharctia isabella",
+   "Isabella Tiger Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   59959,
+   "Adela flammeusella",
+   "",
+   "Fairy Moths",
+   0
+  ],
+  [
+   60780,
+   "Operophtera brumata",
+   "Winter Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   60839,
+   "Spilosoma virginica",
+   "Virginian Tiger Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   61503,
+   "Ascalapha odorata",
+   "Black Witch",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   61505,
+   "Manduca sexta",
+   "Carolina Sphinx",
+   "Sphinx Moths",
+   0
+  ],
+  [
+   61908,
+   "Orgyia vetusta",
+   "Western Tussock Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   61910,
+   "Orgyia antiqua",
+   "Rusty Tussock Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   62587,
+   "Euphilotes ancilla",
+   "Ancilla Blue",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   62714,
+   "Penstemonia clarkei",
+   "",
+   "Clearwing Moths",
+   0
+  ],
+  [
+   63750,
+   "Anavitrinella pampinaria",
+   "North American Common Gray",
+   "Geometer Moths",
+   0
+  ],
+  [
+   63790,
+   "Gnophaela latipennis",
+   "Wild Forget-me-not Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   63801,
+   "Ctenucha rubroscapus",
+   "White-tipped Ctenucha",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   63816,
+   "Alypia ridingsii",
+   "Ridings' Forester",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   67560,
+   "Adelpha californica",
+   "California Sister",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   67590,
+   "Pyrausta dapalis",
+   "Hoary Pyrausta",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   67691,
+   "Lophocampa maculata",
+   "Spotted Tussock Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   68239,
+   "Parnassius clodius",
+   "Clodius Parnassian",
+   "Swallowtails and Parnassians",
+   1
+  ],
+  [
+   68241,
+   "Phyciodes orseis",
+   "California Crescent",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   68244,
+   "Euptoieta claudia",
+   "Variegated Fritillary",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   68251,
+   "Limenitis weidemeyerii",
+   "Weidemeyer's Admiral",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   68262,
+   "Polygonia faunus",
+   "Green Comma",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   68263,
+   "Papilio multicaudata",
+   "Two-tailed Swallowtail",
+   "Swallowtails and Parnassians",
+   1
+  ],
+  [
+   68265,
+   "Papilio indra",
+   "Indra Swallowtail",
+   "Swallowtails and Parnassians",
+   1
+  ],
+  [
+   68267,
+   "Chlosyne hoffmanni",
+   "Hoffmann's Checkerspot",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   68269,
+   "Aglais milberti",
+   "Milbert's Tortoiseshell",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   68273,
+   "Boloria epithore",
+   "Pacific Fritillary",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   68278,
+   "Chlosyne acastus",
+   "Sagebrush Checkerspot",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   68279,
+   "Parnassius smintheus",
+   "Rocky Mountain Parnassian",
+   "Swallowtails and Parnassians",
+   1
+  ],
+  [
+   68330,
+   "Arctia caja",
+   "Garden Tiger",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   68353,
+   "Agapeta zoegana",
+   "Knapweed Root Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   69145,
+   "Coenonympha california",
+   "Common Ringlet",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   69824,
+   "Habrodais grunus",
+   "Golden Hairstreak",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   69852,
+   "Euchloe hyantis",
+   "California Marble",
+   "Whites, Yellows, and Sulphurs",
+   1
+  ],
+  [
+   70071,
+   "Hyles euphorbiae",
+   "Leafy Spurge Hawkmoth",
+   "Sphinx Moths",
+   0
+  ],
+  [
+   81559,
+   "Epargyreus clarus",
+   "Silver-spotted Skipper",
+   "Skippers",
+   1
+  ],
+  [
+   81654,
+   "Hyalophora gloveri",
+   "Glover's Silkmoth",
+   "Emperor and Giant Silk Moths",
+   0
+  ],
+  [
+   81656,
+   "Nematocampa resistaria",
+   "Horned Spanworm Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   81663,
+   "Malacosoma disstria",
+   "Forest Tent Caterpillar Moth",
+   "Lappet Moths",
+   0
+  ],
+  [
+   81674,
+   "Rivula propinqualis",
+   "Spotted Grass Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   81676,
+   "Lacinipolia olivacea",
+   "Olive Arches Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   81679,
+   "Xestia smithii",
+   "Smith's Dart",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   81681,
+   "Campaea perlata",
+   "Pale Beauty",
+   "Geometer Moths",
+   0
+  ],
+  [
+   81683,
+   "Sparganothis sulfureana",
+   "Sparganothis Fruitworm Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   81685,
+   "Evergestis pallidata",
+   "Purple-backed Cabbageworm Moth",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   81687,
+   "Noctua pronuba",
+   "Large Yellow Underwing",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   81692,
+   "Xanthorhoe labradorensis",
+   "Labrador Carpet",
+   "Geometer Moths",
+   0
+  ],
+  [
+   81731,
+   "Euphydryas colon",
+   "Snowberry Checkerspot",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   81734,
+   "Neophasia menapia",
+   "Pine White",
+   "Whites, Yellows, and Sulphurs",
+   1
+  ],
+  [
+   81967,
+   "Callophrys eryphon",
+   "Western Pine Elfin",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   81968,
+   "Gnophaela vermiculata",
+   "Police Car Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   82069,
+   "Phyciodes pulchella",
+   "Field Crescent",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   82086,
+   "Ctenucha multifaria",
+   "White-margined Ctenucha Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   82144,
+   "Hemileuca eglanterina",
+   "Western Sheep Moth",
+   "Emperor and Giant Silk Moths",
+   0
+  ],
+  [
+   82204,
+   "Nadata gibbosa",
+   "White-dotted Prominent",
+   "Prominent Moths",
+   0
+  ],
+  [
+   82379,
+   "Hemaris thysbe",
+   "Hummingbird Clearwing",
+   "Sphinx Moths",
+   0
+  ],
+  [
+   82481,
+   "Pieris marginalis",
+   "Margined White",
+   "Whites, Yellows, and Sulphurs",
+   1
+  ],
+  [
+   82483,
+   "Schinia pulchripennis",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   82490,
+   "Schinia albafascia",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   82491,
+   "Schinia acutilinea",
+   "Acute-lined Flower Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   82501,
+   "Spilosoma vestalis",
+   "Vestal Tiger Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   83543,
+   "Pyrgus ruralis",
+   "Two-banded Checkered-Skipper",
+   "Skippers",
+   1
+  ],
+  [
+   83958,
+   "Phryganidia californica",
+   "California Oak Moth",
+   "Prominent Moths",
+   0
+  ],
+  [
+   84239,
+   "Callophrys gryneus",
+   "Juniper Hairstreak",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   84428,
+   "Drepana arcuata",
+   "Arched Hooktip Moth",
+   "Hooktip and False Owlet Moths",
+   0
+  ],
+  [
+   84602,
+   "Zale lunata",
+   "Lunate Zale Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   84663,
+   "Euxoa auxiliaris",
+   "Army Cutworm Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   84733,
+   "Acossus populi",
+   "Aspen Carpenterworm",
+   "Carpenter and Leopard Moths",
+   0
+  ],
+  [
+   84792,
+   "Lophocampa argentata",
+   "Silver-spotted Tiger Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   117322,
+   "Lycaena cupreus",
+   "Lustrous Copper",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   117338,
+   "Anthocharis lanceolata",
+   "Gray Marble",
+   "Whites, Yellows, and Sulphurs",
+   1
+  ],
+  [
+   117339,
+   "Callophrys sheridanii",
+   "Sheridan's Hairstreak",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   117345,
+   "Euphilotes enoptes",
+   "Dotted Blue",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   117346,
+   "Glaucopsyche piasus",
+   "Arrowhead Blue",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   117360,
+   "Icaricia lupini",
+   "Lupine Blue",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   117369,
+   "Oeneis chryxus",
+   "Chryxus Arctic",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   117370,
+   "Cercyonis oetus",
+   "Small Wood-Nymph",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   117372,
+   "Erynnis pacuvius",
+   "Pacuvius Duskywing",
+   "Skippers",
+   1
+  ],
+  [
+   117373,
+   "Erynnis persius",
+   "Persius Duskywing",
+   "Skippers",
+   1
+  ],
+  [
+   117374,
+   "Hesperia juba",
+   "Juba Skipper",
+   "Skippers",
+   1
+  ],
+  [
+   117381,
+   "Hesperia colorado",
+   "American Branded Skipper",
+   "Skippers",
+   1
+  ],
+  [
+   117764,
+   "Polygonia oreas",
+   "Oreas Comma",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   118486,
+   "Macaria aemulataria",
+   "Common Angle",
+   "Geometer Moths",
+   0
+  ],
+  [
+   118492,
+   "Helicoverpa zea",
+   "Corn Earworm Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   118493,
+   "Macaria adonis",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   118556,
+   "Metzneria lappella",
+   "Burdock Seedhead Moth",
+   "Twirler Moths",
+   0
+  ],
+  [
+   118901,
+   "Hyles gallii",
+   "Bedstraw Hawkmoth",
+   "Sphinx Moths",
+   0
+  ],
+  [
+   118914,
+   "Echinargus isola",
+   "Reakirt's Blue",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   118930,
+   "Spodoptera ornithogalli",
+   "Yellow-striped Armyworm Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   119066,
+   "Idia lubricalis",
+   "Glossy Black Idia Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   119280,
+   "Hesperia nevada",
+   "Nevada Skipper",
+   "Skippers",
+   1
+  ],
+  [
+   119340,
+   "Amphipyra pyramidoides",
+   "American Copper Underwing",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   119550,
+   "Feltia jaculifera",
+   "Dingy Cutworm Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   119789,
+   "Cisseps fulvicollis",
+   "Yellow-collared Scape Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   119896,
+   "Nemoria darwiniata",
+   "Columbian Emerald",
+   "Geometer Moths",
+   0
+  ],
+  [
+   119934,
+   "Epiphyas postvittana",
+   "Light Brown Apple Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   119937,
+   "Feralia comstocki",
+   "Comstock's Sallow",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   119944,
+   "Plataea trilinearia",
+   "Sagebrush Girdle Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   120214,
+   "Clostera albosigma",
+   "Sigmoid Prominent",
+   "Prominent Moths",
+   0
+  ],
+  [
+   120275,
+   "Euphyia intermediata",
+   "American Sharp-angled Carpet",
+   "Geometer Moths",
+   0
+  ],
+  [
+   121236,
+   "Operophtera bruceata",
+   "Bruce Spanworm Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   121332,
+   "Neoterpes edwardsata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   121612,
+   "Estigmene acrea",
+   "Salt Marsh Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   121716,
+   "Uresiphita reversalis",
+   "Genista Broom Moth",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   121823,
+   "Autographa californica",
+   "Alfalfa Looper",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   122259,
+   "Pheosia rimosa",
+   "Black-rimmed Prominent",
+   "Prominent Moths",
+   0
+  ],
+  [
+   122356,
+   "Eumorpha achemon",
+   "Achemon Sphinx",
+   "Sphinx Moths",
+   0
+  ],
+  [
+   122364,
+   "Hesperia lindseyi",
+   "Lindsey's Skipper",
+   "Skippers",
+   1
+  ],
+  [
+   122365,
+   "Callophrys affinis",
+   "Western Green Hairstreak",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   122367,
+   "Chlosyne leanira",
+   "Leanira Checkerspot",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   122368,
+   "Colias occidentalis",
+   "Western Sulphur",
+   "Whites, Yellows, and Sulphurs",
+   1
+  ],
+  [
+   122371,
+   "Callophrys mossii",
+   "Moss's Elfin",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   122372,
+   "Ochlodes yuma",
+   "Yuma Skipper",
+   "Skippers",
+   1
+  ],
+  [
+   122373,
+   "Oeneis nevadensis",
+   "Great Arctic",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   122383,
+   "Plebejus melissa",
+   "Melissa Blue",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   122384,
+   "Plebejus anna",
+   "Anna's Blue",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   122940,
+   "Galleria mellonella",
+   "Greater Wax Moth",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   123491,
+   "Pseudohemihyalea edwardsii",
+   "Edwards' Glassy-wing",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   123636,
+   "Hydriomena nubilofasciata",
+   "Oak Winter Highflier",
+   "Geometer Moths",
+   0
+  ],
+  [
+   124179,
+   "Euplexia benesimilis",
+   "American Angle Shades",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   124183,
+   "Phlogophora periculosa",
+   "Brown Angle Shades",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   124184,
+   "Plodia interpunctella",
+   "Indian-Meal Moth",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   124318,
+   "Hecatera dysodea",
+   "Small Ranunculus",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   124333,
+   "Zenophleps lignicolorata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   126204,
+   "Synchlora aerata",
+   "Wavy-lined Emerald",
+   "Geometer Moths",
+   0
+  ],
+  [
+   126217,
+   "Pyrausta orphisalis",
+   "Orange Mint Moth",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   126276,
+   "Agrotis ipsilon",
+   "Ipsilon Dart Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   126293,
+   "Prionoxystus robiniae",
+   "Carpenterworm Moth",
+   "Carpenter and Leopard Moths",
+   0
+  ],
+  [
+   126616,
+   "Cosmia calami",
+   "American Dun-bar Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   126640,
+   "Caenurgina erechtea",
+   "Forage Looper Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   126737,
+   "Anania funebris",
+   "White-spotted Sable",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   126738,
+   "Etiella zinckenella",
+   "Gold-banded Etiella Moth",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   126765,
+   "Plutella xylostella",
+   "Diamondback Moth",
+   "Plutellidae",
+   0
+  ],
+  [
+   126991,
+   "Loxostege cereralis",
+   "Alfalfa Webworm Moth",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   127133,
+   "Hyphantria cunea",
+   "Fall Webworm Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   127165,
+   "Pachysphinx occidentalis",
+   "Western Poplar Sphinx",
+   "Sphinx Moths",
+   0
+  ],
+  [
+   127167,
+   "Sphinx perelegans",
+   "Elegant Sphinx",
+   "Sphinx Moths",
+   0
+  ],
+  [
+   127168,
+   "Sphinx sequoiae",
+   "Sequoia Sphinx",
+   "Sphinx Moths",
+   0
+  ],
+  [
+   127169,
+   "Sphinx chersis",
+   "Great Ash Sphinx",
+   "Sphinx Moths",
+   0
+  ],
+  [
+   127170,
+   "Hemaris thetis",
+   "Rocky Mountain Clearwing",
+   "Sphinx Moths",
+   0
+  ],
+  [
+   127171,
+   "Proserpinus clarkiae",
+   "Clark's Sphinx",
+   "Sphinx Moths",
+   0
+  ],
+  [
+   127419,
+   "Pero mizon",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   127431,
+   "Emmelina monodactyla",
+   "Morning-glory Plume Moth",
+   "Plume Moths",
+   0
+  ],
+  [
+   127457,
+   "Idia americalis",
+   "American Idia Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   127460,
+   "Idia aemula",
+   "Common Idia Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   127492,
+   "Megalographa biloba",
+   "Bilobed Looper Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   127564,
+   "Amphipyra tragopoginis",
+   "Mouse Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   127618,
+   "Epirrhoe alternata",
+   "Common Carpet Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   128242,
+   "Palthis angulalis",
+   "Dark-spotted Palthis Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   128517,
+   "Catocala ilia",
+   "Ilia Underwing",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   128803,
+   "Mirificarma eburnella",
+   "",
+   "Twirler Moths",
+   0
+  ],
+  [
+   129091,
+   "Yponomeuta padella",
+   "Cherry Ermine",
+   "Ermine Moths",
+   0
+  ],
+  [
+   129149,
+   "Hypsopygia costalis",
+   "Clover Hayworm Moth",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   129223,
+   "Pasiphila rectangulata",
+   "Green Pug",
+   "Geometer Moths",
+   0
+  ],
+  [
+   129226,
+   "Chytolita morbidalis",
+   "Morbid Owlet",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   129428,
+   "Acronicta oblinita",
+   "Smeared Dagger",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   129558,
+   "Eutricopis nexilis",
+   "White-spotted Midget",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   129559,
+   "Schinia intermontana",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   129560,
+   "Schinia suetus",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   129570,
+   "Hofmannophila pseudospretella",
+   "Brown House Moth",
+   "Concealer Moths",
+   0
+  ],
+  [
+   129572,
+   "Aphomia sociella",
+   "Bee Moth",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   129906,
+   "Anstenoptilia marmarodactyla",
+   "Sage Plume Moth",
+   "Plume Moths",
+   0
+  ],
+  [
+   130010,
+   "Hypena bijugalis",
+   "Dimorphic Snout",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   130017,
+   "Catocala relicta",
+   "White Underwing",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   130107,
+   "Elachista subalbidella",
+   "buff grass-miner",
+   "Grass Miner Moths",
+   0
+  ],
+  [
+   130108,
+   "Monopis spilotella",
+   "Orange-headed monopis",
+   "Fungus Moths, Clothes Moths, & Allies",
+   0
+  ],
+  [
+   130187,
+   "Ancylis unguicella",
+   "Broken-barred Roller",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   130785,
+   "Plebejus idas",
+   "Northern Blue",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   132789,
+   "Clepsis peritana",
+   "Garden Tortrix",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   133625,
+   "Zanclognatha jacchusalis",
+   "Wavy-lined Fan-foot",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   133631,
+   "Polites peckius",
+   "Peck's Skipper",
+   "Skippers",
+   1
+  ],
+  [
+   134078,
+   "Scoliopteryx libatrix",
+   "Herald Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   134152,
+   "Hesperumia fumosaria",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   135185,
+   "Sphinx vashti",
+   "Vashti Sphinx",
+   "Sphinx Moths",
+   0
+  ],
+  [
+   135260,
+   "Pyrausta signatalis",
+   "Raspberry Pyrausta Moth",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   141743,
+   "Cacoecimorpha pronubana",
+   "Carnation Tortrix",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   142246,
+   "Pyrrhia exprimens",
+   "Purple-lined Sallow",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   142779,
+   "Agriphila straminella",
+   "Pearl Veneer",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   143000,
+   "Crambus praefectellus",
+   "Common Grass-veneer",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   143002,
+   "Orthonama obstipata",
+   "Gem Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   143005,
+   "Costaconvexa centrostrigaria",
+   "Bent-lined Carpet",
+   "Geometer Moths",
+   0
+  ],
+  [
+   143008,
+   "Herpetogramma pertextalis",
+   "Bold-feathered Grass Moth",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   143009,
+   "Ectropis crepuscularia",
+   "Small Engrailed",
+   "Geometer Moths",
+   0
+  ],
+  [
+   143019,
+   "Marathyssa inficita",
+   "Dark Marathyssa Moth",
+   "Euteliid Moths",
+   0
+  ],
+  [
+   143033,
+   "Neoterpes trianguliferata",
+   "Canary Thorn",
+   "Geometer Moths",
+   0
+  ],
+  [
+   143043,
+   "Cycnia tenera",
+   "Delicate Cycnia Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   143096,
+   "Crambus bidens",
+   "Forked Grass-veneer",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   143098,
+   "Neodactria luteolellus",
+   "Mottled Grass-veneer",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   143103,
+   "Eupithecia absinthiata",
+   "Wormwood Pug",
+   "Geometer Moths",
+   0
+  ],
+  [
+   143104,
+   "Eupithecia mutata",
+   "Spruce Cone Pug",
+   "Geometer Moths",
+   0
+  ],
+  [
+   143107,
+   "Scopula junctaria",
+   "Simple Wave",
+   "Geometer Moths",
+   0
+  ],
+  [
+   143108,
+   "Scopula inductata",
+   "Soft-lined Wave",
+   "Geometer Moths",
+   0
+  ],
+  [
+   143110,
+   "Hypagyrtis unipunctata",
+   "One-spotted Variant",
+   "Geometer Moths",
+   0
+  ],
+  [
+   143114,
+   "Phragmatobia fuliginosa",
+   "Ruby Tiger Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   143117,
+   "Cycnia oregonensis",
+   "Oregon Cycnia Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   143119,
+   "Galgula partita",
+   "Wedgling Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   143121,
+   "Ochropleura implecta",
+   "Flame-shouldered Dart",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   143126,
+   "Hypena humuli",
+   "Hop Vine Snout",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   143274,
+   "Gluphisia septentrionis",
+   "Common Gluphisia Moth",
+   "Prominent Moths",
+   0
+  ],
+  [
+   143277,
+   "Synanthedon exitiosa",
+   "Peachtree Borer Moth",
+   "Clearwing Moths",
+   0
+  ],
+  [
+   143316,
+   "Schinia florida",
+   "Primrose Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   143445,
+   "Pachysphinx modesta",
+   "Modest Sphinx",
+   "Sphinx Moths",
+   0
+  ],
+  [
+   143446,
+   "Paonias myops",
+   "Small-eyed Sphinx",
+   "Sphinx Moths",
+   0
+  ],
+  [
+   143449,
+   "Sphinx drupiferarum",
+   "Wild Cherry Sphinx",
+   "Sphinx Moths",
+   0
+  ],
+  [
+   143475,
+   "Desmia maculalis",
+   "Grape Leafroller Moth",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   143485,
+   "Xanthorhoe ferrugata",
+   "Dark-barred Twin-spot Carpet",
+   "Geometer Moths",
+   0
+  ],
+  [
+   143517,
+   "Biston betularia",
+   "Peppered Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   143586,
+   "Erinnyis ello",
+   "Ello Sphinx",
+   "Sphinx Moths",
+   0
+  ],
+  [
+   143608,
+   "Aglossa cuprina",
+   "Grease Moth",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   143610,
+   "Besma quercivoraria",
+   "Oak Besma Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   143615,
+   "Udea rubigalis",
+   "Celery Leaftier Moth",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   143649,
+   "Callopistria floridensis",
+   "Florida Fern Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   143728,
+   "Choristoneura rosaceana",
+   "Oblique-banded Leafroller Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   143729,
+   "Scoparia basalis",
+   "Many-spotted Scoparia Moth",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   143734,
+   "Eupithecia miserulata",
+   "Common Eupithecia Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   143751,
+   "Catocala piatrix",
+   "Penitent Underwing",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   143812,
+   "Sphinx dollii",
+   "Doll's Sphinx",
+   "Sphinx Moths",
+   0
+  ],
+  [
+   143867,
+   "Protoboarmia porcelaria",
+   "Porcelain Gray",
+   "Geometer Moths",
+   0
+  ],
+  [
+   144067,
+   "Pediasia trisecta",
+   "Sod Webworm Moth",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   146889,
+   "Saucrobotys futilalis",
+   "Dogbane Saucrobotys Moth",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   146963,
+   "Scoparia biplagialis",
+   "Double-striped Scoparia Moth",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   146980,
+   "Dasychira vagans",
+   "Variable Tussock Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   146991,
+   "Euclidia cuspidea",
+   "Toothed Somberwing",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   147308,
+   "Euchlaena johnsonaria",
+   "Johnson's Euchlaena Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   147309,
+   "Feltia herilis",
+   "Master's Dart",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   148907,
+   "Cydia latiferreana",
+   "Filbertworm Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   149017,
+   "Chlorochlamys chloroleucaria",
+   "Blackberry Looper Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   152979,
+   "Feltia subterranea",
+   "Subterranean Dart",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   153076,
+   "Nephelodes minians",
+   "Bronzed Cutworm Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   153302,
+   "Eulogia ochrifrontella",
+   "Broad-banded Eulogia Moth",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   153961,
+   "Acronicta impleta",
+   "Powdered Dagger",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   154353,
+   "Sunira bicolorago",
+   "Bicolored Sallow",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   154354,
+   "Heliothodes diminutiva",
+   "Small Heliothodes Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   154446,
+   "Lambdina fiscellaria",
+   "Hemlock Looper Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   154582,
+   "Ennomos magnaria",
+   "Maple Spanworm Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   154683,
+   "Heliothis phloxiphaga",
+   "Darker-spotted Straw Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   154698,
+   "Heliolonche modicella",
+   "Agoseris Flower Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   155409,
+   "Abagrotis duanca",
+   "Dark Dart",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   155412,
+   "Abagrotis vittifrons",
+   "Pale-edged Dart",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   155413,
+   "Abagrotis variata",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   173101,
+   "Antepirrhoe fasciata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   173103,
+   "Antepirrhoe semiatrata",
+   "Black-banded Carpet",
+   "Geometer Moths",
+   0
+  ],
+  [
+   173155,
+   "Androloma maccullochii",
+   "MacCulloch's Forester Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   173472,
+   "Bactra furfurana",
+   "Mottled Marble",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   173571,
+   "Epirrita autumnata",
+   "Autumnal Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   174129,
+   "Acleris albicomana",
+   "Red-edged Acleris Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   174131,
+   "Acleris curvalana",
+   "Blueberry Leaftier Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   174469,
+   "Catabena lineolata",
+   "Fine-lined Sallow",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   174566,
+   "Callizzia amorata",
+   "Gray Scoopwing",
+   "Swallowtail Moths",
+   0
+  ],
+  [
+   176068,
+   "Sunira decipiens",
+   "Shield-backed Cutworm Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   176070,
+   "Sunira verberata",
+   "Battered Sallow",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   176087,
+   "Parabagrotis formalis",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   176088,
+   "Parabagrotis insularis",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   176126,
+   "Paleacrita longiciliata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   176165,
+   "Ortholepis rhodorella",
+   "",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   176496,
+   "Oreana unicolorella",
+   "",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   176747,
+   "Neoligia invenusta",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   176749,
+   "Neoligia lancea",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   177160,
+   "Marmara arbutiella",
+   "Madrone Skin Miner",
+   "Leaf Blotch Miner Moths",
+   0
+  ],
+  [
+   177314,
+   "Litoprosopus coachella",
+   "Palm Flower Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   177320,
+   "Litholomia napaea",
+   "False Pinion Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   177929,
+   "Helotropha reniformis",
+   "Kidney-spotted Rustic Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   178174,
+   "Gabriola dyari",
+   "Dyar's Looper Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   178267,
+   "Paraleucoptera albella",
+   "Cottonwood Leafminer",
+   "Lyonetiidae",
+   0
+  ],
+  [
+   178318,
+   "Passadenoides donahuei",
+   "",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   178547,
+   "Zeiraphera canadensis",
+   "Spruce Bud Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   178579,
+   "Ypsolopha canariella",
+   "Canary Ypsolopha Moth",
+   "Ypsolophidae",
+   0
+  ],
+  [
+   179339,
+   "Peridroma saucia",
+   "Variegated Cutworm Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   179423,
+   "Hemileuca nevadensis",
+   "Nevada Buck Moth",
+   "Emperor and Giant Silk Moths",
+   0
+  ],
+  [
+   179681,
+   "Euphilotes glaucon",
+   "Glaucon Blue",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   179711,
+   "Coloradia pandora",
+   "Pandora Pinemoth",
+   "Emperor and Giant Silk Moths",
+   0
+  ],
+  [
+   179726,
+   "Lithophane baileyi",
+   "Bailey's Pinion",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   180712,
+   "Phyllocnistis populiella",
+   "Aspen Serpentine Leafminer Moth",
+   "Leaf Blotch Miner Moths",
+   0
+  ],
+  [
+   182582,
+   "Amblyptilia pica",
+   "Geranium Plume Moth",
+   "Plume Moths",
+   0
+  ],
+  [
+   193928,
+   "Tinea pellionella",
+   "Case-bearing Clothes Moth",
+   "Fungus Moths, Clothes Moths, & Allies",
+   0
+  ],
+  [
+   194027,
+   "Boloria chariclea",
+   "Arctic Fritillary",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   196605,
+   "Nepytia umbrosaria",
+   "Hoary Conifer Looper",
+   "Geometer Moths",
+   0
+  ],
+  [
+   196998,
+   "Zosteropoda hirtipes",
+   "V-lined Quaker",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   197100,
+   "Erebia epipsodea",
+   "Common Alpine",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   198777,
+   "Acronicta funeralis",
+   "Funerary Dagger",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   198800,
+   "Colias interior",
+   "Pink-edged Sulphur",
+   "Whites, Yellows, and Sulphurs",
+   1
+  ],
+  [
+   198804,
+   "Satyrium titus",
+   "Coral Hairstreak",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   198813,
+   "Nymphalis l-album",
+   "Compton Tortoiseshell",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   199870,
+   "Pyralis farinalis",
+   "Meal moth",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   200136,
+   "Sparganothis senecionana",
+   "Tortricine Ragwort Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   201234,
+   "Amphipoea americana",
+   "American Ear Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   201277,
+   "Hypena abalienalis",
+   "White-lined Snout",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   201281,
+   "Phyllodesma americana",
+   "American Lappet Moth",
+   "Lappet Moths",
+   0
+  ],
+  [
+   201325,
+   "Perizoma epictata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   201342,
+   "Chalcoela iphitalis",
+   "Sooty-winged Chalcoela Moth",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   201344,
+   "Elophila icciusalis",
+   "Pondside Crambid Moth",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   202578,
+   "Protitame subalbaria",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   202789,
+   "Trichoplusia ni",
+   "Cabbage Looper Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   203132,
+   "Crambus unistriatellus",
+   "Wide-striped Grass-veneer",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   203337,
+   "Choreutis pariana",
+   "Apple Leaf Skeletonizer Moth",
+   "Metalmark Moths",
+   0
+  ],
+  [
+   203342,
+   "Xestia c-nigrum",
+   "Setaceous Hebrew Character",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   203442,
+   "Catocala unijuga",
+   "Once-married Underwing",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   203458,
+   "Agrotis venerabilis",
+   "Venerable Dart",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   203461,
+   "Metarranthis duaria",
+   "Ruddy Metarranthis Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   203920,
+   "Rheumaptera subhastata",
+   "White-banded Black Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   204014,
+   "Schizura ipomaeae",
+   "Morning-glory Prominent",
+   "Prominent Moths",
+   0
+  ],
+  [
+   204077,
+   "Achyra rantalis",
+   "Garden Webworm Moth",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   204081,
+   "Pyrausta laticlavia",
+   "Southern Purple Mint Moth",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   204096,
+   "Pontia beckerii",
+   "Becker's White",
+   "Whites, Yellows, and Sulphurs",
+   1
+  ],
+  [
+   204699,
+   "Pseudothyatira cymatophoroides",
+   "Tufted Thyatirine Moth",
+   "Hooktip and False Owlet Moths",
+   0
+  ],
+  [
+   204701,
+   "Melanchra adjuncta",
+   "Hitched Arches",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   204726,
+   "Dichomeris marginella",
+   "Juniper Webworm Moth",
+   "Twirler Moths",
+   0
+  ],
+  [
+   204862,
+   "Boloria freija",
+   "Freija Fritillary",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   205036,
+   "Xanthorhoe lacustrata",
+   "Toothed Brown Carpet",
+   "Geometer Moths",
+   0
+  ],
+  [
+   205039,
+   "Rheumaptera hastata",
+   "Spear-marked Black Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   205167,
+   "Leucania multilinea",
+   "Many-lined Wainscot",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   205187,
+   "Noctua comes",
+   "Lesser Yellow Underwing",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   205194,
+   "Cabera erythemaria",
+   "Yellow-dusted Cream Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   205196,
+   "Fumibotys fumalis",
+   "Mint Root Borer Moth",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   205199,
+   "Euchlaena tigrinaria",
+   "Mottled Euchlaena Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   205202,
+   "Ecliptopera silaceata",
+   "Small Phoenix",
+   "Geometer Moths",
+   0
+  ],
+  [
+   205213,
+   "Caripeta divisata",
+   "Gray Spruce Looper Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   205221,
+   "Carcina quercana",
+   "Oak Lantern",
+   "Peleopodidae",
+   0
+  ],
+  [
+   205228,
+   "Horisme intestinata",
+   "Brown Bark Carpet Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   205231,
+   "Idaea dimidiata",
+   "Single-dotted Wave",
+   "Geometer Moths",
+   0
+  ],
+  [
+   205234,
+   "Lacinipolia lorea",
+   "Bridled Arches Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   205237,
+   "Mesoleuca ruficillata",
+   "White-ribboned Carpet Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   205238,
+   "Metanema inatomaria",
+   "Pale Metanema Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   205241,
+   "Plagodis phlogosaria",
+   "Straight-lined Plagodis Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   205300,
+   "Zale minerea",
+   "Colorful Zale Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   205758,
+   "Endrosis sarcitrella",
+   "White-shouldered House Moth",
+   "Concealer Moths",
+   0
+  ],
+  [
+   205868,
+   "Ufeus satyricus",
+   "Brown Satyr Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   205881,
+   "Xanthorhoe defensaria",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   208110,
+   "Pero honestaria",
+   "Honest Pero Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   208320,
+   "Acrobasis tricolorella",
+   "Tricolored Acrobasis Moth",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   208521,
+   "Choristoneura fumiferana",
+   "Spruce Budworm Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   209022,
+   "Rhyacionia buoliana",
+   "European Pine Shoot Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   209718,
+   "Pontia occidentalis",
+   "Western White",
+   "Whites, Yellows, and Sulphurs",
+   1
+  ],
+  [
+   209719,
+   "Euchloe lotta",
+   "Desert Marble",
+   "Whites, Yellows, and Sulphurs",
+   1
+  ],
+  [
+   209721,
+   "Colias alexandra",
+   "Queen Alexandra’s Sulphur",
+   "Whites, Yellows, and Sulphurs",
+   1
+  ],
+  [
+   209725,
+   "Satyrium behrii",
+   "Behr's Hairstreak",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   209733,
+   "Agriades podarce",
+   "Sierra Blue",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   209782,
+   "Leptarctia californiae",
+   "California Tiger Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   209783,
+   "Spilosoma vagans",
+   "Wandering Tiger Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   209785,
+   "Tolype distincta",
+   "",
+   "Lappet Moths",
+   0
+  ],
+  [
+   209786,
+   "Annaphila miona",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   209787,
+   "Leucoma salicis",
+   "White Satin Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   209788,
+   "Notodonta pacifica",
+   "Pacific Prominent Moth",
+   "Prominent Moths",
+   0
+  ],
+  [
+   209790,
+   "Hemileuca hera",
+   "Sagebrush Sheep Moth",
+   "Emperor and Giant Silk Moths",
+   0
+  ],
+  [
+   210128,
+   "Sicya morsicaria",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   210607,
+   "Diastictis fracturalis",
+   "Fractured Western Snout",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   210615,
+   "Pyrausta volupialis",
+   "Volupial Mint Moth",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   210826,
+   "Polites mardon",
+   "Mardon Skipper",
+   "Skippers",
+   1
+  ],
+  [
+   211009,
+   "Dysstroma citrata",
+   "Dark Marbled Carpet",
+   "Geometer Moths",
+   0
+  ],
+  [
+   211745,
+   "Rhizagrotis albalis",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   211932,
+   "Pseudobryomima muscosa",
+   "Mossy Pseudobryomima Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   212167,
+   "Abagrotis apposita",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   212174,
+   "Abagrotis forbesi",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   212177,
+   "Abagrotis mirabilis",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   212179,
+   "Abagrotis nefascia",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   212181,
+   "Abagrotis placida",
+   "Red cutworm",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   212183,
+   "Abagrotis scopeops",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   212184,
+   "Abagrotis trigona",
+   "Luteous Dart",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   212190,
+   "Abrostola urentis",
+   "Spectacled Nettle Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   212293,
+   "Acasis viridata",
+   "Olive-and-black Carpet Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   212307,
+   "Acerra normalis",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   212339,
+   "Acleris maccana",
+   "Marbled Button",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   212342,
+   "Acleris maximana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   212345,
+   "Acleris nivisellana",
+   "Snowy-shouldered Acleris Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   212349,
+   "Acleris robinsoniana",
+   "Robinson's Acleris Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   212354,
+   "Acleris variegana",
+   "Garden Rose Tortrix",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   212371,
+   "Acrobasis betulella",
+   "Birch Tubemaker Moth",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   212429,
+   "Acronicta fragilis",
+   "Fragile Dagger",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   212430,
+   "Acronicta grisea",
+   "Gray Dagger",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   212433,
+   "Acronicta impressa",
+   "Impressive Dagger",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   212435,
+   "Acronicta innotata",
+   "Unmarked Dagger",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   212448,
+   "Acronicta perdita",
+   "Pacific Dagger",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   212450,
+   "Acronicta radcliffei",
+   "Radcliffe's Dagger",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   212459,
+   "Acronicta vulpina",
+   "Miller Dagger",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   212473,
+   "Actebia fennica",
+   "Finnish Dart",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   212505,
+   "Adelphagrotis indeterminata",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   212509,
+   "Admetovis oxymorus",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   212575,
+   "Aethalura intertexta",
+   "Four-barred Gray",
+   "Geometer Moths",
+   0
+  ],
+  [
+   212579,
+   "Aethes smeathmanniana",
+   "Smeathmann's Aethes Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   212583,
+   "Afotella cylindrica",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   212729,
+   "Aglossa pinguinalis",
+   "Large Tabby",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   212733,
+   "Agnorisma bugrai",
+   "Collared Dart",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   212736,
+   "Agonopterix argillacea",
+   "Clay-colored Agonopterix Moth",
+   "Flat-bodied moths",
+   0
+  ],
+  [
+   212738,
+   "Agonopterix canadensis",
+   "Canadian Agonopterix Moth",
+   "Flat-bodied moths",
+   0
+  ],
+  [
+   212853,
+   "Agriphila attenuatus",
+   "",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   212854,
+   "Agriphila plumbifimbriellus",
+   "",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   212855,
+   "Agrochola lota",
+   "Red-line Quaker",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   212856,
+   "Agrochola purpurea",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   212861,
+   "Agrotis antica",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   212872,
+   "Agrotis obliqua",
+   "Oblique Dart",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   212878,
+   "Agrotis vancouverensis",
+   "Vancouver Dart",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   212879,
+   "Agrotis vetusta",
+   "Old Man Dart",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   212927,
+   "Albuna pyramidalis",
+   "Fireweed Clearwing Moth",
+   "Clearwing Moths",
+   0
+  ],
+  [
+   213109,
+   "Alucita montana",
+   "Montana Six-plume Moth",
+   "Many-plumed Moths",
+   0
+  ],
+  [
+   213110,
+   "Alypia langtoni",
+   "Langton's Forester",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   213317,
+   "Ambesa walsinghami",
+   "",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   213498,
+   "Anacampsis niveopulvella",
+   "Pale-headed Aspen Leafroller Moth",
+   "Twirler Moths",
+   0
+  ],
+  [
+   213514,
+   "Anaplectoides prasina",
+   "Green Arches",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   213515,
+   "Anaplectoides pressus",
+   "Dappled Dart",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   213525,
+   "Anarta crotchii",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   213527,
+   "Anarta edwardsii",
+   "Edwards' Beach Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   213532,
+   "Anarta nigrolunata",
+   "Pied Alpine Beauty",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   213535,
+   "Anarta trifolii",
+   "Nutmeg Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   213559,
+   "Ancylis apicana",
+   "Raspberry Leaffolder Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   213563,
+   "Ancylis comptana",
+   "Strawberry Leafroller Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   213569,
+   "Ancylis mediofasciana",
+   "Serviceberry Leaffolder",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   213570,
+   "Ancylis metamelana",
+   "Black-marked Ancylis Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   213571,
+   "Ancylis mira",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   213575,
+   "Ancylis spiraeifoliana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   213602,
+   "Andropolia aedon",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   213604,
+   "Andropolia theodori",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   213626,
+   "Anhimella perbrunnea",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   213824,
+   "Apamea acera",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   213825,
+   "Apamea alia",
+   "Fox Apamea",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   213826,
+   "Apamea amputatrix",
+   "Yellow-headed Cutworm Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   213827,
+   "Apamea antennata",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   213833,
+   "Apamea centralis",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   213834,
+   "Apamea cogitata",
+   "Thoughtful Apamea",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   213838,
+   "Apamea devastator",
+   "Glassy Cutworm Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   213842,
+   "Apamea indocilis",
+   "Ignorant Apamea Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   213845,
+   "Apamea inordinata",
+   "Ornate Apamea",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   213852,
+   "Apamea occidens",
+   "Western Apamea Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   213853,
+   "Apamea plutonia",
+   "Dusky Apamea Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   213856,
+   "Apamea scoparia",
+   "Faint-spotted Quaker",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   213859,
+   "Apamea sordens",
+   "Bordered Apamea Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   213860,
+   "Apamea spaldingi",
+   "Spalding's Quaker",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   213861,
+   "Apamea unanimis",
+   "Small Clouded Brindle",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   213865,
+   "Apamea vultuosa",
+   "Airy Apamea Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   213992,
+   "Aplocera plagiata",
+   "Treble Bar",
+   "Geometer Moths",
+   0
+  ],
+  [
+   214023,
+   "Apodrepanulatrix litaria",
+   "Large Banded Wave Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   214025,
+   "Apomyelois bistriatella",
+   "Heath Knot-horn",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   214030,
+   "Apotomis capreana",
+   "Sallow Apotomis Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   214034,
+   "Apotomis removana",
+   "Green Aspen Leafroller",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   214076,
+   "Archiearis infans",
+   "Infant Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   214078,
+   "Archips argyrospila",
+   "Fruit-tree Leafroller Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   214086,
+   "Archips rosana",
+   "Rose Tortrix Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   214155,
+   "Argyrotaenia franciscana",
+   "Orange Tortrix Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   214372,
+   "Asaphocrita aphidiella",
+   "",
+   "Blastobasid Moths",
+   0
+  ],
+  [
+   214381,
+   "Aseptis binotata",
+   "Rusty Shoulder Knot Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   214671,
+   "Autographa ampla",
+   "Large Looper Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   214673,
+   "Autographa mappa",
+   "Wavy Chestnut Υ Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   214674,
+   "Autographa metallica",
+   "Shanded Gold Spot",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   214675,
+   "Autographa pseudogamma",
+   "Delicate Silver Υ",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   214678,
+   "Autographa speciosa",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   214846,
+   "Bandera binotella",
+   "",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   214855,
+   "Barbara colfaxiana",
+   "Douglas-fir Cone Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   214958,
+   "Bedellia somnulentella",
+   "Morning-glory Leafminer Moth",
+   "Bedelliidae",
+   0
+  ],
+  [
+   214967,
+   "Bellura obliqua",
+   "Cattail Borer Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   215210,
+   "Anticlea multiferata",
+   "Many-lined Carpet Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   215211,
+   "Anticlea vasiliata",
+   "Variable Carpet Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   215215,
+   "Aristotelia roseosuffusella",
+   "Pink-washed Aristotelia Moth",
+   "Twirler Moths",
+   0
+  ],
+  [
+   215216,
+   "Aristotelia rubidella",
+   "Ruby Aristotelia Moth",
+   "Twirler Moths",
+   0
+  ],
+  [
+   215271,
+   "Bleptina caradrinalis",
+   "Bent-winged Owlet",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   215288,
+   "Boloria astarte",
+   "Astarte Fritillary",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   215391,
+   "Brachylomia cascadia",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   215393,
+   "Brachylomia populi",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   215474,
+   "Brymblia quadrimaculella",
+   "",
+   "Concealer Moths",
+   0
+  ],
+  [
+   215491,
+   "Bryotropha similis",
+   "obscure neb",
+   "Twirler Moths",
+   0
+  ],
+  [
+   215510,
+   "Bucculatrix pomifoliella",
+   "Apple Skeletonizer Moth",
+   "Ribbed Cocoon-Making Moths",
+   0
+  ],
+  [
+   215693,
+   "Caenurgina annexa",
+   "Banded Grass Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   215772,
+   "Callophrys polios",
+   "Hoary Elfin",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   215780,
+   "Calophasia lunula",
+   "Toadflax Brocade Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   215883,
+   "Caloptilia alnivorella",
+   "Alder Leafminer",
+   "Leaf Blotch Miner Moths",
+   0
+  ],
+  [
+   215900,
+   "Caloptilia stigmatella",
+   "Willow Leafcone Caterpillar Moth",
+   "Leaf Blotch Miner Moths",
+   0
+  ],
+  [
+   215951,
+   "Cameraria hamadryadella",
+   "Solitary Oak Leafminer Moth",
+   "Leaf Blotch Miner Moths",
+   0
+  ],
+  [
+   216094,
+   "Caradrina meralis",
+   "Sand Quaker",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   216095,
+   "Caradrina montana",
+   "Civil Rustic Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   216096,
+   "Caradrina morpheus",
+   "Mottled Rustic",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   216122,
+   "Caripeta aequaliaria",
+   "Western Conifer Looper",
+   "Geometer Moths",
+   0
+  ],
+  [
+   216151,
+   "Carsia sororiata",
+   "Manchester Treble-bar Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   216247,
+   "Catocala aholibah",
+   "Aholibah Underwing Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   216260,
+   "Catocala californica",
+   "Western Underwing Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   216273,
+   "Catocala faustina",
+   "",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   216283,
+   "Catocala irene",
+   "Irene's Underwing",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   216288,
+   "Catocala junctura",
+   "Joined Underwing Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   216303,
+   "Catocala neogama",
+   "Bride Underwing",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   216306,
+   "Catocala ophelia",
+   "Ophelia Underwing",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   216313,
+   "Catocala semirelicta",
+   "Semirelict Underwing Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   216321,
+   "Catocala verrilliana",
+   "Verrill's Underwing",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   216476,
+   "Ceratodalia gueneata",
+   "Guenée's Carpet Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   216738,
+   "Chionodes mediofuscella",
+   "Black-smudged Chionodes Moth",
+   "Twirler Moths",
+   0
+  ],
+  [
+   216803,
+   "Choreutis diana",
+   "Inverness Twitcher",
+   "Metalmark Moths",
+   0
+  ],
+  [
+   216807,
+   "Choristoneura lambertiana",
+   "Sugar Pine Tortrix Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   216809,
+   "Choristoneura pinus",
+   "Jack Pine Budworm Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   217053,
+   "Cladara atroliturata",
+   "The Scribbler",
+   "Geometer Moths",
+   0
+  ],
+  [
+   217054,
+   "Cladara limitaria",
+   "Mottled Gray Carpet",
+   "Geometer Moths",
+   0
+  ],
+  [
+   217188,
+   "Clepsis clemensiana",
+   "Clemens' Clepsis Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   217190,
+   "Clepsis persicana",
+   "White Triangle Tortrix",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   217294,
+   "Coenochroa illibella",
+   "Dune Panic Grass Moth",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   217331,
+   "Coleophora deauratella",
+   "Red clover casebearer moth",
+   "Casebearing Moths",
+   0
+  ],
+  [
+   217367,
+   "Coleophora spinella",
+   "Apple-and-Plum Casebearer Moth",
+   "Casebearing Moths",
+   0
+  ],
+  [
+   217368,
+   "Coleophora trifolii",
+   "Large Clover Casebearer Moth",
+   "Casebearing Moths",
+   0
+  ],
+  [
+   217374,
+   "Coleotechnites atrupictella",
+   "Spruce Micromoth",
+   "Twirler Moths",
+   0
+  ],
+  [
+   217376,
+   "Coleotechnites coniferella",
+   "Conifer Needleminer",
+   "Twirler Moths",
+   0
+  ],
+  [
+   217381,
+   "Coleotechnites mackiei",
+   "",
+   "Twirler Moths",
+   0
+  ],
+  [
+   217391,
+   "Colias christina",
+   "Christina Sulphur",
+   "Whites, Yellows, and Sulphurs",
+   1
+  ],
+  [
+   217553,
+   "Copablepharon absidum",
+   "Columbia Dune Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   217638,
+   "Cosmia elisae",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   217639,
+   "Cosmia praeacuta",
+   "Variable Dun-Bar",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   217666,
+   "Crambidia casta",
+   "Pearly-winged Lichen Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   217677,
+   "Crambus cypridalis",
+   "",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   217680,
+   "Crambus leachellus",
+   "Leach's Grass-veneer",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   217782,
+   "Cryphia cuerva",
+   "Cryphia Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   217783,
+   "Cryphia olivacea",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   217895,
+   "Cucullia antipoda",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   217898,
+   "Cucullia florea",
+   "Gray Hooded Owlet",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   217900,
+   "Cucullia montanae",
+   "Mountain Hooded Owlet Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   217905,
+   "Cucullia strigata",
+   "Streaked Hooded Owlet Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   217924,
+   "Cuniberta subtinctella",
+   "",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   217966,
+   "Cyclophora dataria",
+   "Hollow-spotted Geometer",
+   "Geometer Moths",
+   0
+  ],
+  [
+   217970,
+   "Cyclophora pendulinaria",
+   "Sweetfern Geometer Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   217988,
+   "Cydia populana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   218139,
+   "Dargida diffusa",
+   "Wheat Head Armyworm",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   218140,
+   "Dargida procinctus",
+   "Girdler Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   218148,
+   "Dasychira grisefacta",
+   "Grizzled Tussock Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   218157,
+   "Dasyfidonia avuncularia",
+   "Red-winged Wave Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   218177,
+   "Decantha stonda",
+   "",
+   "Concealer Moths",
+   0
+  ],
+  [
+   218178,
+   "Decantha tistra",
+   "",
+   "Concealer Moths",
+   0
+  ],
+  [
+   218325,
+   "Diarsia esurialis",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   218327,
+   "Diarsia rosaria",
+   "Freeman's Dart",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   218358,
+   "Dichagyris grotei",
+   "Grote's black-tipped quaker",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   218360,
+   "Dichagyris variabilis",
+   "Yellow Dart",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   218397,
+   "Dichrorampha simulana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   218435,
+   "Digrammia californiaria",
+   "Californian Granite Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   218436,
+   "Digrammia continuata",
+   "Curved-lined Angle",
+   "Geometer Moths",
+   0
+  ],
+  [
+   218437,
+   "Digrammia curvata",
+   "Shaded Granite Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   218438,
+   "Digrammia decorata",
+   "Decorated Granite Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   218439,
+   "Digrammia delectata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   218440,
+   "Digrammia denticulata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   218443,
+   "Digrammia irrorata",
+   "Pale-lined Angle",
+   "Geometer Moths",
+   0
+  ],
+  [
+   218445,
+   "Digrammia neptaria",
+   "Dark-bordered Granite",
+   "Geometer Moths",
+   0
+  ],
+  [
+   218449,
+   "Digrammia sexpunctata",
+   "Six-spotted Digrammia",
+   "Geometer Moths",
+   0
+  ],
+  [
+   218479,
+   "Dioryctria abietivorella",
+   "Evergreen Coneworm Moth",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   218480,
+   "Dioryctria auranticella",
+   "Ponderosa Pine Coneworm Moth",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   218482,
+   "Dioryctria cambiicola",
+   "Western Pine Moth",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   218485,
+   "Dioryctria ponderosae",
+   "",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   218487,
+   "Dioryctria reniculelloides",
+   "Spruce Coneworm Moth",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   218489,
+   "Dioryctria zimmermani",
+   "Zimmerman Pine Moth",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   218536,
+   "Diploschizia impigritella",
+   "Yellow Nutsedge Moth",
+   "Sedge and False Diamondback Moths and Allies",
+   0
+  ],
+  [
+   218720,
+   "Drasteria adumbrata",
+   "Shadowy Arches",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   218721,
+   "Drasteria divergens",
+   "",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   218724,
+   "Drasteria howlandii",
+   "",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   218725,
+   "Drasteria hudsonica",
+   "Northern Arches",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   218727,
+   "Drasteria pallescens",
+   "Paler Graphic",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   218728,
+   "Drasteria perplexa",
+   "Perplexing Arches",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   218729,
+   "Drasteria petricola",
+   "Little Arches",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   218730,
+   "Drasteria sabulosa",
+   "",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   218734,
+   "Drepanulatrix carnearia",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   218735,
+   "Drepanulatrix falcataria",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   218736,
+   "Drepanulatrix monicaria",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   218737,
+   "Drepanulatrix quadraria",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   218738,
+   "Drepanulatrix unicalcararia",
+   "Spurred Wave Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   218782,
+   "Dryotype opina",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   218838,
+   "Dysstroma brunneata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   218839,
+   "Dysstroma formosa",
+   "Formosa Carpet Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   218840,
+   "Dysstroma hersiliata",
+   "Orange-barred Carpet Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   218842,
+   "Dysstroma sobria",
+   "10-spotted Rhododendron Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   218845,
+   "Dysstroma walkerata",
+   "Orange-spotted Carpet Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   218894,
+   "Ectypia clio",
+   "Clio Tiger Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   218899,
+   "Egira curialis",
+   "Citrus Cutworm",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   218900,
+   "Egira dolosa",
+   "Lined Black Aspen Woodling",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   218902,
+   "Egira rubrica",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   218903,
+   "Egira simplex",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   218904,
+   "Egira variabilis",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   219126,
+   "Enargia infumata",
+   "Smoked Sallow",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   219169,
+   "Endothenia hebesana",
+   "Verbena Bud Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   219175,
+   "Ennomos alniaria",
+   "Canary-shouldered Thorn",
+   "Geometer Moths",
+   0
+  ],
+  [
+   219229,
+   "Eosphoropteryx thyatyroides",
+   "Pink-patched Looper Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   219284,
+   "Ephestia elutella",
+   "Tobacco moth",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   219285,
+   "Ephestiodes erythrella",
+   "",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   219286,
+   "Ephestiodes gilvescentella",
+   "Dusky Raisin Moth",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   219295,
+   "Epiblema resumptana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   219311,
+   "Epidemas obscurus",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   219322,
+   "Epimartyria auricrinella",
+   "Goldcap Moss-Eater",
+   "Micropterigidae",
+   0
+  ],
+  [
+   219334,
+   "Epinotia lindana",
+   "Diamondback Epinotia Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   219335,
+   "Epinotia lomonana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   219340,
+   "Epinotia nanana",
+   "European Spruce Needleminer Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   219342,
+   "Epinotia normanana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   219343,
+   "Epinotia radicana",
+   "Red-striped Needleworm Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   219344,
+   "Epinotia sagittana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   219351,
+   "Epinotia transmissana",
+   "Walker's Epinotia Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   219357,
+   "Epirrhoe plebeculata",
+   "Orange-winged Carpet",
+   "Geometer Moths",
+   0
+  ],
+  [
+   219358,
+   "Epirrhoe sperryi",
+   "Sperry's Argent & Sable",
+   "Geometer Moths",
+   0
+  ],
+  [
+   219424,
+   "Erebia vidleri",
+   "Vidler's Alpine",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   219434,
+   "Eremobina claudens",
+   "Dark-winged Quaker",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   219469,
+   "Eriocrania semipurpurella",
+   "Purplish Birch-miner Moth",
+   "Sparkling Archaic Sun Moths",
+   0
+  ],
+  [
+   219583,
+   "Ethmia discostrigella",
+   "Mountain-mahogany Moth",
+   "Ethmiidae",
+   0
+  ],
+  [
+   219586,
+   "Ethmia marmorea",
+   "",
+   "Ethmiidae",
+   0
+  ],
+  [
+   219588,
+   "Ethmia monticola",
+   "Gray Ethmia Moth",
+   "Ethmiidae",
+   0
+  ],
+  [
+   219590,
+   "Ethmia semitenebrella",
+   "",
+   "Ethmiidae",
+   0
+  ],
+  [
+   219600,
+   "Eublemma minima",
+   "Everlasting Bud Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   219636,
+   "Euchromius californicalis",
+   "California Grass-veneer Moth",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   219716,
+   "Eudonia rectilinea",
+   "",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   219718,
+   "Eudonia torniplagalis",
+   "",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   219735,
+   "Eulia ministrana",
+   "Ferruginous Eulia Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   219745,
+   "Eulithis destinata",
+   "Variable Eulithis",
+   "Geometer Moths",
+   0
+  ],
+  [
+   219749,
+   "Eulithis propulsata",
+   "Currant Eulithis Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   219751,
+   "Eulithis testata",
+   "Chevron Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   219752,
+   "Eulithis xylina",
+   "Northwestern Phoenix Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   219754,
+   "Eumacaria madopata",
+   "Brown-bordered Geometer Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   219779,
+   "Euphydryas anicia",
+   "Anicia Checkerspot",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   219780,
+   "Euphydryas gillettii",
+   "Gillett's Checkerspot",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   219788,
+   "Eupithecia annulata",
+   "Larch Pug Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   219790,
+   "Eupithecia assimilata",
+   "Currant Pug",
+   "Geometer Moths",
+   0
+  ],
+  [
+   219791,
+   "Eupithecia behrensata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   219794,
+   "Eupithecia bryanti",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   219800,
+   "Eupithecia cretaceata",
+   "Large Hellebore Pug",
+   "Geometer Moths",
+   0
+  ],
+  [
+   219803,
+   "Eupithecia graefii",
+   "Graef’s Pug",
+   "Geometer Moths",
+   0
+  ],
+  [
+   219805,
+   "Eupithecia interruptofasciata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   219807,
+   "Eupithecia johnstoni",
+   "Johnston's Pug",
+   "Geometer Moths",
+   0
+  ],
+  [
+   219808,
+   "Eupithecia lachrymosa",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   219810,
+   "Eupithecia lariciata",
+   "Larch Pug Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   219811,
+   "Eupithecia maestosa",
+   "Dignified Pug",
+   "Geometer Moths",
+   0
+  ],
+  [
+   219812,
+   "Eupithecia misturata",
+   "Tamarack Looper",
+   "Geometer Moths",
+   0
+  ],
+  [
+   219814,
+   "Eupithecia multistrigata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   219815,
+   "Eupithecia nimbicolor",
+   "Attenuated Pug",
+   "Geometer Moths",
+   0
+  ],
+  [
+   219822,
+   "Eupithecia perfusca",
+   "Wet Woodland Pug",
+   "Geometer Moths",
+   0
+  ],
+  [
+   219823,
+   "Eupithecia placidata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   219826,
+   "Eupithecia ravocostaliata",
+   "Tawny Eupithecia Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   219829,
+   "Eupithecia satyrata",
+   "Satyr Pug Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   219831,
+   "Eupithecia sharronata",
+   "Willow Pug",
+   "Geometer Moths",
+   0
+  ],
+  [
+   219833,
+   "Eupithecia spermaphaga",
+   "fir cone looper",
+   "Geometer Moths",
+   0
+  ],
+  [
+   219835,
+   "Eupithecia stellata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   219837,
+   "Eupithecia subfuscata",
+   "Grey Pug Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   219839,
+   "Eupithecia tripunctaria",
+   "White-spotted Pug Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   219848,
+   "Eupsilia tristigmata",
+   "Three-spotted Sallow",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   219853,
+   "Eurhinosea flavaria",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   219854,
+   "Eurois astricta",
+   "Great Brown Dart",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   219855,
+   "Eurois nigra",
+   "Great Black Dart",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   219856,
+   "Eurois occulta",
+   "Great Brocade",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   219906,
+   "Euthyatira pudens",
+   "Dogwood Thyatirid Moth",
+   "Hooktip and False Owlet Moths",
+   0
+  ],
+  [
+   219914,
+   "Euxoa albipennis",
+   "White-striped Dart",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   219920,
+   "Euxoa bicollaris",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   219922,
+   "Euxoa bochus",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   219924,
+   "Euxoa brevipennis",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   219927,
+   "Euxoa catenula",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   219931,
+   "Euxoa cicatricosa",
+   "Scarred Dart",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   219935,
+   "Euxoa comosa",
+   "Hairy Euxoa Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   219943,
+   "Euxoa divergens",
+   "Divergent Dart",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   219952,
+   "Euxoa hollemani",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   219955,
+   "Euxoa infausta",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   219957,
+   "Euxoa intrita",
+   "Frosted Dart",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   219960,
+   "Euxoa lillooet",
+   "Lillooet Dart",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   219965,
+   "Euxoa messoria",
+   "Reaper Dart",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   219971,
+   "Euxoa murdocki",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   219976,
+   "Euxoa obeliscoides",
+   "Obelisk Dart",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   219980,
+   "Euxoa olivalis",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   219981,
+   "Euxoa olivia",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   219983,
+   "Euxoa perexcellens",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   219988,
+   "Euxoa plagigera",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   219995,
+   "Euxoa rufula",
+   "Mountain Dart",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   219996,
+   "Euxoa satis",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   220006,
+   "Euxoa silens",
+   "Silent Dart",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   220013,
+   "Euxoa terrenus",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   220014,
+   "Euxoa tessellata",
+   "Tessellate Dart",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   220023,
+   "Euzophera semifuneralis",
+   "American Plum Borer Moth",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   220026,
+   "Evergestis simulatilis",
+   "Streaked Evergestis",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   220034,
+   "Evora hemidesma",
+   "Spirea Leaftier Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   220088,
+   "Feralia jocosa",
+   "The Joker",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   220106,
+   "Fishia discors",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   220107,
+   "Fishia illocata",
+   "Wandering Brocade Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   220108,
+   "Fishia yosemitae",
+   "Dark Grey Fishia Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   220233,
+   "Furcula scolopendrina",
+   "Zigzag Furcula Moth",
+   "Prominent Moths",
+   0
+  ],
+  [
+   220379,
+   "Gesneria centuriella",
+   "Smoky Gesneria",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   220396,
+   "Glena nigricaria",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   220435,
+   "Gluphisia severa",
+   "Banded Pebble Moth",
+   "Prominent Moths",
+   0
+  ],
+  [
+   220615,
+   "Graphiphora augur",
+   "Soothsayer Dart",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   220826,
+   "Habrosyne scripta",
+   "Lettered Habrosyne Moth",
+   "Hooktip and False Owlet Moths",
+   0
+  ],
+  [
+   220832,
+   "Hadena ectrapela",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   220834,
+   "Hadena variolata",
+   "Variable Capsule Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   220835,
+   "Hadenella pergentilis",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   220996,
+   "Hedya ochroleucana",
+   "Off-white Hedya Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   220997,
+   "Hedya separatana",
+   "Pink-washed Leafroller Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   221040,
+   "Heliothis oregonica",
+   "Oregon Gem Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   221048,
+   "Hellinsia homodactylus",
+   "Plain Plume Moth",
+   "Plume Moths",
+   0
+  ],
+  [
+   221175,
+   "Hemileuca nuttalli",
+   "Nuttall's Sheep Moth",
+   "Emperor and Giant Silk Moths",
+   0
+  ],
+  [
+   221225,
+   "Hesperia uncas",
+   "Uncas Skipper",
+   "Skippers",
+   1
+  ],
+  [
+   221259,
+   "Hesperopsis libya",
+   "Mojave Sootywing",
+   "Skippers",
+   1
+  ],
+  [
+   221268,
+   "Hesperumia sulphuraria",
+   "Sulphur Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   221398,
+   "Holcocera chalcofrontella",
+   "Sumac Micromoth",
+   "Blastobasid Moths",
+   0
+  ],
+  [
+   221446,
+   "Homoeosoma impressalis",
+   "",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   221448,
+   "Homoglaea carbonaria",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   221449,
+   "Homoglaea dives",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   221477,
+   "Homorthodes communis",
+   "Alder Quaker",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   221479,
+   "Homorthodes furfurata",
+   "Northern Scurfy Quaker",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   221480,
+   "Homorthodes hanhami",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   221585,
+   "Hydraecia medialis",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   221595,
+   "Hydrelia albifera",
+   "Fragile White Carpet",
+   "Geometer Moths",
+   0
+  ],
+  [
+   221602,
+   "Hydriomena furcata",
+   "July Highflyer Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   221607,
+   "Hydriomena renunciata",
+   "Renounced Hydriomena Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   221641,
+   "Hydroeciodes serrata",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   221966,
+   "Hypena californica",
+   "California Cloverworm Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   221969,
+   "Hypena palparia",
+   "Mottled Snout",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   222102,
+   "Hyppa contrasta",
+   "Summer Hyppa Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   222158,
+   "Idaea demissaria",
+   "Red-bordered Wave",
+   "Geometer Moths",
+   0
+  ],
+  [
+   222179,
+   "Idia occidentalis",
+   "",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   222265,
+   "Ipimorpha pleonectusa",
+   "Even-lined Sallow",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   222552,
+   "Lacanobia nevadae",
+   "Nevada Arches Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   222553,
+   "Lacanobia radix",
+   "Garden Arches Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   222554,
+   "Lacanobia subjuncta",
+   "Speckled Cutworm Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   222580,
+   "Lacinipolia circumcincta",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   222581,
+   "Lacinipolia comis",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   222582,
+   "Lacinipolia cuneata",
+   "Cuneate Arches Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   222583,
+   "Lacinipolia davena",
+   "Red-spot Polia Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   222589,
+   "Lacinipolia pensilis",
+   "Pendant Arches",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   222591,
+   "Lacinipolia stricta",
+   "Brown Arches Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   222592,
+   "Lacinipolia strigicollis",
+   "Collared Arches Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   222693,
+   "Lasionycta mutilata",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   222694,
+   "Lasionycta perplexa",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   222706,
+   "Lasionycta uniformis",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   222724,
+   "Lateroligia ophiogramma",
+   "Double-lobed Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   223507,
+   "Leptostales rubromarginaria",
+   "Dark-ribboned Wave Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   223545,
+   "Leucania dia",
+   "Dia Wainscot",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   223547,
+   "Leucania farcta",
+   "Meadow Wainscot Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   223550,
+   "Leucania insueta",
+   "Heterodox Wainscot Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   223680,
+   "Limnaecia phragmitella",
+   "Shy Cosmet Moth",
+   "Cosmet Moths",
+   0
+  ],
+  [
+   223974,
+   "Lithomoia germana",
+   "American Brindle Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   223977,
+   "Lithophane amanda",
+   "Amanda's Pinion",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   223980,
+   "Lithophane dilatocula",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   223983,
+   "Lithophane georgii",
+   "Large Grey Pinion",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   223986,
+   "Lithophane innominata",
+   "Nameless Pinion",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   223995,
+   "Lithophane pertorrida",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   223996,
+   "Lithophane petulca",
+   "Wanton Pinion",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   224003,
+   "Lithophane thaxteri",
+   "Thaxter's Pinion",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   224075,
+   "Lobophora nivigerata",
+   "Powdered Bigwing Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   224099,
+   "Lomographa semiclarata",
+   "Bluish Spring Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   224121,
+   "Lophocampa roseata",
+   "Rosy Aemilia",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   224152,
+   "Loxostege anartalis",
+   "",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   224153,
+   "Loxostege commixtalis",
+   "",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   224174,
+   "Lycia rachelae",
+   "Twilight Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   224209,
+   "Lygephila victoria",
+   "",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   224261,
+   "Macaria sexmaculata",
+   "Six-spotted Angle",
+   "Geometer Moths",
+   0
+  ],
+  [
+   224262,
+   "Macaria signaria",
+   "Pale-marked Angle",
+   "Geometer Moths",
+   0
+  ],
+  [
+   224414,
+   "Mamestra configurata",
+   "Bertha Armyworm Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   224420,
+   "Manduca quinquemaculatus",
+   "Five-spotted Hawk Moth",
+   "Sphinx Moths",
+   0
+  ],
+  [
+   224526,
+   "Meganola minuscula",
+   "Confused Meganola Moth",
+   "Tufted Moths",
+   0
+  ],
+  [
+   224556,
+   "Melanchra picta",
+   "Zebra Caterpillar Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   224557,
+   "Melanchra pulverulenta",
+   "Graphite Arches",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   224588,
+   "Melanolophia imitata",
+   "Western Carpet",
+   "Geometer Moths",
+   0
+  ],
+  [
+   224856,
+   "Melipotis jucunda",
+   "Merry Graphic Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   224946,
+   "Mesogona olivata",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   224947,
+   "Mesoleuca gratulata",
+   "Western White-Ribboned Carpet",
+   "Geometer Moths",
+   0
+  ],
+  [
+   224953,
+   "Mesothea incertata",
+   "Day Emerald",
+   "Geometer Moths",
+   0
+  ],
+  [
+   225149,
+   "Microtheoris ophionalis",
+   "Yellow-veined Moth",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   225201,
+   "Mompha circumscriptella",
+   "Circumscript Mompha",
+   "Momphidae",
+   0
+  ],
+  [
+   225223,
+   "Monopis crocicapitella",
+   "Bird Nest Moth",
+   "Fungus Moths, Clothes Moths, & Allies",
+   0
+  ],
+  [
+   225424,
+   "Mythimna oxygala",
+   "Lesser Wainscot",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   225435,
+   "Nadata oregonensis",
+   "Oregon Prominent",
+   "Prominent Moths",
+   0
+  ],
+  [
+   225544,
+   "Nematocampa brehmeata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   225556,
+   "Nemoria obliqua",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   225560,
+   "Nemoria unitaria",
+   "Single-lined Emerald",
+   "Geometer Moths",
+   0
+  ],
+  [
+   225567,
+   "Neoalcis californiaria",
+   "Brown-lined Looper",
+   "Geometer Moths",
+   0
+  ],
+  [
+   225663,
+   "Neoligia subjuncta",
+   "Connected Brocade",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   225664,
+   "Neoligia tonsa",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   225810,
+   "Nepytia freemani",
+   "Western False Hemlock Looper",
+   "Geometer Moths",
+   0
+  ],
+  [
+   225952,
+   "Niditinea fuscella",
+   "European House Moth",
+   "Fungus Moths, Clothes Moths, & Allies",
+   0
+  ],
+  [
+   225988,
+   "Nola minna",
+   "Ceanothus Nola Moth",
+   "Tufted Moths",
+   0
+  ],
+  [
+   226021,
+   "Notocelia culminana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   226022,
+   "Notocelia illotana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   226045,
+   "Nycteola cinereana",
+   "Grey Midget Moth",
+   "Tufted Moths",
+   0
+  ],
+  [
+   226046,
+   "Nycteola frigidana",
+   "Frigid Owlet",
+   "Tufted Moths",
+   0
+  ],
+  [
+   226071,
+   "Oarisma garita",
+   "Garita Skipperling",
+   "Skippers",
+   1
+  ],
+  [
+   226091,
+   "Occidentalia comptulatalis",
+   "",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   226266,
+   "Oeneis melissa",
+   "Melissa Arctic",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   226300,
+   "Olethreutes galaxana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   226336,
+   "Oligia divesta",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   226340,
+   "Oligia rampartensis",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   226635,
+   "Orthodes detracta",
+   "Disparaged Arches Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   226645,
+   "Orthosia behrensiana",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   226646,
+   "Orthosia hibisci",
+   "Speckled Green Fruitworm Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   226647,
+   "Orthosia pacifica",
+   "Pacific Quaker",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   226648,
+   "Orthosia pulchella",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   226649,
+   "Orthosia revicta",
+   "Subdued Quaker",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   226650,
+   "Orthosia segregata",
+   "Separated Quaker",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   226651,
+   "Orthosia transparens",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   226652,
+   "Orthotaenia undulana",
+   "Dusky Leafroller Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   226710,
+   "Ostrinia penitalis",
+   "American Lotus Borer Moth",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   226794,
+   "Oxyptilus delawaricus",
+   "Hawkweed Plume Moth",
+   "Plume Moths",
+   0
+  ],
+  [
+   226911,
+   "Panthea virginarius",
+   "Western Panthea Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   226926,
+   "Papaipema insulidens",
+   "Northwestern Umbel Borer Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   226939,
+   "Papaipema sauzalitae",
+   "Pacific Coast Stalk Borer Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   226953,
+   "Parabagrotis exsertistigma",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   226954,
+   "Parabagrotis sulinaris",
+   "Vibrant Dart",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   226968,
+   "Paradiarsia littoralis",
+   "Labrador Dart",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   227082,
+   "Parapoynx allionealis",
+   "Watermilfoil Leafcutter Moth",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   227378,
+   "Pelochrista argenteana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   227436,
+   "Peoria tetradella",
+   "four-spotted peoria",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   227476,
+   "Perispasta caeculalis",
+   "Titian Peale's Moth",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   227479,
+   "Perizoma custodiata",
+   "Woodgrain Rivulet",
+   "Geometer Moths",
+   0
+  ],
+  [
+   227513,
+   "Pero behrensaria",
+   "Behr's Pero Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   227514,
+   "Pero morrisonaria",
+   "Morrison's Pero Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   227515,
+   "Pero occidentalis",
+   "Western Pero Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   227600,
+   "Petrophila confusalis",
+   "Confusing Petrophila",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   227669,
+   "Phaeoura mexicanaria",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   227897,
+   "Phragmatobia assimilans",
+   "Large Ruby Tiger Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   227915,
+   "Phyciodes pallida",
+   "Pale Crescent",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   227945,
+   "Phyllonorycter fitchella",
+   "",
+   "Leaf Blotch Miner Moths",
+   0
+  ],
+  [
+   228136,
+   "Pima fosterella",
+   "",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   228262,
+   "Plagodis pulveraria",
+   "Barred Umber",
+   "Geometer Moths",
+   0
+  ],
+  [
+   228346,
+   "Platypolia loda",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   228372,
+   "Plemyria georgii",
+   "George's Carpet Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   228373,
+   "Pleromelloida bonuscula",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   228374,
+   "Pleromelloida cinerea",
+   "Ashy Pleromelloida Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   228375,
+   "Pleromelloida conserta",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   228421,
+   "Plusia putnami",
+   "Putnam's Looper Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   228422,
+   "Plusia venusta",
+   "White-streaked Looper Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   228423,
+   "Plutella porrectella",
+   "Dame's Rocket Moth",
+   "Plutellidae",
+   0
+  ],
+  [
+   228482,
+   "Polia nimbosa",
+   "Stormy Arches",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   228483,
+   "Polia nugatis",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   228484,
+   "Polia piniae",
+   "Windy Arches",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   228495,
+   "Polix coloradella",
+   "Skunk Moth",
+   "Concealer Moths",
+   0
+  ],
+  [
+   228580,
+   "Polychrysia morigera",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   228633,
+   "Ponometia elegantula",
+   "Arizona Bird-dropping Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   228741,
+   "Prochoerodes forficaria",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   228777,
+   "Prolita variabilis",
+   "",
+   "Twirler Moths",
+   0
+  ],
+  [
+   228810,
+   "Proserpinus flavofasciata",
+   "Yellow-banded Day Sphinx",
+   "Sphinx Moths",
+   0
+  ],
+  [
+   228844,
+   "Proteoteras aesculana",
+   "Maple Twig Borer Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   228847,
+   "Proteoteras obnigrana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   228850,
+   "Protitame virginalis",
+   "Virgin Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   228854,
+   "Protodeltote albidula",
+   "Pale Glyph",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   228862,
+   "Protogygia postera",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   228865,
+   "Protolampra rufipectus",
+   "Red-breasted Dart",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   228897,
+   "Proxenus miranda",
+   "Miranda Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   228922,
+   "Pseudanarta caeca",
+   "Brown-patched Golden Arches",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   228923,
+   "Pseudanarta crocea",
+   "Crossed Golden Arches",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   229081,
+   "Pseudeva palligera",
+   "Western Unspotted Looper",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   229147,
+   "Pseudosciaphila duplex",
+   "Poplar Leafroller Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   229513,
+   "Pyla fusca",
+   "Speckled Black Pyla Moth",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   229526,
+   "Pyrausta fodinalis",
+   "Coyote-mint Pyrausta",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   229528,
+   "Pyrausta nicalis",
+   "Chestnut Pyrausta",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   229532,
+   "Pyrausta unifascialis",
+   "One-banded Pyrausta",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   229679,
+   "Pyrgus centaureae",
+   "Northern Grizzled Skipper",
+   "Skippers",
+   1
+  ],
+  [
+   229817,
+   "Raphia frater",
+   "Brother Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   229822,
+   "Recurvaria nanella",
+   "Lesser Bud Moth",
+   "Twirler Moths",
+   0
+  ],
+  [
+   229930,
+   "Rhizagrotis stylata",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   230018,
+   "Rhyacia clemens",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   230022,
+   "Rhyacionia multilineata",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   230442,
+   "Satyrium fuliginosa",
+   "Western Sooty Hairstreak",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   230445,
+   "Satyrium semiluna",
+   "Sagebrush Sooty Hairstreak",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   230446,
+   "Saucrobotys fumoferalis",
+   "Dusky Saucrobotys Moth",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   230532,
+   "Schinia edwardsii",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   230533,
+   "Schinia gaurae",
+   "Clouded Crimson Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   230536,
+   "Schinia honesta",
+   "Black-Spotted Gem",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   230544,
+   "Schinia meadi",
+   "Mead's Flower Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   230554,
+   "Schinia persimilis",
+   "Persimilis Flower Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   230574,
+   "Schinia villosa",
+   "Little Dark Gem",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   230576,
+   "Schinia walsinghami",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   230670,
+   "Scopula ancellata",
+   "Angled Wave",
+   "Geometer Moths",
+   0
+  ],
+  [
+   230673,
+   "Scopula luteolata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   230677,
+   "Scopula sentinaria",
+   "Northern Rusty Wave",
+   "Geometer Moths",
+   0
+  ],
+  [
+   230771,
+   "Selenia alciphearia",
+   "Brown-tipped Thorn",
+   "Geometer Moths",
+   0
+  ],
+  [
+   230797,
+   "Semioscopis mcdunnoughi",
+   "",
+   "Flat-bodied moths",
+   0
+  ],
+  [
+   230847,
+   "Sericosema juturnaria",
+   "Bordered Fawn Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   230859,
+   "Setagrotis pallidicollis",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   230860,
+   "Setagrotis radiola",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   230881,
+   "Sicya crocearia",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   230882,
+   "Sicya macularia",
+   "Sharp-lined Yellow",
+   "Geometer Moths",
+   0
+  ],
+  [
+   230886,
+   "Sideridis maryx",
+   "Maroonwing Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   230887,
+   "Sideridis rosea",
+   "Rosewing Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   231076,
+   "Sitochroa chortalis",
+   "Dimorphic Sitochroa Moth",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   231243,
+   "Spaelotis bicava",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   231244,
+   "Spaelotis clandestina",
+   "Clandestine Dart",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   231254,
+   "Spargaloma sexpunctata",
+   "Six-spotted Gray",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   231255,
+   "Spargania luctuata",
+   "White-banded Carpet Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   231256,
+   "Spargania magnoliata",
+   "Double-banded Carpet Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   231267,
+   "Sparganothis unifasciana",
+   "One-lined Sparganothis Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   231269,
+   "Sparganothis xanthoides",
+   "Mosaic Sparganothis Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   231405,
+   "Spilonota ocellana",
+   "Eye-spotted Bud Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   231409,
+   "Spilosoma pteridis",
+   "Brown Tiger Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   231412,
+   "Spiramater lutra",
+   "Otter Spiramater Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   231422,
+   "Spodolepis substriataria",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   231425,
+   "Spodoptera exigua",
+   "Beet Armyworm Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   231426,
+   "Spodoptera praefica",
+   "Western Yellow-striped Armyworm Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   231465,
+   "Stamnodes topazata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   231577,
+   "Stenoporpia pulmonaria",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   231796,
+   "Stretchia muricina",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   231797,
+   "Stretchia plusiaeformis",
+   "Gray Weld-spot",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   232064,
+   "Sympistis albifasciata",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   232069,
+   "Sympistis barnesii",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   232070,
+   "Sympistis chalybdis",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   232079,
+   "Sympistis fifia",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   232086,
+   "Sympistis lacticollis",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   232097,
+   "Sympistis poliochroa",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   232101,
+   "Sympistis sandaraca",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   232104,
+   "Sympistis umbrifascia",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   232106,
+   "Sympistis wilsoni",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   232115,
+   "Synanthedon albicornis",
+   "Western Willow Clearwing Moth",
+   "Clearwing Moths",
+   0
+  ],
+  [
+   232120,
+   "Synanthedon novaroensis",
+   "Douglas-fir Pitch Moth",
+   "Clearwing Moths",
+   0
+  ],
+  [
+   232126,
+   "Synanthedon scitula",
+   "Dogwood Borer Moth",
+   "Clearwing Moths",
+   0
+  ],
+  [
+   232127,
+   "Synanthedon tipuliformis",
+   "Currant Clearwing Moth",
+   "Clearwing Moths",
+   0
+  ],
+  [
+   232132,
+   "Synchlora bistriaria",
+   "Oblique-striped Emerald",
+   "Geometer Moths",
+   0
+  ],
+  [
+   232135,
+   "Syndemis afflictana",
+   "Gray Leafroller Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   232140,
+   "Syngrapha alias",
+   "Hooked Silver Υ Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   232147,
+   "Syngrapha epigaea",
+   "Epigaea Looper Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   232153,
+   "Syngrapha orophila",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   232156,
+   "Syngrapha rectangula",
+   "Salt-and-pepper Looper Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   232160,
+   "Syngrapha viridisigma",
+   "Spruce False Looper Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   232308,
+   "Tarache aprica",
+   "Exposed Bird Dropping Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   232340,
+   "Tebenna onustana",
+   "",
+   "Metalmark Moths",
+   0
+  ],
+  [
+   232350,
+   "Telethusia ovalis",
+   "",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   232363,
+   "Telphusa longifasciella",
+   "Y-backed Telphusa",
+   "Twirler Moths",
+   0
+  ],
+  [
+   232387,
+   "Tesagrotis atrifrons",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   232388,
+   "Tesagrotis piscipellis",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   232396,
+   "Tetracis cervinaria",
+   "Elegant Thorn",
+   "Geometer Moths",
+   0
+  ],
+  [
+   232397,
+   "Tetracis formosa",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   232399,
+   "Tetracis jubararia",
+   "October Thorn",
+   "Geometer Moths",
+   0
+  ],
+  [
+   232400,
+   "Tetracis pallulata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   232458,
+   "Thallophaga hyperborea",
+   "Northern Thallophaga",
+   "Geometer Moths",
+   0
+  ],
+  [
+   232548,
+   "Thera otisi",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   232574,
+   "Tholera americana",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   232592,
+   "Thyris maculata",
+   "Spotted Thyris Moth",
+   "Window-winged Moths",
+   0
+  ],
+  [
+   232605,
+   "Tinea croceoverticella",
+   "",
+   "Fungus Moths, Clothes Moths, & Allies",
+   0
+  ],
+  [
+   232606,
+   "Tineola bisselliella",
+   "Webbing Clothes Moth",
+   "Fungus Moths, Clothes Moths, & Allies",
+   0
+  ],
+  [
+   232759,
+   "Tortricidia testacea",
+   "Early Button Slug Moth",
+   "Slug Caterpillar Moths",
+   0
+  ],
+  [
+   232916,
+   "Trichordestra lilacina",
+   "Aster Cutworm",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   232917,
+   "Trichordestra liquida",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   232919,
+   "Trichordestra tacoma",
+   "Tacoma Arches",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   233010,
+   "Triphosa haesitata",
+   "Tissue Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   233222,
+   "Udea itysalis",
+   "",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   233423,
+   "Venusia cambrica",
+   "Welsh Wave Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   233426,
+   "Venusia pearsalli",
+   "Pearsall's Carpet Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   233646,
+   "Walshia miscecolorella",
+   "Sweet Clover Root Borer Moth",
+   "Cosmet Moths",
+   0
+  ],
+  [
+   233677,
+   "Xanthia tatago",
+   "Pink-banded Sallow",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   233738,
+   "Xanthorhoe alticolata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   233739,
+   "Xanthorhoe decoloraria",
+   "Red Carpet",
+   "Geometer Moths",
+   0
+  ],
+  [
+   233740,
+   "Xanthorhoe fossaria",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   233742,
+   "Xanthorhoe macdunnoughi",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   233771,
+   "Xenotemna pallorana",
+   "Pallid Leafroller Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   233791,
+   "Xestia infimatis",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   233795,
+   "Xestia mustelina",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   233797,
+   "Xestia oblata",
+   "Ruby Dart",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   233799,
+   "Xestia perquiritata",
+   "Boomerang Dart",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   233800,
+   "Xestia plebeia",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   233836,
+   "Xylena brucei",
+   "Bruce's Swordgrass Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   233837,
+   "Xylena cineritia",
+   "Gray Swordgrass Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   233838,
+   "Xylena curvimacula",
+   "Dot-and-Dash Swordgrass Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   233839,
+   "Xylena nupera",
+   "American Swordgrass Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   233840,
+   "Xylena thoracica",
+   "Acadian Swordgrass Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   233914,
+   "Ypsolopha falciferella",
+   "",
+   "Ypsolophidae",
+   0
+  ],
+  [
+   233967,
+   "Zeiraphera improbana",
+   "Larch Needleworm",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   233968,
+   "Zeiraphera unfortunana",
+   "Purple-striped Shootworm Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   233970,
+   "Zelleria haimbachi",
+   "Pine Needle Sheathminer",
+   "Ermine Moths",
+   0
+  ],
+  [
+   234019,
+   "Zotheca tranquilla",
+   "Elder Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   235381,
+   "Colias skinneri",
+   "Skinner's Pelidne Sulphur",
+   "Whites, Yellows, and Sulphurs",
+   1
+  ],
+  [
+   243984,
+   "Pyrausta californicalis",
+   "California Pyrausta Moth",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   244749,
+   "Euclidia ardita",
+   "",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   257425,
+   "Tinea occidentella",
+   "Western Clothes Moth",
+   "Fungus Moths, Clothes Moths, & Allies",
+   0
+  ],
+  [
+   258493,
+   "Clepsis virescana",
+   "Greenish Apple Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   311245,
+   "Agonopterix thelmae",
+   "Thelma's Agonopterix Moth",
+   "Flat-bodied moths",
+   0
+  ],
+  [
+   311417,
+   "Lantanophaga pusillidactylus",
+   "Lantana Plume Moth",
+   "Plume Moths",
+   0
+  ],
+  [
+   311618,
+   "Zophodia grossulariella",
+   "Gooseberry Fruitworm Moth",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   317547,
+   "Egira hiemalis",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   317689,
+   "Adela septentrionella",
+   "Ocean Spray Fairy Moth",
+   "Fairy Moths",
+   0
+  ],
+  [
+   318947,
+   "Lacinipolia quadrilineata",
+   "Four-lined Arches",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   318948,
+   "Lotisma trigonana",
+   "",
+   "Tropical Fruitworm Moths",
+   0
+  ],
+  [
+   319034,
+   "Platyptilia carduidactylus",
+   "Artichoke Plume Moth",
+   "Plume Moths",
+   0
+  ],
+  [
+   319098,
+   "Synanthedon bibionipennis",
+   "Strawberry Crown Moth",
+   "Clearwing Moths",
+   0
+  ],
+  [
+   319133,
+   "Clepsis consimilana",
+   "Privet Tortrix",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   319551,
+   "Yponomeuta cagnagella",
+   "Spindle Ermine Moth",
+   "Ermine Moths",
+   0
+  ],
+  [
+   319557,
+   "Hemieuxoa rudens",
+   "Creaky Dart",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   320060,
+   "Gracillaria syringella",
+   "Lilac Leafminer Moth",
+   "Leaf Blotch Miner Moths",
+   0
+  ],
+  [
+   320086,
+   "Thaumatopsis pexellus",
+   "Woolly Grass-veneer Moth",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   320099,
+   "Hedya nubiferana",
+   "Green Budworm Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   320279,
+   "Monopis laevigella",
+   "Skin Moth",
+   "Fungus Moths, Clothes Moths, & Allies",
+   0
+  ],
+  [
+   320540,
+   "Enarmonia formosana",
+   "Cherry Bark Tortrix",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   320764,
+   "Caloptilia azaleella",
+   "Azalea Leafminer Moth",
+   "Leaf Blotch Miner Moths",
+   0
+  ],
+  [
+   320836,
+   "Notocelia rosaecolana",
+   "Doubleday's Notocelia Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   320867,
+   "Macalla zelleri",
+   "Zeller's Macalla Moth",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   320965,
+   "Olethreutes quadrifidum",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   321001,
+   "Schinia vacciniae",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   321003,
+   "Ethmia albistrigella",
+   "",
+   "Ethmiidae",
+   0
+  ],
+  [
+   321004,
+   "Ethmia arctostaphylella",
+   "",
+   "Ethmiidae",
+   0
+  ],
+  [
+   321014,
+   "Gillmeria pallidactyla",
+   "Yarrow Plume Moth",
+   "Plume Moths",
+   0
+  ],
+  [
+   321238,
+   "Acronicta marmorata",
+   "Marbled Oak Dagger",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   321239,
+   "Annaphila diva",
+   "White Annaphila",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   321240,
+   "Feralia februalis",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   321241,
+   "Cucullia serraticornis",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   321242,
+   "Autoplusia egenoides",
+   "Lesser Bean Looper",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   321243,
+   "Admetovis similaris",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   321265,
+   "Schinia perminuta",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   321267,
+   "Schinia sexplagiata",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   321324,
+   "Cauchas cockerelli",
+   "",
+   "Fairy Moths",
+   0
+  ],
+  [
+   321374,
+   "Oegoconia novimundi",
+   "Four-spotted Yellowneck Moth",
+   "Concealer Moths",
+   0
+  ],
+  [
+   321458,
+   "Apantesis ornata",
+   "Ornate Tiger Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   321459,
+   "Apantesis proxima",
+   "Mexican Tiger Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   321606,
+   "Iridopsis clivinaria",
+   "Mountain Mahogany Looper Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   321643,
+   "Pterotaea albescens",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   321675,
+   "Coleophora mayrella",
+   "Metallic Coleophora Moth",
+   "Casebearing Moths",
+   0
+  ],
+  [
+   321699,
+   "Dicymolomia metalliferalis",
+   "Dusky-patched Dicymolomia",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   321703,
+   "Arta epicoenalis",
+   "",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   321704,
+   "Acrobasis caliginella",
+   "",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   321779,
+   "Chrysoteuchia topiarius",
+   "Topiary Grass-veneer",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   321981,
+   "Pandemis heparana",
+   "Dark Fruit-tree Tortrix",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   322119,
+   "Taniva albolineana",
+   "Spruce Needleminer Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   322378,
+   "Mompha eloisella",
+   "Red-streaked Mompha Moth",
+   "Momphidae",
+   0
+  ],
+  [
+   322400,
+   "Dioryctria okanaganella",
+   "",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   322654,
+   "Eudrepanulatrix rectifascia",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   322665,
+   "Mecyna mustelinalis",
+   "",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   322722,
+   "Hemithea aestivaria",
+   "Common Emerald",
+   "Geometer Moths",
+   0
+  ],
+  [
+   322983,
+   "Idaea seriata",
+   "Small Dusty Wave",
+   "Geometer Moths",
+   0
+  ],
+  [
+   324008,
+   "Celypha cespitana",
+   "Celypha Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   324110,
+   "Batia lunaris",
+   "Lesser Tawny Crescent",
+   "Concealer Moths",
+   0
+  ],
+  [
+   324275,
+   "Rhopobota naevana",
+   "Holly Tortrix",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   324364,
+   "Olethreutes punctanum",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   324577,
+   "Acleris holmiana",
+   "White-triangle Button",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   324639,
+   "Anania mysippusalis",
+   "",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   324640,
+   "Ephestia kuehniella",
+   "Mediterranean Flour Moth",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   324643,
+   "Deltophora sella",
+   "Black-spotted Twirler",
+   "Twirler Moths",
+   0
+  ],
+  [
+   324697,
+   "Borkhausenia fuscescens",
+   "Small Dingy Tubic",
+   "Concealer Moths",
+   0
+  ],
+  [
+   324700,
+   "Anarsia lineatella",
+   "Peach twig borer",
+   "Twirler Moths",
+   0
+  ],
+  [
+   324759,
+   "Acrobasis comptella",
+   "",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   324796,
+   "Ditula angustiorana",
+   "Red-barred Tortrix",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   324799,
+   "Oecophora bractella",
+   "Gold-base Tubic",
+   "Concealer Moths",
+   0
+  ],
+  [
+   324878,
+   "Gyros muirii",
+   "Cloaked Bantam",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   324938,
+   "Yponomeuta malinellus",
+   "Apple Ermine",
+   "Ermine Moths",
+   0
+  ],
+  [
+   325418,
+   "Stegea salutalis",
+   "Western Stegea",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   325590,
+   "Mimoschinia rufofascialis",
+   "Rufous-banded Crambid Moth",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   325655,
+   "Borkhausenia nefrax",
+   "",
+   "Concealer Moths",
+   0
+  ],
+  [
+   325658,
+   "Antaeotricha manzanitae",
+   "",
+   "Flat-bodied moths",
+   0
+  ],
+  [
+   325665,
+   "Esperia sulphurella",
+   "Sulphur Tubic",
+   "Concealer Moths",
+   0
+  ],
+  [
+   325672,
+   "Tetanolita palligera",
+   "",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   325918,
+   "Aglossa disciferalis",
+   "Pink-masked Pyralid Moth",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   325924,
+   "Mimorista subcostalis",
+   "Brown-shaded Mimorista",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   325999,
+   "Anarta oregonica",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   326040,
+   "Tebenna gnaphaliella",
+   "Everlasting Tebenna Moth",
+   "Metalmark Moths",
+   0
+  ],
+  [
+   326104,
+   "Pyrausta perrubralis",
+   "Shasta Pyrausta",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   326129,
+   "Pseudochelaria scabrella",
+   "",
+   "Twirler Moths",
+   0
+  ],
+  [
+   326136,
+   "Cosmopterix montisella",
+   "",
+   "Cosmet Moths",
+   0
+  ],
+  [
+   326204,
+   "Aethes promptana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   327609,
+   "Caenurgina caerulea",
+   "Cerulean Looper Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   330409,
+   "Neogalea sunia",
+   "Lantana Stick Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   332300,
+   "Caenurgia togataria",
+   "",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   332725,
+   "Prochoerodes amplicineraria",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   333006,
+   "Hemeroplanis historialis",
+   "",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   333907,
+   "Crambus pascuella",
+   "Inlaid Grass-veneer",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   334057,
+   "Dichorda illustraria",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   334295,
+   "Epinotia kasloana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   334610,
+   "Hesperumia latipennis",
+   "Broad-winged Gray",
+   "Geometer Moths",
+   0
+  ],
+  [
+   334645,
+   "Nepytia phantasmaria",
+   "Phantom Hemlock Looper",
+   "Geometer Moths",
+   0
+  ],
+  [
+   334969,
+   "Chlorochlamys triangularis",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   335030,
+   "Udea profundalis",
+   "False Celery Leaftier",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   335065,
+   "Tyta luctuosa",
+   "Four-spotted Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   335071,
+   "Elophila obliteralis",
+   "Waterlily Leafcutter Moth",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   335840,
+   "Pyrausta inornatalis",
+   "Inornate Pyrausta Moth",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   337951,
+   "Digrammia muscariata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   337952,
+   "Drepanulatrix bifilata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   338579,
+   "Nemapogon granella",
+   "European grain moth",
+   "Fungus Moths, Clothes Moths, & Allies",
+   0
+  ],
+  [
+   341388,
+   "Pelochrista scintillana",
+   "Spangled Pelochrista",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   342688,
+   "Acleris forsskaleana",
+   "Maple Leaftier Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   342781,
+   "Nemoria pulcherrima",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   343234,
+   "Litocala sexsignata",
+   "Litocala Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   343382,
+   "Homoeosoma electella",
+   "American Sunflower Moth",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   343584,
+   "Perigonica angulata",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   343760,
+   "Epinotia albicapitana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   344222,
+   "Crambus sperryellus",
+   "Sperry's Grass-veneer",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   344224,
+   "Hydriomena speciosata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   344226,
+   "Chionodes braunella",
+   "",
+   "Twirler Moths",
+   0
+  ],
+  [
+   344662,
+   "Hydriomena albifasciata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   344951,
+   "Ancylosis undulatella",
+   "Sugarbeet Crown Borer Moth",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   345436,
+   "Epinotia subviridis",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   345532,
+   "Schreckensteinia festaliella",
+   "Blackberry Skeletonizer",
+   "Bristle-legged Moths",
+   0
+  ],
+  [
+   345618,
+   "Agonopterix alstroemeriana",
+   "Poison hemlock moth",
+   "Flat-bodied moths",
+   0
+  ],
+  [
+   345709,
+   "Egira crucialis",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   345713,
+   "Eupithecia nevadata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   345954,
+   "Eupithecia subapicata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   345955,
+   "Nemoria pistaciaria",
+   "Rosy Emerald",
+   "Geometer Moths",
+   0
+  ],
+  [
+   345958,
+   "Agonopterix nervosa",
+   "Gorse Tip Moth",
+   "Flat-bodied moths",
+   0
+  ],
+  [
+   345959,
+   "Agonopterix fusciterminella",
+   "",
+   "Flat-bodied moths",
+   0
+  ],
+  [
+   345960,
+   "Agonopterix chrautis",
+   "",
+   "Flat-bodied moths",
+   0
+  ],
+  [
+   346116,
+   "Depressaria betina",
+   "",
+   "Flat-bodied moths",
+   0
+  ],
+  [
+   346118,
+   "Sabulodes edwardsata",
+   "Golden Girdle",
+   "Geometer Moths",
+   0
+  ],
+  [
+   346120,
+   "Drepanulatrix hulstii",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   346196,
+   "Annaphila decia",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   346313,
+   "Drasteria edwardsii",
+   "",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   346316,
+   "Triocnemis saporis",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   346499,
+   "Zenophleps obscurata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   346539,
+   "Chlorochlamys appellaria",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   346703,
+   "Phtheochroa aegrana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   346970,
+   "Callophrys dumetorum",
+   "Lotus Hairstreak",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   347019,
+   "Zale rubi",
+   "Bramble Zale Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   347043,
+   "Cauchas simpliciella",
+   "",
+   "Fairy Moths",
+   0
+  ],
+  [
+   347053,
+   "Coleophora accordella",
+   "",
+   "Casebearing Moths",
+   0
+  ],
+  [
+   347069,
+   "Telphusa sedulitella",
+   "",
+   "Twirler Moths",
+   0
+  ],
+  [
+   347077,
+   "Aroga paraplutella",
+   "",
+   "Twirler Moths",
+   0
+  ],
+  [
+   347085,
+   "Euceratia castella",
+   "Speckled Honeysuckle Moth",
+   "Ypsolophidae",
+   0
+  ],
+  [
+   347088,
+   "Ypsolopha cervella",
+   "",
+   "Ypsolophidae",
+   0
+  ],
+  [
+   347089,
+   "Aetole extraneella",
+   "",
+   "Sun Moths",
+   0
+  ],
+  [
+   347098,
+   "Epinotia bigemina",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   347099,
+   "Epinotia emarginana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   347100,
+   "Epinotia miscana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   347102,
+   "Pseudexentera habrosana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   347105,
+   "Epinotia signiferana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   347106,
+   "Epinotia seorsa",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   347107,
+   "Thaumatographa regalis",
+   "Psychedelic Regal Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   347114,
+   "Decodes fragariana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   347115,
+   "Pyrausta grotei",
+   "Elegant Pyrausta",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   347118,
+   "Choristostigma elegantalis",
+   "Elegant Choristostigma",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   347119,
+   "Choristostigma zephyralis",
+   "Zephyr Choristostigma",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   347120,
+   "Pyrausta semirubralis",
+   "Rusty Pyrausta",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   347131,
+   "Toripalpus trabalis",
+   "",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   347143,
+   "Dasypyga alternosquamella",
+   "",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   347150,
+   "Laetilia zamacrella",
+   "Monterey Scale-feeding Snout",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   347151,
+   "Phycitodes mucidella",
+   "White-edged Phycitodes Moth",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   347168,
+   "Phigalia plumogeraria",
+   "Walnut Spanworm Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   347170,
+   "Drepanulatrix foeminaria",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   347173,
+   "Aethaloida packardaria",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   347181,
+   "Plataea diva",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   347184,
+   "Hydriomena edenata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   347190,
+   "Stamnodes ululata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   347193,
+   "Stamnodes affiliata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   347195,
+   "Perizoma costiguttata",
+   "Spotted Rivulet",
+   "Geometer Moths",
+   0
+  ],
+  [
+   347196,
+   "Triphosa californiata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   347197,
+   "Eupithecia gilvipennata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   347198,
+   "Eupithecia segregata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   347199,
+   "Eupithecia zelmira",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   347200,
+   "Operophtera danbyi",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   347201,
+   "Operophtera occidentalis",
+   "Western Bruce Spanworm",
+   "Geometer Moths",
+   0
+  ],
+  [
+   347206,
+   "Mesogona subcuprea",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   347207,
+   "Zale termina",
+   "",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   347215,
+   "Cissusa indiscreta",
+   "Indiscrete Cissusa Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   347217,
+   "Catocala cleopatra",
+   "",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   347222,
+   "Oligia violacea",
+   "Violet Brocade Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   347224,
+   "Apamea cinefacta",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   347225,
+   "Apamea albina",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   347229,
+   "Amphipyra brunneoatra",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   347230,
+   "Properigea niveirena",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   347232,
+   "Properigea albimacula",
+   "White-spotted Properigea Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   347233,
+   "Behrensia conchiformis",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   347235,
+   "Pleromella opter",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   347242,
+   "Perigonica pectinata",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   347247,
+   "Orthosia mys",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   347248,
+   "Orthosia praeses",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   347250,
+   "Egira perlubens",
+   "Brown Woodling",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   347307,
+   "Cucullia eulepis",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   347308,
+   "Drasteria ochracea",
+   "",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   347309,
+   "Drasteria scrupulosa",
+   "",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   347620,
+   "Ellabella editha",
+   "",
+   "Tropical Fruitworm Moths",
+   0
+  ],
+  [
+   347769,
+   "Hydriomena manzanita",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   347788,
+   "Lithophane contenta",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   348691,
+   "Cerastis enigmatica",
+   "Enigmatic Dart",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   348706,
+   "Trichodezia californiata",
+   "California Black",
+   "Geometer Moths",
+   0
+  ],
+  [
+   348841,
+   "Eupithecia olivacea",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   348868,
+   "Eucalantica polita",
+   "",
+   "Ermine Moths",
+   0
+  ],
+  [
+   349846,
+   "Petrophila jaliscalis",
+   "Jalisco Petrophila",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   354116,
+   "Paranthrene robiniae",
+   "Western Poplar Clearwing Moth",
+   "Clearwing Moths",
+   0
+  ],
+  [
+   354805,
+   "Hydriomena marinata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   354806,
+   "Mesapamea secalis",
+   "Common rustic",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   355511,
+   "Aristotelia devexella",
+   "",
+   "Twirler Moths",
+   0
+  ],
+  [
+   355570,
+   "Tetracis hirsutaria",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   356261,
+   "Homoglaea californica",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   357299,
+   "Eupithecia unicolor",
+   "Brown Pug",
+   "Geometer Moths",
+   0
+  ],
+  [
+   357589,
+   "Notocelia cynosbatella",
+   "Yellow-faced Bell",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   358147,
+   "Drepanulatrix secundaria",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   358321,
+   "Sesia tibiale",
+   "American Hornet Moth",
+   "Clearwing Moths",
+   0
+  ],
+  [
+   358468,
+   "Perizoma curvilinea",
+   "Gray Rivulet",
+   "Geometer Moths",
+   0
+  ],
+  [
+   358514,
+   "Ancylis simuloides",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   358519,
+   "Coleophora discostriata",
+   "",
+   "Casebearing Moths",
+   0
+  ],
+  [
+   358821,
+   "Epinotia nigralbana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   358857,
+   "Phymatopus hectoides",
+   "Orange-Lined Ghost Moth",
+   "Swift Moths",
+   0
+  ],
+  [
+   359094,
+   "Lacinipolia patalis",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   359293,
+   "Pyrausta nexalis",
+   "Fulvous-edged Pyrausta",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   359294,
+   "Malacosoma californica",
+   "Western Tent Caterpillar Moth",
+   "Lappet Moths",
+   0
+  ],
+  [
+   359781,
+   "Petrophila kearfottalis",
+   "Kearfott's Petrophila",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   360310,
+   "Stamnodes marmorata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   361086,
+   "Olethreutes appendiceum",
+   "Serviceberry Leafroller",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   361103,
+   "Epinotia johnsonana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   361341,
+   "Pyrausta lethalis",
+   "Lethal Pyrausta",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   361749,
+   "Stamnodes tessellata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   361751,
+   "Euxoa pluralis",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   361851,
+   "Synanthedon polygoni",
+   "Buckwheat Root Borer Moth",
+   "Clearwing Moths",
+   0
+  ],
+  [
+   362096,
+   "Mycterophora rubricans",
+   "",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   362217,
+   "Crambus gausapalis",
+   "",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   362247,
+   "Autographa corusca",
+   "Caramel Looper",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   362397,
+   "Ancylis columbiana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   362442,
+   "Iridopsis emasculatum",
+   "Tarnished Gray",
+   "Geometer Moths",
+   0
+  ],
+  [
+   362566,
+   "Schinia unimacula",
+   "Rabbitbush Flower Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   362593,
+   "Homorthodes fractura",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   362596,
+   "Chlorosea banksaria",
+   "Bank's Emerald Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   362669,
+   "Phymatopus californicus",
+   "Lupine Ghost Moth",
+   "Swift Moths",
+   0
+  ],
+  [
+   362715,
+   "Achroia grisella",
+   "Lesser Wax Moth",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   362802,
+   "Leucania oregona",
+   "Oregon Wainscot",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   362823,
+   "Agnippe prunifoliella",
+   "Skunk Twirler",
+   "Twirler Moths",
+   0
+  ],
+  [
+   363278,
+   "Hydriomena irata",
+   "Furious Carpet Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   363469,
+   "Iridopsis obliquaria",
+   "Oblique Looper Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   363635,
+   "Symmoca signatella",
+   "",
+   "Concealer Moths",
+   0
+  ],
+  [
+   363735,
+   "Euchlaena mollisaria",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   364060,
+   "Henricus umbrabasana",
+   "Brown-shouldered Henricus",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   364095,
+   "Chrysoclista linneella",
+   "Linden Bark Borer Moth",
+   "Grass Miner Moths",
+   0
+  ],
+  [
+   366302,
+   "Aroga unifasciella",
+   "",
+   "Twirler Moths",
+   0
+  ],
+  [
+   366541,
+   "Panthea gigantea",
+   "Giant Panthea Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   366543,
+   "Sympistis greyi",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   366544,
+   "Pterotaea lamiaria",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   366772,
+   "Catoptria latiradiellus",
+   "Two-banded Catoptria Moth",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   366775,
+   "Adelphagrotis stellaris",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   367004,
+   "Interjectio denticulella",
+   "",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   367296,
+   "Loxostege lepidalis",
+   "",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   367338,
+   "Pediasia dorsipunctellus",
+   "",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   367806,
+   "Cochylis parallelana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   367810,
+   "Coleophora glaucella",
+   "",
+   "Casebearing Moths",
+   0
+  ],
+  [
+   367948,
+   "Agriades glandon",
+   "Arctic Blue",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   367953,
+   "Gazoryctra mathewi",
+   "Mathew's Ghost Moth",
+   "Swift Moths",
+   0
+  ],
+  [
+   370922,
+   "Suleima baracana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   371052,
+   "Tetracis barnesii",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   371457,
+   "Anavitrinella ocularia",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   371745,
+   "Duponchelia fovealis",
+   "European Pepper Moth",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   371997,
+   "Autographa pasiphaeia",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   372156,
+   "Rhigognostis interrupta",
+   "",
+   "Plutellidae",
+   0
+  ],
+  [
+   372322,
+   "Aristotelia argentifera",
+   "",
+   "Twirler Moths",
+   0
+  ],
+  [
+   372366,
+   "Pseudorthodes puerilis",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   372473,
+   "Cydia piperana",
+   "Ponderosa Pine Seedworm Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   397536,
+   "Stigmella microtheriella",
+   "Hazel Leafminer Moth",
+   "Pygmy Eye-capped Moths",
+   0
+  ],
+  [
+   415321,
+   "Crambus rickseckerellus",
+   "",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   415338,
+   "Eudonia commortalis",
+   "",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   415344,
+   "Eudonia leucophthalma",
+   "",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   415483,
+   "Perigonica tertia",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   415526,
+   "Mycterophora longipalpata",
+   "",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   416472,
+   "Eupithecia rotundopuncta",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   416837,
+   "Nemapogon clematella",
+   "Barred White Clothes Moth",
+   "Fungus Moths, Clothes Moths, & Allies",
+   0
+  ],
+  [
+   416913,
+   "Exoteleia pinifoliella",
+   "Pine Needleminer Moth",
+   "Twirler Moths",
+   0
+  ],
+  [
+   416941,
+   "Chionodes pereyra",
+   "",
+   "Twirler Moths",
+   0
+  ],
+  [
+   416966,
+   "Argyresthia calliphanes",
+   "",
+   "Shiny Headstand Moths",
+   0
+  ],
+  [
+   416970,
+   "Endothenia nubilana",
+   "Cloudy Endothenia",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   417044,
+   "Decodes basiplagana",
+   "Gray-marked Tortricid",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   417081,
+   "Eudonia echo",
+   "",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   417098,
+   "Acentria ephemerella",
+   "Water Veneer",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   417110,
+   "Microcrambus copelandi",
+   "",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   417142,
+   "Tacoma feriella",
+   "",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   417512,
+   "Alastria chico",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   417514,
+   "Amphipoea lunata",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   417515,
+   "Amphipoea pacifica",
+   "Pacific Ear Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   417558,
+   "Apamea cuculliformis",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   417897,
+   "Egira cognata",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   418190,
+   "Cosipara tricoloralis",
+   "Tricolored Cosipara Moth",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   418280,
+   "Eupithecia agnesata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   418438,
+   "Phobolosia anfracta",
+   "",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   423720,
+   "Bondia shastana",
+   "",
+   "Fruitworm Moths",
+   0
+  ],
+  [
+   423801,
+   "Dyseriocrania auricyanea",
+   "",
+   "Sparkling Archaic Sun Moths",
+   0
+  ],
+  [
+   423915,
+   "Pseudochelaria manzanitae",
+   "",
+   "Twirler Moths",
+   0
+  ],
+  [
+   424007,
+   "Vitula serratilineella",
+   "Beehive Honey Moth",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   424121,
+   "Syngrapha celsa",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   424128,
+   "Epinotia subplicana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   424238,
+   "Zenodoxus palmii",
+   "",
+   "Clearwing Moths",
+   0
+  ],
+  [
+   424251,
+   "Catastia actualis",
+   "",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   425015,
+   "Drepanulatrix nevadaria",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   425241,
+   "Euxoa costata",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   428548,
+   "Holcocera immaculella",
+   "",
+   "Blastobasid Moths",
+   0
+  ],
+  [
+   429084,
+   "Pseudorthodes irrorata",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   429319,
+   "Anatralata versicolor",
+   "Venerable Bantam",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   430559,
+   "Evergestis subterminalis",
+   "Brown-patched Evergestis",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   446655,
+   "Thallophaga taylorata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   446975,
+   "Hydriomena crokeri",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   447180,
+   "Ancylis pacificana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   447509,
+   "Hydria undulata",
+   "scallop shell moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   447740,
+   "Enchoria lacteata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   448168,
+   "Cerastis gloriosa",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   450164,
+   "Stretchia pictipennis",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   452513,
+   "Nycteola columbiana",
+   "",
+   "Tufted Moths",
+   0
+  ],
+  [
+   452529,
+   "Cucullia pulla",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   452530,
+   "Lithophane atara",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   452531,
+   "Lithophane ponderosa",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   452533,
+   "Orthodes noverca",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   452534,
+   "Abagrotis glenni",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   452535,
+   "Abagrotis pulchrata",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   452538,
+   "Feralia deceptiva",
+   "Deceptive Sallow",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   452539,
+   "Annaphila danistica",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   452540,
+   "Eupsilia fringata",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   452543,
+   "Agrochola pulchella",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   452544,
+   "Aseptis fumosa",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   452546,
+   "Brachylomia thula",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   452552,
+   "Ipimorpha nanaimo",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   452557,
+   "Apamea maxima",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   452561,
+   "Plusia nichollae",
+   "West Coast Plusia",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   452564,
+   "Pseudanarta flava",
+   "Lined Golden Arches",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   452573,
+   "Orthosia ferrigera",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   452577,
+   "Euxoa vetusta",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   452580,
+   "Sympistis youngi",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   452581,
+   "Sympistis californiae",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   452582,
+   "Sympistis dunbari",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   452583,
+   "Papestra invalida",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   452586,
+   "Euxoa scotogrammoides",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   452588,
+   "Euxoa rockburnei",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   452592,
+   "Sympistis semicollaris",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   452599,
+   "Tarache major",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   452608,
+   "Hypena decorata",
+   "",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   452609,
+   "Hypena modestoides",
+   "",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   452616,
+   "Drasteria hastingsii",
+   "",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   452617,
+   "Acronicta strigulata",
+   "Strigulose Dagger",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   452619,
+   "Xylomoia indirecta",
+   "Oblique Brocade Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   452625,
+   "Psammopolia arietis",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   452626,
+   "Psammopolia wyatti",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   452633,
+   "Hydraecia obliqua",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   452635,
+   "Agrotis gravis",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   452659,
+   "Stenoporpia excelsaria",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   452665,
+   "Digrammia nubiculata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   452668,
+   "Philedia punctomacularia",
+   "Black-dashed Geometer",
+   "Geometer Moths",
+   0
+  ],
+  [
+   452672,
+   "Chlorosea nevadaria",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   452673,
+   "Nemoria glaucomarginaria",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   452674,
+   "Scopula sideraria",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   452678,
+   "Dysstroma mancipata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   452681,
+   "Hydriomena californiata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   452682,
+   "Hydriomena nevadae",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   452683,
+   "Hydriomena quinquefasciata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   452687,
+   "Stamnodes blackmorei",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   452688,
+   "Stamnoctenis pearsalli",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   452690,
+   "Xanthorhoe pontiaria",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   452695,
+   "Hydrelia brunneifasciata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   452697,
+   "Eupithecia longipalpata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   452706,
+   "Tetracis pallidata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   452732,
+   "Scopula quinquelinearia",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   452733,
+   "Spodolepis danbyi",
+   "Dog-face Geometer",
+   "Geometer Moths",
+   0
+  ],
+  [
+   452993,
+   "Battaristis concinnusella",
+   "Music-loving Moth",
+   "Twirler Moths",
+   0
+  ],
+  [
+   452995,
+   "Chionodes abella",
+   "",
+   "Twirler Moths",
+   0
+  ],
+  [
+   453053,
+   "Prolita sexpunctella",
+   "six-spot groundling",
+   "Twirler Moths",
+   0
+  ],
+  [
+   453075,
+   "Anania tertialis",
+   "Guenée's Pearl",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   453116,
+   "Ambesa laetella",
+   "",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   453142,
+   "Paraplatyptilia shastae",
+   "Mount Shasta Plume Moth",
+   "Plume Moths",
+   0
+  ],
+  [
+   453145,
+   "Phtheochroa fulviplicana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   453158,
+   "Acleris britannia",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   453162,
+   "Aethes deutschiana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   453164,
+   "Ahmosia galbinea",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   453193,
+   "Bondia comonana",
+   "",
+   "Fruitworm Moths",
+   0
+  ],
+  [
+   453197,
+   "Caloptilia acerifoliella",
+   "",
+   "Leaf Blotch Miner Moths",
+   0
+  ],
+  [
+   453203,
+   "Carmenta giliae",
+   "",
+   "Clearwing Moths",
+   0
+  ],
+  [
+   453214,
+   "Ceranemota albertae",
+   "",
+   "Hooktip and False Owlet Moths",
+   0
+  ],
+  [
+   453215,
+   "Ceranemota fasciata",
+   "",
+   "Hooktip and False Owlet Moths",
+   0
+  ],
+  [
+   453220,
+   "Coenochroa californiella",
+   "",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   453241,
+   "Cydia bracteatana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   453266,
+   "Dichrorampha piperana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   453268,
+   "Eana argentana",
+   "Silver Shade",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   453305,
+   "Epinotia albangulana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   453307,
+   "Epinotia digitana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   453311,
+   "Epinotia removana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   453340,
+   "Evergestis funalis",
+   "Frosted Evergestis",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   453348,
+   "Greya politella",
+   "",
+   "Yucca Moths and Allies",
+   0
+  ],
+  [
+   453360,
+   "Homosetia marginimaculella",
+   "",
+   "Fungus Moths, Clothes Moths, & Allies",
+   0
+  ],
+  [
+   453368,
+   "Loxostege indentalis",
+   "",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   453394,
+   "Acleris effractana",
+   "Hook-winged Tortrix Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   453399,
+   "Oidaematophorus grisescens",
+   "Wormwood Plume Moth",
+   "Plume Moths",
+   0
+  ],
+  [
+   453421,
+   "Eupithecia columbrata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   453422,
+   "Greya piperella",
+   "",
+   "Yucca Moths and Allies",
+   0
+  ],
+  [
+   453431,
+   "Kessleria parnassiae",
+   "",
+   "Ermine Moths",
+   0
+  ],
+  [
+   453435,
+   "Lyonetia prunifoliella",
+   "Blackthorn Blister Moth",
+   "Lyonetiidae",
+   0
+  ],
+  [
+   453477,
+   "Platyptilia albicans",
+   "White-banded Plume Moth",
+   "Plume Moths",
+   0
+  ],
+  [
+   453481,
+   "Prorasea simalis",
+   "",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   453502,
+   "Stigmella populetorum",
+   "",
+   "Pygmy Eye-capped Moths",
+   0
+  ],
+  [
+   453505,
+   "Synanthedon sequoiae",
+   "Sequoia Pitch Moth",
+   "Clearwing Moths",
+   0
+  ],
+  [
+   453510,
+   "Tolype dayi",
+   "",
+   "Lappet Moths",
+   0
+  ],
+  [
+   453515,
+   "Udea washingtonalis",
+   "Washington Udea Moth",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   453520,
+   "Zeiraphera hesperiana",
+   "Douglas-fir Bud Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   453521,
+   "Zenodoxus sidalceae",
+   "",
+   "Clearwing Moths",
+   0
+  ],
+  [
+   453523,
+   "Acleris gloveranus",
+   "Western Black-headed Budworm",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   453544,
+   "Euhyponomeutoides gracilariella",
+   "",
+   "Ermine Moths",
+   0
+  ],
+  [
+   453546,
+   "Gazoryctra roseicaput",
+   "",
+   "Swift Moths",
+   0
+  ],
+  [
+   453552,
+   "Lampronia aenescens",
+   "",
+   "Yucca Moths and Allies",
+   0
+  ],
+  [
+   453596,
+   "Epermenia cicutaella",
+   "",
+   "Epermeniidae",
+   0
+  ],
+  [
+   453602,
+   "Parectopa plantaginisella",
+   "",
+   "Leaf Blotch Miner Moths",
+   0
+  ],
+  [
+   453612,
+   "Thyraylia nana",
+   "Birch Conch",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   454807,
+   "Argyrotaenia dorsalana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   454810,
+   "Ceranemota improvisa",
+   "",
+   "Hooktip and False Owlet Moths",
+   0
+  ],
+  [
+   454821,
+   "Dichrorampha vancouverana",
+   "Tansy Root Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   454823,
+   "Eudonia spenceri",
+   "",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   454824,
+   "Euthyatira semicircularis",
+   "",
+   "Hooktip and False Owlet Moths",
+   0
+  ],
+  [
+   454825,
+   "Gnorimoschema octomaculella",
+   "Rabbitbrush stem gall moth",
+   "Twirler Moths",
+   0
+  ],
+  [
+   454827,
+   "Henricus infernalis",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   454828,
+   "Honora mellinella",
+   "",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   454856,
+   "Udea turmalis",
+   "",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   458076,
+   "Eucosma verna",
+   "Speckled Eucosma Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   458093,
+   "Eucosma amphorana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   464108,
+   "Greya punctiferella",
+   "",
+   "Yucca Moths and Allies",
+   0
+  ],
+  [
+   466728,
+   "Platyedra subcinerea",
+   "Cotton stem moth",
+   "Twirler Moths",
+   0
+  ],
+  [
+   469759,
+   "Bucculatrix albertiella",
+   "Oak Ribbed Casemaker",
+   "Ribbed Cocoon-Making Moths",
+   0
+  ],
+  [
+   469763,
+   "Stigmella ceanothi",
+   "",
+   "Pygmy Eye-capped Moths",
+   0
+  ],
+  [
+   469901,
+   "Leucoptera laburnella",
+   "Laburnum Leafminer",
+   "Lyonetiidae",
+   0
+  ],
+  [
+   470584,
+   "Acrobasis suavella",
+   "Thicket Knot-horn",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   470641,
+   "Acleris rhombana",
+   "Rhomboid Tortrix",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   472529,
+   "Coptodisca arbutiella",
+   "",
+   "Shield-bearing Moths",
+   0
+  ],
+  [
+   472552,
+   "Chionodes sabinianae",
+   "",
+   "Twirler Moths",
+   0
+  ],
+  [
+   472564,
+   "Euceratia securella",
+   "",
+   "Ypsolophidae",
+   0
+  ],
+  [
+   472566,
+   "Epinotia terracoctana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   472584,
+   "Eupithecia bivittata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   472586,
+   "Eupithecia scabrogata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   472600,
+   "Euxoa tocoyae",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   472658,
+   "Eucopina siskiyouana",
+   "Fir Coneborer Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   472660,
+   "Hellinsia grandis",
+   "Coyote Brush Borer Plume Moth",
+   "Plume Moths",
+   0
+  ],
+  [
+   472661,
+   "Hellinsia longifrons",
+   "Snout Plume Moth",
+   "Plume Moths",
+   0
+  ],
+  [
+   472740,
+   "Apophthisis congregata",
+   "",
+   "Leaf Blotch Miner Moths",
+   0
+  ],
+  [
+   472789,
+   "Condica albolabes",
+   "Black Groundling",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   472980,
+   "Synnoma lynosyrana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   473628,
+   "Prolita princeps",
+   "",
+   "Twirler Moths",
+   0
+  ],
+  [
+   473644,
+   "Stamnodes modocata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   473663,
+   "Gazoryctra novigannus",
+   "Smooth Ghost Moth",
+   "Swift Moths",
+   0
+  ],
+  [
+   475016,
+   "Comadia bertholdi",
+   "Lupine Borer Moth",
+   "Carpenter and Leopard Moths",
+   0
+  ],
+  [
+   475207,
+   "Choristoneura carnana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   477142,
+   "Malacosoma constricta",
+   "Pacific Tent Caterpillar",
+   "Lappet Moths",
+   0
+  ],
+  [
+   477154,
+   "Annaphila depicta",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   477175,
+   "Caloptilia nondeterminata",
+   "Caloptilia nondeterminata",
+   "Leaf Blotch Miner Moths",
+   0
+  ],
+  [
+   477194,
+   "Chionodes retiniella",
+   "",
+   "Twirler Moths",
+   0
+  ],
+  [
+   477201,
+   "Cosmopterix molybdina",
+   "",
+   "Cosmet Moths",
+   0
+  ],
+  [
+   477209,
+   "Elachista marachella",
+   "",
+   "Grass Miner Moths",
+   0
+  ],
+  [
+   477210,
+   "Endothenia conditana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   477234,
+   "Greya solenobiella",
+   "",
+   "Yucca Moths and Allies",
+   0
+  ],
+  [
+   477260,
+   "Pterotaea cariosa",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   477271,
+   "Sparganothis tunicana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   477275,
+   "Stenoptilodes antirrhina",
+   "Snapdragon Plume Moth",
+   "Plume Moths",
+   0
+  ],
+  [
+   477280,
+   "Tebenna gemmalis",
+   "Jeweled Tebenna",
+   "Metalmark Moths",
+   0
+  ],
+  [
+   477288,
+   "Xenolechia querciphaga",
+   "",
+   "Twirler Moths",
+   0
+  ],
+  [
+   477293,
+   "Aseptis lichena",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   477327,
+   "Dioryctria westerlandi",
+   "",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   477329,
+   "Eana georgiella",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   477331,
+   "Endothenia rubipunctana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   477332,
+   "Eremobina unicincta",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   477338,
+   "Euros proprius",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   477352,
+   "Honora montinatatella",
+   "",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   477358,
+   "Loxostege brunneitincta",
+   "",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   477362,
+   "Nephelodes demaculata",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   477382,
+   "Pyla scintillans",
+   "",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   477402,
+   "Sericosema immaculata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   477407,
+   "Sympistis astrigata",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   477413,
+   "Sympistis meadiana",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   477415,
+   "Sympistis mirificalis",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   477419,
+   "Synanthedon chrysidipennis",
+   "Knotweed Root Borer",
+   "Clearwing Moths",
+   0
+  ],
+  [
+   477420,
+   "Synanthedon resplendens",
+   "Sycamore Borer Moth",
+   "Clearwing Moths",
+   0
+  ],
+  [
+   477422,
+   "Tarache flavipennis",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   477445,
+   "Homoeosoma oslarellum",
+   "",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   477449,
+   "Hydriomena sierrae",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   477452,
+   "Phobus brucei",
+   "",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   477462,
+   "Ypsolopha walsinghamiella",
+   "",
+   "Ypsolophidae",
+   0
+  ],
+  [
+   477463,
+   "Adela eldorada",
+   "",
+   "Fairy Moths",
+   0
+  ],
+  [
+   477470,
+   "Digrammia plemmelata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   477481,
+   "Microhelia angelica",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   477483,
+   "Periploca orichalcella",
+   "",
+   "Cosmet Moths",
+   0
+  ],
+  [
+   477487,
+   "Retinia sabiniana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   477491,
+   "Sympistis ragani",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   477492,
+   "Abagrotis rubricundis",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   477493,
+   "Amorophaga cryptophori",
+   "",
+   "Fungus Moths, Clothes Moths, & Allies",
+   0
+  ],
+  [
+   477525,
+   "Stretchia pacifica",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   477526,
+   "Tarache knowltoni",
+   "Tarache knowltoni",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   477529,
+   "Egira februalis",
+   "Mottled Oak Woodling Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   477530,
+   "Glyphipterix bifasciata",
+   "",
+   "Sedge and False Diamondback Moths and Allies",
+   0
+  ],
+  [
+   477531,
+   "Glyphipterix californiae",
+   "",
+   "Sedge and False Diamondback Moths and Allies",
+   0
+  ],
+  [
+   477533,
+   "Heliolonche celeris",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   477538,
+   "Anadelosemia condigna",
+   "",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   477541,
+   "Annaphila arvalis",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   477557,
+   "Diastictis caecalis",
+   "",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   477559,
+   "Epinotia biangulana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   477567,
+   "Heliothis proruptus",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   477574,
+   "Mesogona rubra",
+   "Mesogona rubra",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   477575,
+   "Mompha achlyognoma",
+   "",
+   "Momphidae",
+   0
+  ],
+  [
+   477576,
+   "Monochroa placidella",
+   "",
+   "Twirler Moths",
+   0
+  ],
+  [
+   477600,
+   "Stamnodes coenonymphata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   477602,
+   "Xestia cinerascens",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   477605,
+   "Archirhoe indefinata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   477606,
+   "Cameraria marinensis",
+   "",
+   "Leaf Blotch Miner Moths",
+   0
+  ],
+  [
+   477610,
+   "Epimartyria pardella",
+   "",
+   "Micropterigidae",
+   0
+  ],
+  [
+   477624,
+   "Xanthorhoe offensaria",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   477625,
+   "Acronicta mansueta",
+   "Gentle Dagger",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   477638,
+   "Argyrotaenia provana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   477641,
+   "Behrensia bicolor",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   477643,
+   "Brachylomia rectifascia",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   477653,
+   "Ceranemota tearlei",
+   "",
+   "Hooktip and False Owlet Moths",
+   0
+  ],
+  [
+   477655,
+   "Chionodes optio",
+   "",
+   "Twirler Moths",
+   0
+  ],
+  [
+   477658,
+   "Condica mersa",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   477661,
+   "Cydia tana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   477663,
+   "Digrammia burneyata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   477669,
+   "Epinotia fumoviridana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   477678,
+   "Evergestis eurekalis",
+   "",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   477682,
+   "Heliothis belladonna",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   477693,
+   "Lithophane gausapata",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   477705,
+   "Phryganeopsis brunnea",
+   "Phryganeopsis brunnea",
+   "Fungus Moths, Clothes Moths, & Allies",
+   0
+  ],
+  [
+   477707,
+   "Promylea lunigerella",
+   "",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   477715,
+   "Retinia picicolana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   477716,
+   "Rhyacionia subcervinana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   477725,
+   "Udea vacunalis",
+   "",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   477743,
+   "Decodes montanus",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   477749,
+   "Epinotia cercocarpana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   477753,
+   "Eudonia expallidalis",
+   "",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   477762,
+   "Gelechia bianulella",
+   "",
+   "Twirler Moths",
+   0
+  ],
+  [
+   477776,
+   "Morophagoides burkerella",
+   "",
+   "Fungus Moths, Clothes Moths, & Allies",
+   0
+  ],
+  [
+   477790,
+   "Pima fergusoni",
+   "",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   477792,
+   "Prolita incicur",
+   "",
+   "Twirler Moths",
+   0
+  ],
+  [
+   477799,
+   "Pyla viridisuffusella",
+   "",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   477818,
+   "Prochoreutis dyarella",
+   "",
+   "Metalmark Moths",
+   0
+  ],
+  [
+   477821,
+   "Annaphila casta",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   477823,
+   "Aseptis fanatica",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   477825,
+   "Cameraria gaultheriella",
+   "gaultheria leafminer moth",
+   "Leaf Blotch Miner Moths",
+   0
+  ],
+  [
+   477831,
+   "Decodes bicolor",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   477843,
+   "Orthosia terminata",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   477881,
+   "Pennisetia marginatum",
+   "Raspberry Crown Borer",
+   "Clearwing Moths",
+   0
+  ],
+  [
+   477985,
+   "Amphipoea keiferi",
+   "Northwestern Iris Borer Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   477987,
+   "Anarta fusculenta",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   478011,
+   "Cacotherapia leucocope",
+   "",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   478042,
+   "Dioryctria sierra",
+   "",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   478047,
+   "Euchalcia albavitta",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   478098,
+   "Hulstina xera",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   478121,
+   "Loxostegopsis curialis",
+   "",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   478137,
+   "Pherne sperryi",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   478159,
+   "Pyrausta linealis",
+   "",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   478161,
+   "Pyrausta pilatealis",
+   "",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   478194,
+   "Sympistis corusca",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   478219,
+   "Acroncosa similella",
+   "",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   478255,
+   "Eupithecia appendiculata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   478313,
+   "Pterotaea melanocarpa",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   478339,
+   "Eupithecia hohokamae",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   478371,
+   "Lithophane boogeri",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   478374,
+   "Sympistis aterrima",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   478382,
+   "Adelphagrotis carissima",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   478744,
+   "Helcystogramma badia",
+   "",
+   "Twirler Moths",
+   0
+  ],
+  [
+   478780,
+   "Nemapogon geniculatella",
+   "",
+   "Fungus Moths, Clothes Moths, & Allies",
+   0
+  ],
+  [
+   478873,
+   "Coelopoeta phaceliae",
+   "",
+   "Pterolonchidae",
+   0
+  ],
+  [
+   478895,
+   "Fabiola quinqueferella",
+   "",
+   "Concealer Moths",
+   0
+  ],
+  [
+   478903,
+   "Apamea siskiyou",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   478904,
+   "Asaphocrita irenica",
+   "",
+   "Blastobasid Moths",
+   0
+  ],
+  [
+   478918,
+   "Acleris aenigmana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   478990,
+   "Pyla serrata",
+   "",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   479037,
+   "Epinotia pulsatillana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   479039,
+   "Suleima daracana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   479040,
+   "Agonopterix nubiferella",
+   "",
+   "Flat-bodied moths",
+   0
+  ],
+  [
+   479041,
+   "Brachylomia sierra",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   479108,
+   "Sympistis dischorda",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   479364,
+   "Hellinsia balanotes",
+   "Baccharis Borer",
+   "Plume Moths",
+   0
+  ],
+  [
+   479388,
+   "Nedra stewarti",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   479493,
+   "Ceranemota semifasciata",
+   "",
+   "Hooktip and False Owlet Moths",
+   0
+  ],
+  [
+   479494,
+   "Chionodes lictor",
+   "",
+   "Twirler Moths",
+   0
+  ],
+  [
+   479498,
+   "Elachista leucosticta",
+   "",
+   "Grass Miner Moths",
+   0
+  ],
+  [
+   479503,
+   "Hyaloscotes fumosa",
+   "",
+   "Bagworm Moths",
+   0
+  ],
+  [
+   479508,
+   "Sympistis simplex",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   481274,
+   "Perittia eremonoma",
+   "",
+   "Grass Miner Moths",
+   0
+  ],
+  [
+   481952,
+   "Metalampra italica",
+   "Italian Tubic",
+   "Concealer Moths",
+   0
+  ],
+  [
+   484848,
+   "Henricus fuscodorsana",
+   "Cone Cochylid",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   485416,
+   "Proserpinus lucidus",
+   "Pacific Green Sphinx",
+   "Sphinx Moths",
+   0
+  ],
+  [
+   485524,
+   "Epiblema radicana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   485531,
+   "Eusarca terraria",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   485693,
+   "Phalonidia basiochreana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   485701,
+   "Pyla westerlandi",
+   "",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   486567,
+   "Smerinthus ophthalmica",
+   "Western Eyed Sphinx",
+   "Sphinx Moths",
+   0
+  ],
+  [
+   486803,
+   "Epimartyria bimaculella",
+   "",
+   "Micropterigidae",
+   0
+  ],
+  [
+   488854,
+   "Platphalonidia campicolana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   490869,
+   "Thaumatographa youngiella",
+   "Psychedelic Young Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   491504,
+   "Eucosma apacheana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   491839,
+   "Pyrausta subsequalis",
+   "Mottled Pyrausta Moth",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   493492,
+   "Depressaria radiella",
+   "Parsnip Webworm",
+   "Flat-bodied moths",
+   0
+  ],
+  [
+   495240,
+   "Amorbia cuneanum",
+   "Western Avocado Leafroller Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   497160,
+   "Eucosma perangustana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   502385,
+   "Probole amicaria",
+   "Friendly Probole Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   508566,
+   "Coleophora parthenica",
+   "Russian Thistle Stem Miner Moth",
+   "Casebearing Moths",
+   0
+  ],
+  [
+   509353,
+   "Chloridea virescens",
+   "Tobacco Budworm Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   510830,
+   "Erannis vancouverensis",
+   "Vancouver Looper",
+   "Geometer Moths",
+   0
+  ],
+  [
+   511367,
+   "Lacinipolia acutipennis",
+   "Friendly Arches",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   511570,
+   "Eucopina ponderosa",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   511571,
+   "Eucopina rescissoriana",
+   "Lodgepole Pine Coneborer Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   511572,
+   "Eucopina sonomana",
+   "Western Pine Shoot Borer Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   511576,
+   "Pelochrista bolanderana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   511582,
+   "Pelochrista agricolana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   511586,
+   "Pelochrista derelicta",
+   "Derelict Pelochrista Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   511588,
+   "Pelochrista crambitana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   511598,
+   "Pelochrista grandiflavana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   511617,
+   "Pelochrista ridingsana",
+   "Snakeweed Borer Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   511626,
+   "Pelochrista snyderana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   511667,
+   "Eucosma corculana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   511691,
+   "Eucosma misturana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   511692,
+   "Eucosma migratana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   511696,
+   "Eucosma infimbriana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   511700,
+   "Eucosma rupestrana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   511705,
+   "Eucosma oregonensis",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   511712,
+   "Eucosma stramineana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   511726,
+   "Eucosma fertoriana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   511737,
+   "Eucosma setonana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   511738,
+   "Eucosma scalana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   511740,
+   "Eucosma pastigiata",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   511744,
+   "Eucosma minimana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   511788,
+   "Pelochrista biquadrana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   511793,
+   "Pelochrista conspiciendana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   511819,
+   "Pelochrista juncticiliana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   511823,
+   "Pelochrista laticurva",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   511827,
+   "Pelochrista maculatana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   511839,
+   "Pelochrista spaldingana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   518299,
+   "Sympistis zetterstedtii",
+   "Alpine Sallow",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   520380,
+   "Plebejus fridayi",
+   "Friday's Blue",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   520382,
+   "Euphilotes columbiae",
+   "Columbian Blue",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   520398,
+   "Icaricia saepiolus",
+   "Greenish Blue",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   520407,
+   "Icaricia shasta",
+   "Shasta Blue",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   520456,
+   "Icaricia acmon",
+   "Acmon Blue",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   520457,
+   "Icaricia icarioides",
+   "Boisduval's Blue",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   541748,
+   "Coleophora klimeschiella",
+   "Russian Thistle Casebearer",
+   "Casebearing Moths",
+   0
+  ],
+  [
+   548716,
+   "Tosca plutonella",
+   "",
+   "Twirler Moths",
+   0
+  ],
+  [
+   553984,
+   "Parapediasia teterrellus",
+   "Bluegrass Webworm Moth",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   554261,
+   "Viridiseptis marina",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   554263,
+   "Paraseptis adnixa",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   555289,
+   "Geina tenuidactylus",
+   "Himmelman's Plume Moth",
+   "Plume Moths",
+   0
+  ],
+  [
+   560490,
+   "Etainia sericopeza",
+   "Norway Maple Seedminer Moth",
+   "Pygmy Eye-capped Moths",
+   0
+  ],
+  [
+   578759,
+   "Macaria occiduaria",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   606547,
+   "Apantesis arizoniensis",
+   "",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   606559,
+   "Apantesis elongata",
+   "Columbia Tiger Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   606562,
+   "Apantesis behrii",
+   "",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   606566,
+   "Apantesis doris",
+   "Doris Tiger Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   606571,
+   "Apantesis nevadensis",
+   "Nevada Tiger Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   606579,
+   "Apantesis complicata",
+   "Island Tiger Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   626880,
+   "Arctia virginalis",
+   "Ranchman's Tiger Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   633628,
+   "Ancylis diminuatana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   703098,
+   "Cydia marita",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   708852,
+   "Euthyatira lorata",
+   "",
+   "Hooktip and False Owlet Moths",
+   0
+  ],
+  [
+   745902,
+   "Aproaerema nigrella",
+   "",
+   "Twirler Moths",
+   0
+  ],
+  [
+   752182,
+   "Acrolophus laticapitana",
+   "",
+   "Fungus Moths, Clothes Moths, & Allies",
+   0
+  ],
+  [
+   752190,
+   "Macaria bitactata",
+   "Split-lined Angle",
+   "Geometer Moths",
+   0
+  ],
+  [
+   789601,
+   "Euchromius ocellea",
+   "Belted Grass-veneer",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   789688,
+   "Clemensia umbrata",
+   "Little Shaded Lichen Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   790921,
+   "Arctia parthenos",
+   "St. Lawrence Tiger Moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   791094,
+   "Macaria exauspicata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   793962,
+   "Dolocucullia poolei",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   805782,
+   "Exaeretia ciniflonella",
+   "Scotch flat-body",
+   "Flat-bodied moths",
+   0
+  ],
+  [
+   818745,
+   "Olethreutes deprecatoria",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   824510,
+   "Arctia plantaginis",
+   "Wood Tiger",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   829623,
+   "Micrurapteryx occulta",
+   "",
+   "Leaf Blotch Miner Moths",
+   0
+  ],
+  [
+   840299,
+   "Macaria colata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   840434,
+   "Macaria quadrilinearia",
+   "Dusky Angle",
+   "Geometer Moths",
+   0
+  ],
+  [
+   872240,
+   "Pheosia californica",
+   "",
+   "Prominent Moths",
+   0
+  ],
+  [
+   872408,
+   "Clostera multnoma",
+   "",
+   "Prominent Moths",
+   0
+  ],
+  [
+   872409,
+   "Clostera ornata",
+   "",
+   "Prominent Moths",
+   0
+  ],
+  [
+   872410,
+   "Furcula cinereoides",
+   "",
+   "Prominent Moths",
+   0
+  ],
+  [
+   875802,
+   "Lyonetia ledi",
+   "",
+   "Lyonetiidae",
+   0
+  ],
+  [
+   875949,
+   "Apterona helicoidella",
+   "Snail-case Bagworm Moth",
+   "Bagworm Moths",
+   0
+  ],
+  [
+   883183,
+   "Annaphila macfarlandi",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   900255,
+   "Anthocharis julia",
+   "Julia Orangetip",
+   "Whites, Yellows, and Sulphurs",
+   1
+  ],
+  [
+   911729,
+   "Drasteria parallela",
+   "",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   925697,
+   "Donacaula albicostellus",
+   "White-edged Donacaula",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   931896,
+   "Crambus tutillus",
+   "",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   934234,
+   "Macaria guenearia",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   934725,
+   "Helcystogramma casca",
+   "",
+   "Twirler Moths",
+   0
+  ],
+  [
+   935687,
+   "Argyresthia libocedrella",
+   "",
+   "Shiny Headstand Moths",
+   0
+  ],
+  [
+   935859,
+   "Macaria marcescaria",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   947130,
+   "Macaria lorquinaria",
+   "Lorquin's Angle",
+   "Geometer Moths",
+   0
+  ],
+  [
+   947134,
+   "Macaria plumosata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   947166,
+   "Macaria decorata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   947590,
+   "Agriphila vulgivagellus",
+   "Vagabond Sod Webworm Moth",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   952652,
+   "Aethiophysa extorris",
+   "",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   973434,
+   "Monochroa fragariae",
+   "",
+   "Twirler Moths",
+   0
+  ],
+  [
+   976135,
+   "Malacodea pulchraria",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   1005685,
+   "Globia oblonga",
+   "Oblong Sedge Borer Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   1005686,
+   "Globia subflava",
+   "Yellow Sedge Borer Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   1019490,
+   "Rhyacionia granti",
+   "Jack Pine Shoot Borer",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   1021509,
+   "Junonia grisea",
+   "Gray Buckeye",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   1029886,
+   "Smerinthus astarte",
+   "Drowsy-eyed Sphinx",
+   "Sphinx Moths",
+   0
+  ],
+  [
+   1038408,
+   "Burnsius communis",
+   "Common Checkered-Skipper",
+   "Skippers",
+   1
+  ],
+  [
+   1062109,
+   "Catoptria oregonicus",
+   "Western Catoptria",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   1063932,
+   "Acronicta insita",
+   "Large Gray Dagger",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   1068967,
+   "Epinotia ephemerana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   1068968,
+   "Epinotia wrighti",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   1081332,
+   "Lon melane",
+   "Umber Skipper",
+   "Skippers",
+   1
+  ],
+  [
+   1099141,
+   "Pelochrista canana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   1108440,
+   "Elachista pelaena",
+   "",
+   "Grass Miner Moths",
+   0
+  ],
+  [
+   1121618,
+   "Loxostege munroealis",
+   "Nearctic Beet Webworm",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   1127183,
+   "Acleris pulverosana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   1127244,
+   "Neocochylis dubitana",
+   "Little Conch",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   1143552,
+   "Ceranemota crumbi",
+   "",
+   "Hooktip and False Owlet Moths",
+   0
+  ],
+  [
+   1161228,
+   "Pelochrista wagneri",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   1185233,
+   "Datana californica",
+   "",
+   "Prominent Moths",
+   0
+  ],
+  [
+   1229416,
+   "Ypsolopha ochrella",
+   "",
+   "Ypsolophidae",
+   0
+  ],
+  [
+   1239530,
+   "Paralobesia worthi",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   1246994,
+   "Herpetogramma aquilonalis",
+   "Northern Herpetogramma",
+   "Crambid Snout Moths",
+   0
+  ],
+  [
+   1252825,
+   "Phobus funerella",
+   "",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   1252858,
+   "Sorhagenia nimbosus",
+   "Coffeeberry Midrib Gall Moth",
+   "Cosmet Moths",
+   0
+  ],
+  [
+   1252861,
+   "Oinophila v-flava",
+   "Yellow V Moth",
+   "Fungus Moths, Clothes Moths, & Allies",
+   0
+  ],
+  [
+   1259118,
+   "Givira cornelia",
+   "",
+   "Carpenter and Leopard Moths",
+   0
+  ],
+  [
+   1265588,
+   "Marmara oregonensis",
+   "",
+   "Leaf Blotch Miner Moths",
+   0
+  ],
+  [
+   1268537,
+   "Carterocephalus skada",
+   "Western Arctic Skipper",
+   "Skippers",
+   1
+  ],
+  [
+   1273032,
+   "Toronia perplexus",
+   "",
+   "Carpenter and Leopard Moths",
+   0
+  ],
+  [
+   1284126,
+   "Euphilotes heracleoides",
+   "Cascadia Blue",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   1288114,
+   "Filatima vaccinii",
+   "",
+   "Twirler Moths",
+   0
+  ],
+  [
+   1292742,
+   "Cydia pseudotsugae",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   1292764,
+   "Coleotechnites granti",
+   "",
+   "Twirler Moths",
+   0
+  ],
+  [
+   1292850,
+   "Calosaturnia mendocino",
+   "Mendocino Silk Moth",
+   "Emperor and Giant Silk Moths",
+   0
+  ],
+  [
+   1292866,
+   "Bucculatrix disjuncta",
+   "",
+   "Ribbed Cocoon-Making Moths",
+   0
+  ],
+  [
+   1296538,
+   "Eucosma occidentalis",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   1296558,
+   "Eucosma hodgesi",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   1360277,
+   "Tharsalea editha",
+   "Edith's Copper",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   1360279,
+   "Tharsalea xanthoides",
+   "Great Copper",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   1360290,
+   "Tharsalea heteronea",
+   "Blue Copper",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   1360294,
+   "Tharsalea nivalis",
+   "Lilac-bordered Copper",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   1360298,
+   "Tharsalea helloides",
+   "Purplish Copper",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   1360303,
+   "Tharsalea mariposa",
+   "Mariposa Copper",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   1360312,
+   "Tharsalea rubidus",
+   "Ruddy Copper",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   1360314,
+   "Tharsalea gorgon",
+   "Gorgon Copper",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   1360337,
+   "Tharsalea arota",
+   "Tailed Copper",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   1373714,
+   "Coelodasys unicornis",
+   "Unicorn Prominent",
+   "Prominent Moths",
+   0
+  ],
+  [
+   1373719,
+   "Oedemasia semirufescens",
+   "Red-washed Prominent",
+   "Prominent Moths",
+   0
+  ],
+  [
+   1373724,
+   "Oedemasia salicis",
+   "Western Red-Humped Caterpillar Moth",
+   "Prominent Moths",
+   0
+  ],
+  [
+   1374235,
+   "Coelodasys conspecta",
+   "",
+   "Prominent Moths",
+   0
+  ],
+  [
+   1375904,
+   "Ianassa pallida",
+   "Pale Prominent",
+   "Prominent Moths",
+   0
+  ],
+  [
+   1378524,
+   "Rheumaptera meadii",
+   "Barberry Geometer Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   1378553,
+   "Sabulodes venata",
+   "Variable Girdle",
+   "Geometer Moths",
+   0
+  ],
+  [
+   1378554,
+   "Sabulodes packardata",
+   "Packard's Girdle",
+   "Geometer Moths",
+   0
+  ],
+  [
+   1382006,
+   "Macaria ulsterata",
+   "Birch Angle",
+   "Geometer Moths",
+   0
+  ],
+  [
+   1382007,
+   "Macaria truncataria",
+   "Black-banded Orange Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   1389253,
+   "Celastrina asheri",
+   "Asher's Blue",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   1427184,
+   "Zelleria pyri",
+   "",
+   "Ermine Moths",
+   0
+  ],
+  [
+   1429969,
+   "Lampronia oregonella",
+   "",
+   "Yucca Moths and Allies",
+   0
+  ],
+  [
+   1430395,
+   "Choristoneura occidentalis",
+   "Western Spruce Budworm Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   1430962,
+   "Chelis brucei",
+   "Bruce's tiger moth",
+   "Underwing, Tiger, Tussock, and Allied Moths",
+   0
+  ],
+  [
+   1430983,
+   "Neocaloreas multimarginata",
+   "",
+   "Metalmark Moths",
+   0
+  ],
+  [
+   1451363,
+   "Acleris disputabilis",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   1456428,
+   "Boloria myrina",
+   "American Silver-bordered Fritillary",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   1456562,
+   "Argynnis cybele",
+   "Great Spangled Fritillary",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   1456568,
+   "Argynnis hesperis",
+   "Northwestern Fritillary",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   1456571,
+   "Argynnis callippe",
+   "Callippe Fritillary",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   1456575,
+   "Argynnis egleis",
+   "Great Basin Fritillary",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   1456579,
+   "Argynnis coronis",
+   "Coronis Fritillary",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   1456595,
+   "Argynnis zerene",
+   "Zerene Fritillary",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   1456626,
+   "Argynnis hydaspe",
+   "Hydaspe Fritillary",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   1456635,
+   "Argynnis mormonia",
+   "Mormon Fritillary",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   1456640,
+   "Argynnis atlantis",
+   "Atlantis Fritillary",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   1462986,
+   "Furcula gigans",
+   "",
+   "Prominent Moths",
+   0
+  ],
+  [
+   1466818,
+   "Nomenia duodecemlineata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   1466819,
+   "Nomenia obsoleta",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   1486731,
+   "Oeneis ridingsii",
+   "Ridings' Satyr",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   1486842,
+   "Eteobalea iridella",
+   "",
+   "Cosmet Moths",
+   0
+  ],
+  [
+   1486922,
+   "Vitula coconinoana",
+   "",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   1486928,
+   "Sympistis amenthes",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   1487788,
+   "Cercyonis silvestris",
+   "",
+   "Brush-footed Butterflies",
+   1
+  ],
+  [
+   1507295,
+   "Aspila prunivora",
+   "Lesser Appleworm Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   1507300,
+   "Aspila packardi",
+   "Cherry Fruitworm Moth",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   1507309,
+   "Ephippiphora caeruleana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   1507318,
+   "Ephippiphora imitativa",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   1507320,
+   "Ephippiphora lunatana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   1507322,
+   "Ephippiphora vitrana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   1510921,
+   "Papilio bairdii",
+   "Baird's Swallowtail",
+   "Swallowtails and Parnassians",
+   1
+  ],
+  [
+   1517184,
+   "Eupithecia leucata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   1517192,
+   "Eupithecia opinata",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   1518735,
+   "Martania grandis",
+   "Grand Rivulet Moth",
+   "Geometer Moths",
+   0
+  ],
+  [
+   1520250,
+   "Biston sonomensis",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   1520253,
+   "Biston sinuaria",
+   "",
+   "Geometer Moths",
+   0
+  ],
+  [
+   1520734,
+   "Mompha albocapitella",
+   "White-based Mompha",
+   "Momphidae",
+   0
+  ],
+  [
+   1523321,
+   "Falcaria bilineata",
+   "Two-lined Hooktip",
+   "Hooktip and False Owlet Moths",
+   0
+  ],
+  [
+   1525731,
+   "Trichopolia curtica",
+   "",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   1525734,
+   "Trichopolia rufula",
+   "Rufous Quaker",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   1525738,
+   "Trichopolia alfkenii",
+   "Light-spotted Quaker",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   1538992,
+   "Etainia thoraceleuca",
+   "",
+   "Pygmy Eye-capped Moths",
+   0
+  ],
+  [
+   1586786,
+   "Sesia pacificum",
+   "",
+   "Clearwing Moths",
+   0
+  ],
+  [
+   1595275,
+   "Platphalonidia aenigmana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   1630837,
+   "Celypha chalybeana",
+   "",
+   "Tortricid Leafroller Moths",
+   0
+  ],
+  [
+   1638386,
+   "Cecropterus pylades",
+   "Northern Cloudywing",
+   "Skippers",
+   1
+  ],
+  [
+   1638393,
+   "Cecropterus diversus",
+   "Western Cloudywing",
+   "Skippers",
+   1
+  ],
+  [
+   1638395,
+   "Cecropterus nevada",
+   "Nevada Cloudywing",
+   "Skippers",
+   1
+  ],
+  [
+   1650172,
+   "Limochores sonora",
+   "Sonoran Skipper",
+   "Skippers",
+   1
+  ],
+  [
+   1650173,
+   "Limochores mystic",
+   "Long Dash",
+   "Skippers",
+   1
+  ],
+  [
+   1660320,
+   "Megasis edwardsialis",
+   "",
+   "Pyralid Snout Moths",
+   0
+  ],
+  [
+   1671287,
+   "Pseudaletia unipuncta",
+   "Armyworm Moth",
+   "Cutworm Moths and Allies",
+   0
+  ],
+  [
+   1692419,
+   "Satyrium sylvinus",
+   "Sylvan Hairstreak",
+   "Gossamer-winged Butterflies",
+   1
+  ],
+  [
+   1704658,
+   "Phyllocnistis occidentalis",
+   "",
+   "Leaf Blotch Miner Moths",
+   0
+  ]
+ ]
+}

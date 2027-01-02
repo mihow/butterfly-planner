@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sources · Butterfly and moth emergence</title>
+  <meta name="build" content="{{BUILD_DATE}} {{GIT_SHA}}">
+  <script src="js/site.js?v={{ASSET_V}}"></script>
+  <link rel="stylesheet" href="css/base.css?v={{ASSET_V}}">
+  <link rel="stylesheet" href="css/sources.css?v={{ASSET_V}}">
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main id="main">
+    <h1>Sources and methods</h1>
+    <p class="lede">
+      Every dataset, map layer and number on this site, where it came from and how it
+      was computed. Retrieval dates come from the fetch records, not from hand entry.
+    </p>
+    <p class="note">
+      Kinds: <span class="badge" data-kind="measured">measured</span> observed, or taken as
+      published; <span class="badge" data-kind="modelled">modelled</span> computed here from
+      measured inputs by a stated method; <span class="badge" data-kind="estimated">estimated</span>
+      order of magnitude, wide uncertainty.
+    </p>
+
+    <h2>Datasets</h2>
+    <div class="table-wrap"><table id="sources-table">
+      <thead><tr><th>Dataset</th><th>Publisher</th><th>Licence</th><th>Retrieved</th><th>Used for</th><th>Layers</th></tr></thead>
+      <tbody></tbody>
+    </table></div>
+
+    <h2>Methods</h2>
+    <div class="table-wrap"><table id="methods-table">
+      <thead><tr><th>Method</th><th>Summary</th><th>Code</th></tr></thead>
+      <tbody></tbody>
+    </table></div>
+
+    <h2>Figures</h2>
+    <div class="table-wrap"><table id="figures-table">
+      <thead><tr><th>Figure</th><th>Value</th><th>Sources</th><th>Method</th></tr></thead>
+      <tbody></tbody>
+    </table></div>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script>Site.init({ page: 'sources', sources: ['inaturalist', 'terrain_tiles', 'natural_earth'] });</script>
+  <script src="js/sources/table.js?v={{ASSET_V}}"></script>
+</body>
+</html>

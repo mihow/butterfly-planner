@@ -1,0 +1,108 @@
+# Identity and configuration of the emergence map study.
+
+name = "emergence-map"
+title = "Butterfly and moth emergence"
+# Equal-area CRS for the hexagon grid. EPSG:5070 = CONUS Albers.
+crs_area = "EPSG:5070"
+
+[aoi]
+# west, south, east, north (EPSG:4326): what the map can show. Much wider than the
+# study area ([records] bbox), so a landscape screen is filled with terrain.
+bbox = [-145.0, 36.0, -97.0, 53.5]
+
+[inaturalist]
+# Oregon, Washington, California; [records] bbox cuts California at 40.4 N.
+place_ids = [10, 46, 14]
+# Seconds between requests. The API asks for at most one a second and
+# throttled a long run at 1.05 (2027-01-02).
+interval_s = 1.5
+
+[records]
+# The study area: Washington, Oregon and northern California down to about Redding,
+# Lassen and Eureka.
+bbox = [-124.9, 40.4, -116.4, 49.05]
+max_accuracy_m = 5000
+# A species is kept to records marked "adult" when at least this share of its
+# life-stage annotations are not adult (caterpillars, pupae, eggs).
+immature_share = 0.10
+min_annotated = 10
+
+[grid]
+# Hexagon width, flat side to flat side, in metres.
+hex_width_m = 25000
+# Fewest adult records for a first-flight date in a hexagon: group, single species.
+min_group_records = 20
+min_species_records = 8
+first_flight_quantile = 0.10
+
+[terrain]
+# Detailed relief, rivers, lakes and roads. Kept under 4,096 pixels wide at this
+# zoom, the largest image many phones can draw. 8 is about 430 m a pixel at 45 N.
+zoom = 8
+bbox = [-131.0, 39.2, -110.4, 50.3]
+# Coarse relief behind it, over the whole [aoi].
+wide_zoom = 6
+
+[site]
+title = "Butterfly and moth emergence"
+# Records (about 3 MB), relief (2 MB) and MapLibre (1 MB) pass the template's 5 MB default.
+max_bytes = 10_000_000
+
+[[page]]
+id = "index"
+title = "Map"
+file = "index.html"
+
+[[page]]
+id = "sources"
+title = "Sources"
+file = "sources.html"
+
+[[layer]]
+id = "hexes"
+title = "25 km hexagons with records"
+file = "layers/hexes.json"
+type = "fill"
+sources = ["inaturalist"]
+
+[[layer]]
+id = "states"
+title = "State and province lines"
+file = "layers/states.json"
+type = "line"
+sources = ["natural_earth"]
+
+[[layer]]
+id = "rivers"
+title = "Rivers"
+file = "layers/rivers.json"
+type = "line"
+sources = ["natural_earth"]
+
+[[layer]]
+id = "lakes"
+title = "Lakes"
+file = "layers/lakes.json"
+type = "fill"
+sources = ["natural_earth"]
+
+[[layer]]
+id = "roads"
+title = "Highways"
+file = "layers/roads.json"
+type = "line"
+sources = ["natural_earth"]
+
+[[layer]]
+id = "places"
+title = "Towns and cities"
+file = "layers/places.json"
+type = "circle"
+sources = ["natural_earth", "geonames"]
+
+[[layer]]
+id = "peaks"
+title = "Peaks"
+file = "layers/peaks.json"
+type = "circle"
+sources = ["natural_earth"]

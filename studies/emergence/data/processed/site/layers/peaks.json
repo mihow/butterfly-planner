@@ -1,0 +1,14 @@
+{"type":"FeatureCollection","features":[
+{"type":"Feature","properties":{"name":"Golden Hinde","elev_m":2195},"geometry":{"type":"Point","coordinates":[-125.7586,49.6765]}},
+{"type":"Feature","properties":{"name":"Mount Olympus","elev_m":2429},"geometry":{"type":"Point","coordinates":[-123.7176,47.8117]}},
+{"type":"Feature","properties":{"name":"Mount Cleveland","elev_m":3190},"geometry":{"type":"Point","coordinates":[-113.848,48.925]}},
+{"type":"Feature","properties":{"name":"Borah Peak","elev_m":3859},"geometry":{"type":"Point","coordinates":[-113.7822,44.1401]}},
+{"type":"Feature","properties":{"name":"Sacajawea Peak","elev_m":2999},"geometry":{"type":"Point","coordinates":[-117.2967,45.2537]}},
+{"type":"Feature","properties":{"name":"Trapper Peak","elev_m":3096},"geometry":{"type":"Point","coordinates":[-114.3138,45.9064]}},
+{"type":"Feature","properties":{"name":"Mount Baker","elev_m":3286},"geometry":{"type":"Point","coordinates":[-121.8232,48.7959]}},
+{"type":"Feature","properties":{"name":"Mount Shasta","elev_m":4322},"geometry":{"type":"Point","coordinates":[-122.195,41.4093]}},
+{"type":"Feature","properties":{"name":"Grand Teton","elev_m":4199},"geometry":{"type":"Point","coordinates":[-110.8018,43.7634]}},
+{"type":"Feature","properties":{"name":"Mount Hood","elev_m":3426},"geometry":{"type":"Point","coordinates":[-121.6966,45.3845]}},
+{"type":"Feature","properties":{"name":"Mount Rainier","elev_m":4392},"geometry":{"type":"Point","coordinates":[-121.76,46.85]}},
+{"type":"Feature","properties":{"name":"Mount Eddy","elev_m":2751},"geometry":{"type":"Point","coordinates":[-122.48,41.3201]}}
+]}

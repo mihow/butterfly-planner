@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Butterfly and moth emergence</title>
+  <meta name="claude:search" content="An animated map of when adult butterflies and moths fly across Oregon, Washington and northern California. Press play to run the year, pick a group or a single species, switch between sightings, flight activity and first-flight dates, and click a place for what flies there. Shaded relief map with a timeline, also a phenology map or flight calendar.">
+  <meta name="build" content="{{BUILD_DATE}} {{GIT_SHA}}">
+  <script src="js/site.js?v={{ASSET_V}}"></script>
+  <link rel="stylesheet" href="css/base.css?v={{ASSET_V}}">
+  <link rel="stylesheet" href="vendor/maplibre/maplibre-gl.css">
+  <link rel="stylesheet" href="css/index.css?v={{ASSET_V}}">
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main id="main">
+    <div class="intro">
+      <h1>When butterflies and moths take flight</h1>
+      <p class="lede">Oregon, Washington and northern California through one typical year.
+        Press play, or drag the date. Click the map to see what flies there.</p>
+    </div>
+
+    <section class="stage" aria-label="Animated map">
+      <div class="controls">
+        <fieldset class="seg" id="group">
+          <legend>Show</legend>
+          <label><input type="radio" name="group" value="both" checked><span>Both</span></label>
+          <label><input type="radio" name="group" value="butterflies"><span><i class="dot b"></i>Butterflies</span></label>
+          <label><input type="radio" name="group" value="moths"><span><i class="dot m"></i>Moths</span></label>
+        </fieldset>
+        <div class="species">
+          <label for="species-input">One species</label>
+          <div class="species-box">
+            <input id="species-input" type="text" role="combobox" autocomplete="off" aria-expanded="false"
+              aria-controls="species-list" placeholder="Name, such as swallowtail">
+            <button type="button" id="species-clear" hidden>Clear</button>
+            <ul id="species-list" role="listbox" aria-label="Matching species" hidden></ul>
+          </div>
+        </div>
+        <fieldset class="seg" id="view">
+          <legend>Map</legend>
+          <label><input type="radio" name="view" value="sightings" checked><span>Sightings</span></label>
+          <label><input type="radio" name="view" value="activity"><span>On the wing</span></label>
+          <label><input type="radio" name="view" value="first"><span>First flight</span></label>
+        </fieldset>
+      </div>
+
+      <div class="map-wrap">
+        <div id="map" class="map" role="region" aria-label="Map"></div>
+        <div class="date-card" aria-hidden="true"><strong id="date-big"></strong></div>
+        <p id="load-note" class="load-note" role="status">Loading the map…</p>
+      </div>
+
+      <aside class="side">
+        <div id="legend" class="legend"></div>
+        <div id="place" class="place" aria-live="off"></div>
+      </aside>
+
+      <div class="timeline">
+        <button type="button" id="play" class="play">Play</button>
+        <div class="track">
+          <svg id="season" aria-hidden="true"></svg>
+          <input id="day" type="range" min="1" max="366" step="1" value="60" aria-label="Date">
+          <div id="months" class="months" aria-hidden="true"></div>
+        </div>
+        <label class="speed">Speed
+          <select id="speed"><option value="6">Slow</option><option value="14" selected>Normal</option><option value="30">Fast</option></select>
+        </label>
+      </div>
+    </section>
+
+    <section class="climb">
+      <h2>The season climbs the mountains</h2>
+      <p>Comparing each butterfly with itself, flight starts a median of
+        <span class="stat" data-fig="butterflies_lag" data-badge="off"></span> later above 1,200 m (3,900 ft)
+        than below 300 m (1,000 ft), across <span class="stat" data-fig="butterflies_lag_n" data-badge="off"></span> species.
+        For moths it is <span class="stat" data-fig="moths_lag" data-badge="off"></span> across
+        <span class="stat" data-fig="moths_lag_n" data-badge="off"></span> species.</p>
+      <p class="chart-title" id="climb-title"></p>
+      <div class="climb-wrap"><svg id="climb" role="img" aria-labelledby="climb-title"></svg></div>
+      <p class="note">Each row is scaled to its own busiest week, so rows with few visitors compare fairly.
+        Blank rows have under 30 records.</p>
+      <details><summary>Show as a table</summary><div class="table-wrap"><table id="climb-table"></table></div></details>
+    </section>
+
+    <section class="about">
+      <h2>How to read this map</h2>
+      <p>It shows <span class="stat" data-fig="n_records" data-badge="off"></span> research-grade iNaturalist records of adults:
+        <span class="stat" data-fig="n_butterflies" data-badge="off"></span> butterfly species and
+        <span class="stat" data-fig="n_moths" data-badge="off"></span> moth species, with all years
+        (<span id="years"></span>) laid over one calendar.</p>
+      <ul>
+        <li><strong>Sightings</strong> follow people as well as insects. Cities and popular trails glow because more people look there.</li>
+        <li><strong>On the wing</strong> compares each hexagon with its own busiest time of year, which evens out how many people visit.</li>
+        <li><strong>First flight</strong> is the date by which a tenth of a hexagon’s yearly records had occurred. It is an estimate of when the season opens, not the earliest sighting.</li>
+        <li>Some species, such as Mourning Cloak and California Tortoiseshell, spend winter as adults, so their early dates mark waking up rather than emerging.</li>
+        <li>An empty hexagon means few records, not few insects. Eastern Oregon and high country are thinly covered, and winter moths are under-reported.</li>
+        <li>Records whose location iNaturalist hides, mostly rare species, are left out.</li>
+      </ul>
+      <p><a href="sources.html">Sources and methods</a></p>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script>Site.init({ page: 'index', sources: ['inaturalist', 'terrain_tiles', 'natural_earth', 'geonames'] });</script>
+  <script src="vendor/maplibre/maplibre-gl.js"></script>
+  <script src="js/index/data.js?v={{ASSET_V}}"></script>
+  <script src="js/index/map.js?v={{ASSET_V}}"></script>
+  <script src="js/index/app.js?v={{ASSET_V}}"></script>
+</body>
+</html>
