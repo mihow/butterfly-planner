@@ -401,7 +401,7 @@
     return Promise.all([
       Flight.load(function (p) { $('load-note').textContent = 'Loading the records, ' + Math.round(p * 100) + '%'; }),
       Site.loadJSON('data/relief.json')
-    ].concat(names.map(function (n) { return Site.loadJSON('data/layers/' + n + '.geojson'); }))).then(function (res) {
+    ].concat(names.map(function (n) { return Site.loadJSON('data/layers/' + n + '.json'); }))).then(function (res) {
       data = res[0];
       docs = { relief: res[1] };
       names.forEach(function (n, i) { docs[n] = res[i + 2]; });

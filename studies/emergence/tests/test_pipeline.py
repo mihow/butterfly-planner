@@ -56,7 +56,7 @@ def test_committed_data_is_consistent() -> None:
     assert all(len(c) == ix["count"] for c in cols.values())
     assert ix["day_offsets"][-1] == ix["count"] and ix["day_offsets"] == sorted(ix["day_offsets"])
     assert cols["species"].max() == len(ix["species"]) - 1
-    hexes = json.loads((SITE / "layers" / "hexes.geojson").read_text())["features"]
+    hexes = json.loads((SITE / "layers" / "hexes.json").read_text())["features"]
     assert cols["hex"].max() == len(hexes) - 1 == ix["hexes"] - 1
     figs = {
         f["id"]: f.get("value") for f in json.loads((SITE / "figures.json").read_text())["figures"]
@@ -145,7 +145,7 @@ def test_whole_pipeline_offline(
     assert (column(out / "records", "elev").astype(int) * 20).tolist() == [1000, 1000]
     for layer in settings_tmp.layer:
         assert json.loads((out / layer.file).read_text())["features"], layer.id
-    places = json.loads((out / "layers" / "places.geojson").read_text())["features"]
+    places = json.loads((out / "layers" / "places.json").read_text())["features"]
     assert [p["properties"]["name"] for p in places] == ["Town", "Hamlet"]
     sources = json.loads((out / "sources.json").read_text())["sources"]
     assert next(s for s in sources if s["id"] == "terrain_tiles")["retrieved"]

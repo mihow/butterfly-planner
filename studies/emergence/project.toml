@@ -61,48 +61,48 @@ file = "sources.html"
 [[layer]]
 id = "hexes"
 title = "25 km hexagons with records"
-file = "layers/hexes.geojson"
+file = "layers/hexes.json"
 type = "fill"
 sources = ["inaturalist"]
 
 [[layer]]
 id = "states"
 title = "State and province lines"
-file = "layers/states.geojson"
+file = "layers/states.json"
 type = "line"
 sources = ["natural_earth"]
 
 [[layer]]
 id = "rivers"
 title = "Rivers"
-file = "layers/rivers.geojson"
+file = "layers/rivers.json"
 type = "line"
 sources = ["natural_earth"]
 
 [[layer]]
 id = "lakes"
 title = "Lakes"
-file = "layers/lakes.geojson"
+file = "layers/lakes.json"
 type = "fill"
 sources = ["natural_earth"]
 
 [[layer]]
 id = "roads"
 title = "Highways"
-file = "layers/roads.geojson"
+file = "layers/roads.json"
 type = "line"
 sources = ["natural_earth"]
 
 [[layer]]
 id = "places"
 title = "Towns and cities"
-file = "layers/places.geojson"
+file = "layers/places.json"
 type = "circle"
 sources = ["natural_earth", "geonames"]
 
 [[layer]]
 id = "peaks"
 title = "Peaks"
-file = "layers/peaks.geojson"
+file = "layers/peaks.json"
 type = "circle"
 sources = ["natural_earth"]
