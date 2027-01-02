@@ -1,4 +1,4 @@
-# One-off trip-planning report: compares candidate weeks for a site using
+# One-off trip-planning reports: compare candidate weeks or sites using
 # past weather (Open-Meteo) and iNaturalist butterfly records.
 # Read the result in the job log.
 name: Compare weeks
@@ -8,7 +8,7 @@ on:
   push:
     branches: ["claude/project-thread-3tv5jq"]
     paths:
-      - "scripts/compare_weeks.py"
+      - "scripts/compare_sites.py"
       - ".github/workflows/compare-weeks.yml"
 
 permissions:
@@ -23,4 +23,4 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python scripts/compare_weeks.py
+      - run: python scripts/compare_sites.py
